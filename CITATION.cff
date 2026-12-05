@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use these runs or this code, please cite it as below."
+title: "decision-model-routing"
+authors:
+  - family-names: Natakarnkitkul
+    given-names: Satsawat
+type: software
+version: 1.0.0
+date-released: 2026-12-06
+license:
+  - MIT
+  - CC-BY-3.0
+repository-code: "https://github.com/netsatsawat/decision-model-routing"
+references:
+  - type: conference-paper
+    title: "An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction"
+    authors:
+      - family-names: Larson
+        given-names: Stefan
+      - family-names: Mahendran
+        given-names: Anish
+      - family-names: Peper
+        given-names: Joseph J.
+      - family-names: Clarke
+        given-names: Christopher
+      - family-names: Lee
+        given-names: Andrew
+      - family-names: Hill
+        given-names: Parker
+      - family-names: Kummerfeld
+        given-names: Jonathan K.
+      - family-names: Leach
+        given-names: Kevin
+      - family-names: Laurenzano
+        given-names: Michael A.
+      - family-names: Tang
+        given-names: Lingjia
+      - family-names: Mars
+        given-names: Jason
+    year: 2019
+    collection-title: "Proceedings of EMNLP-IJCNLP 2019"
+    doi: "10.18653/v1/D19-1131"
+    url: "https://aclanthology.org/D19-1131/"

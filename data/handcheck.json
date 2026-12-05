@@ -1,0 +1,285 @@
+{
+ "note": "CLINC150 labels these test requests out of scope. We went through all 500 out-of-scope test requests before the full run started at 19:06 UTC on 5 December 2026, and flagged those one agent's description arguably covers. 'fits': a listed task covers it. 'near': the same kind of task as a listed one, with a different object. analyze.py reports results with and without them.",
+ "flags": {
+  "test-0506": {
+   "level": "near",
+   "agent": "kitchen_and_dining",
+   "text": "what kinds of cereal are low sugar"
+  },
+  "test-0518": {
+   "level": "near",
+   "agent": "utility",
+   "text": "email my boss, tell him i wont be in today"
+  },
+  "test-0526": {
+   "level": "fits",
+   "agent": "home",
+   "text": "see if you can purchase a spacesuit online"
+  },
+  "test-0563": {
+   "level": "near",
+   "agent": "utility",
+   "text": "have you seen the remote"
+  },
+  "test-0577": {
+   "level": "near",
+   "agent": "meta",
+   "text": "can you dim the brightness of my screen"
+  },
+  "test-0586": {
+   "level": "near",
+   "agent": "credit_cards",
+   "text": "what are the last 4 digits of my credit card number"
+  },
+  "test-0594": {
+   "level": "near",
+   "agent": "home",
+   "text": "request a refund on the car wax i bought yesterday"
+  },
+  "test-0631": {
+   "level": "fits",
+   "agent": "home",
+   "text": "order the new book titled \"ghost work\""
+  },
+  "test-0641": {
+   "level": "near",
+   "agent": "small_talk",
+   "text": "do we actually have a soul"
+  },
+  "test-0643": {
+   "level": "near",
+   "agent": "meta",
+   "text": "can you enable subtitles"
+  },
+  "test-0648": {
+   "level": "near",
+   "agent": "utility",
+   "text": "read the phone number for mom in my phone contacts"
+  },
+  "test-0650": {
+   "level": "near",
+   "agent": "auto_and_commute",
+   "text": "can you tell me the best time to visit downtown when driving"
+  },
+  "test-0653": {
+   "level": "near",
+   "agent": "utility",
+   "text": "find my wallet"
+  },
+  "test-0661": {
+   "level": "near",
+   "agent": "utility",
+   "text": "can you check my voicemail"
+  },
+  "test-0667": {
+   "level": "near",
+   "agent": "auto_and_commute",
+   "text": "when should i remove my snow tires"
+  },
+  "test-0681": {
+   "level": "near",
+   "agent": "banking",
+   "text": "check current prime mortgage rate"
+  },
+  "test-0682": {
+   "level": "near",
+   "agent": "utility",
+   "text": "please spell check my resume"
+  },
+  "test-0686": {
+   "level": "near",
+   "agent": "utility",
+   "text": "review my resume for spelling errors"
+  },
+  "test-0692": {
+   "level": "fits",
+   "agent": "work",
+   "text": "can i use direct deposit for my tax refund"
+  },
+  "test-0694": {
+   "level": "near",
+   "agent": "utility",
+   "text": "ignore call"
+  },
+  "test-0698": {
+   "level": "near",
+   "agent": "banking",
+   "text": "look up the current auto loan rate at chase bank"
+  },
+  "test-0709": {
+   "level": "near",
+   "agent": "utility",
+   "text": "deny incoming phone call"
+  },
+  "test-0710": {
+   "level": "fits",
+   "agent": "work",
+   "text": "how much of a refund will i get this year"
+  },
+  "test-0711": {
+   "level": "near",
+   "agent": "home",
+   "text": "check the nanny cam and send the feed to my phone"
+  },
+  "test-0715": {
+   "level": "near",
+   "agent": "banking",
+   "text": "can i set up mobile deposits"
+  },
+  "test-0718": {
+   "level": "near",
+   "agent": "utility",
+   "text": "give me my wallet location"
+  },
+  "test-0733": {
+   "level": "fits",
+   "agent": "home",
+   "text": "can you order some ointment for me"
+  },
+  "test-0765": {
+   "level": "fits",
+   "agent": "utility",
+   "text": "give me the weather forecast for today"
+  },
+  "test-0766": {
+   "level": "near",
+   "agent": "auto_and_commute",
+   "text": "how do i change the windshield wipers"
+  },
+  "test-0772": {
+   "level": "near",
+   "agent": "utility",
+   "text": "do you know where the remote is"
+  },
+  "test-0794": {
+   "level": "near",
+   "agent": "utility",
+   "text": "what time did i get the last text message i received"
+  },
+  "test-0797": {
+   "level": "near",
+   "agent": "credit_cards",
+   "text": "find a credit mentoring service number for me please"
+  },
+  "test-0810": {
+   "level": "near",
+   "agent": "travel",
+   "text": "can you add a bag to my reservation"
+  },
+  "test-0812": {
+   "level": "fits",
+   "agent": "banking",
+   "text": "what's my current electric bill"
+  },
+  "test-0818": {
+   "level": "near",
+   "agent": "home",
+   "text": "aquire the soundtracks from the movie if i stay and add them to my ipod"
+  },
+  "test-0828": {
+   "level": "near",
+   "agent": "small_talk",
+   "text": "put into words what you want"
+  },
+  "test-0829": {
+   "level": "fits",
+   "agent": "credit_cards",
+   "text": "what is the cashback rate for my credit card"
+  },
+  "test-0834": {
+   "level": "fits",
+   "agent": "travel",
+   "text": "show me the best times to book flights for traveling to another country"
+  },
+  "test-0845": {
+   "level": "fits",
+   "agent": "home",
+   "text": "i need you to order a new pair of eyeglasses for me"
+  },
+  "test-0858": {
+   "level": "near",
+   "agent": "travel",
+   "text": "what's the way for delta to cancel a flight"
+  },
+  "test-0861": {
+   "level": "near",
+   "agent": "utility",
+   "text": "erase all voicemails in my inbox please"
+  },
+  "test-0881": {
+   "level": "near",
+   "agent": "utility",
+   "text": "can you detect where i placed my wallet"
+  },
+  "test-0900": {
+   "level": "near",
+   "agent": "utility",
+   "text": "read my friend's text message"
+  },
+  "test-0914": {
+   "level": "near",
+   "agent": "utility",
+   "text": "how many voicemail messages do i have"
+  },
+  "test-0922": {
+   "level": "near",
+   "agent": "travel",
+   "text": "where's the best place to hike in the rockies"
+  },
+  "test-0927": {
+   "level": "near",
+   "agent": "banking",
+   "text": "can i deposit a check"
+  },
+  "test-0934": {
+   "level": "near",
+   "agent": "work",
+   "text": "i would like to upgrade to full coverage for my car"
+  },
+  "test-0944": {
+   "level": "near",
+   "agent": "work",
+   "text": "when's the next mardi gras going to be"
+  },
+  "test-0946": {
+   "level": "near",
+   "agent": "utility",
+   "text": "what is the golden ratio's number"
+  },
+  "test-0949": {
+   "level": "near",
+   "agent": "utility",
+   "text": "how much should i tip on this bill"
+  },
+  "test-0950": {
+   "level": "near",
+   "agent": "utility",
+   "text": "how many prime numbers are there between 0 and 100"
+  },
+  "test-0951": {
+   "level": "near",
+   "agent": "auto_and_commute",
+   "text": "how do i change my windshield wipers"
+  },
+  "test-0961": {
+   "level": "near",
+   "agent": "kitchen_and_dining",
+   "text": "what is that crunchy stuff on creme bruleo"
+  },
+  "test-0984": {
+   "level": "near",
+   "agent": "home",
+   "text": "look up some christmas songs for me"
+  },
+  "test-0989": {
+   "level": "near",
+   "agent": "home",
+   "text": "how much time is left on my laundry"
+  },
+  "test-0994": {
+   "level": "near",
+   "agent": "banking",
+   "text": "what is my checking account number"
+  }
+ }
+}

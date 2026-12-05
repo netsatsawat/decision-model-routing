@@ -1,0 +1,751 @@
+{
+ "arms": {
+  "dm_api": {
+   "calls": 1996,
+   "cost_per_1000_usd": 0.089129,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.974,
+     "lo": 0.94,
+     "rate": 0.958
+    },
+    "said_none": {
+     "hi": 0.04,
+     "lo": 0.014,
+     "rate": 0.026
+    },
+    "wrong_agent": {
+     "hi": 0.028,
+     "lo": 0.006,
+     "rate": 0.016
+    }
+   },
+   "mean_input_tokens": 712.958918,
+   "nofit": {
+    "caught": {
+     "hi": 0.859438,
+     "lo": 0.793122,
+     "rate": 0.827309
+    },
+    "requests": 498
+   },
+   "nofit_sent_to": {
+    "auto_and_commute": 36,
+    "banking": 14,
+    "credit_cards": 8,
+    "home": 30,
+    "kitchen_and_dining": 10,
+    "meta": 2,
+    "none": 824,
+    "small_talk": 22,
+    "travel": 18,
+    "utility": 26,
+    "work": 6
+   },
+   "nofit_without_flagged": {
+    "caught": {
+     "hi": 0.918736,
+     "lo": 0.860045,
+     "rate": 0.889391
+    },
+    "requests": 443
+   },
+   "same_pick_both_passes": 1.0,
+   "wait": {
+    "calls": 1996,
+    "mean_s": 0.303848,
+    "median_hi": 0.292901,
+    "median_lo": 0.2911,
+    "median_s": 0.292,
+    "p95_s": 0.3795
+   }
+  },
+  "embed": {
+   "calls": 2000,
+   "cost_per_1000_usd": 0.000181,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.982,
+     "lo": 0.94995,
+     "rate": 0.966
+    },
+    "said_none": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "rate": 0.0
+    },
+    "wrong_agent": {
+     "hi": 0.052,
+     "lo": 0.018,
+     "rate": 0.034
+    }
+   },
+   "mean_input_tokens": 9.057,
+   "nofit": {
+    "caught": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "rate": 0.0
+    },
+    "requests": 500
+   },
+   "nofit_sent_to": {
+    "auto_and_commute": 136,
+    "banking": 86,
+    "credit_cards": 50,
+    "home": 138,
+    "kitchen_and_dining": 78,
+    "meta": 70,
+    "small_talk": 136,
+    "travel": 76,
+    "utility": 108,
+    "work": 122
+   },
+   "nofit_without_flagged": {
+    "caught": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "rate": 0.0
+    },
+    "requests": 444
+   },
+   "same_pick_both_passes": 1.0,
+   "wait": {
+    "calls": 2000,
+    "mean_s": 0.347884,
+    "median_hi": 0.339751,
+    "median_lo": 0.3375,
+    "median_s": 0.3386,
+    "p95_s": 0.406545
+   }
+  },
+  "embed_cut": {
+   "calls": 2000,
+   "cost_per_1000_usd": 0.000181,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.936,
+     "lo": 0.886,
+     "rate": 0.912
+    },
+    "said_none": {
+     "hi": 0.098,
+     "lo": 0.05,
+     "rate": 0.074
+    },
+    "wrong_agent": {
+     "hi": 0.026,
+     "lo": 0.004,
+     "rate": 0.014
+    }
+   },
+   "mean_input_tokens": 9.057,
+   "nofit": {
+    "caught": {
+     "hi": 0.858,
+     "lo": 0.79,
+     "rate": 0.824
+    },
+    "requests": 500
+   },
+   "nofit_sent_to": {
+    "auto_and_commute": 32,
+    "banking": 24,
+    "credit_cards": 20,
+    "home": 16,
+    "kitchen_and_dining": 6,
+    "meta": 10,
+    "none": 824,
+    "small_talk": 6,
+    "travel": 8,
+    "utility": 24,
+    "work": 30
+   },
+   "nofit_without_flagged": {
+    "caught": {
+     "hi": 0.914414,
+     "lo": 0.858108,
+     "rate": 0.887387
+    },
+    "requests": 444
+   },
+   "same_pick_both_passes": 1.0,
+   "wait": {
+    "calls": 2000,
+    "mean_s": 0.347884,
+    "median_hi": 0.339751,
+    "median_lo": 0.3375,
+    "median_s": 0.3386,
+    "p95_s": 0.406545
+   }
+  },
+  "llm_luna": {
+   "calls": 2000,
+   "cost_per_1000_usd": 0.078288,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.98,
+     "lo": 0.95,
+     "rate": 0.966
+    },
+    "said_none": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "rate": 0.0
+    },
+    "wrong_agent": {
+     "hi": 0.05,
+     "lo": 0.021,
+     "rate": 0.034
+    }
+   },
+   "mean_input_tokens": 1035.962,
+   "mean_reasoning_tokens": 0.043,
+   "nofit": {
+    "caught": {
+     "hi": 0.003,
+     "lo": 0.0,
+     "rate": 0.001
+    },
+    "requests": 500
+   },
+   "nofit_sent_to": {
+    "auto_and_commute": 90,
+    "banking": 47,
+    "credit_cards": 16,
+    "home": 218,
+    "kitchen_and_dining": 100,
+    "meta": 8,
+    "none": 1,
+    "small_talk": 143,
+    "travel": 61,
+    "utility": 275,
+    "work": 41
+   },
+   "nofit_without_flagged": {
+    "caught": {
+     "hi": 0.003378,
+     "lo": 0.0,
+     "rate": 0.001126
+    },
+    "requests": 444
+   },
+   "same_pick_both_passes": 0.919,
+   "share_with_reasoning": 0.0005,
+   "wait": {
+    "calls": 2000,
+    "mean_s": 0.638436,
+    "median_hi": 0.591551,
+    "median_lo": 0.586449,
+    "median_s": 0.58835,
+    "p95_s": 0.804895
+   }
+  },
+  "llm_luna_medium": {
+   "calls": 2000,
+   "cost_per_1000_usd": 0.087765,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.978,
+     "lo": 0.946975,
+     "rate": 0.963
+    },
+    "said_none": {
+     "hi": 0.01,
+     "lo": 0.0,
+     "rate": 0.004
+    },
+    "wrong_agent": {
+     "hi": 0.049,
+     "lo": 0.02,
+     "rate": 0.033
+    }
+   },
+   "mean_input_tokens": 1035.962,
+   "mean_reasoning_tokens": 18.3805,
+   "nofit": {
+    "caught": {
+     "hi": 0.346,
+     "lo": 0.276,
+     "rate": 0.31
+    },
+    "requests": 500
+   },
+   "nofit_sent_to": {
+    "auto_and_commute": 77,
+    "banking": 26,
+    "credit_cards": 13,
+    "home": 163,
+    "kitchen_and_dining": 91,
+    "meta": 4,
+    "none": 310,
+    "small_talk": 96,
+    "travel": 50,
+    "utility": 149,
+    "work": 21
+   },
+   "nofit_without_flagged": {
+    "caught": {
+     "hi": 0.381757,
+     "lo": 0.302928,
+     "rate": 0.343468
+    },
+    "requests": 444
+   },
+   "same_pick_both_passes": 0.874,
+   "share_with_reasoning": 0.293,
+   "wait": {
+    "calls": 2000,
+    "mean_s": 0.7582,
+    "median_hi": 0.648251,
+    "median_lo": 0.637799,
+    "median_s": 0.6427,
+    "p95_s": 1.26047
+   }
+  },
+  "llm_luna_none": {
+   "calls": 2000,
+   "cost_per_1000_usd": 0.019726,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.97,
+     "lo": 0.936975,
+     "rate": 0.954
+    },
+    "said_none": {
+     "hi": 0.007,
+     "lo": 0.0,
+     "rate": 0.003
+    },
+    "wrong_agent": {
+     "hi": 0.061,
+     "lo": 0.028,
+     "rate": 0.043
+    }
+   },
+   "mean_input_tokens": 1042.962,
+   "mean_reasoning_tokens": 0.066,
+   "nofit": {
+    "caught": {
+     "hi": 0.285,
+     "lo": 0.216,
+     "rate": 0.25
+    },
+    "requests": 500
+   },
+   "nofit_sent_to": {
+    "auto_and_commute": 82,
+    "banking": 33,
+    "credit_cards": 15,
+    "home": 151,
+    "kitchen_and_dining": 90,
+    "meta": 9,
+    "none": 250,
+    "small_talk": 119,
+    "travel": 48,
+    "utility": 176,
+    "work": 27
+   },
+   "nofit_without_flagged": {
+    "caught": {
+     "hi": 0.310811,
+     "lo": 0.234206,
+     "rate": 0.271396
+    },
+    "requests": 444
+   },
+   "same_pick_both_passes": 0.878,
+   "share_with_reasoning": 0.001,
+   "wait": {
+    "calls": 2000,
+    "mean_s": 0.576762,
+    "median_hi": 0.57275,
+    "median_lo": 0.5614,
+    "median_s": 0.56695,
+    "p95_s": 0.750515
+   }
+  },
+  "llm_sol": {
+   "calls": 2000,
+   "cost_per_1000_usd": 3.081855,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.995,
+     "lo": 0.975,
+     "rate": 0.986
+    },
+    "said_none": {
+     "hi": 0.008,
+     "lo": 0.0,
+     "rate": 0.003
+    },
+    "wrong_agent": {
+     "hi": 0.020025,
+     "lo": 0.003,
+     "rate": 0.011
+    }
+   },
+   "mean_input_tokens": 1165.962,
+   "mean_reasoning_tokens": 0.475,
+   "nofit": {
+    "caught": {
+     "hi": 0.743,
+     "lo": 0.663,
+     "rate": 0.702
+    },
+    "requests": 500
+   },
+   "nofit_sent_to": {
+    "auto_and_commute": 62,
+    "banking": 25,
+    "credit_cards": 14,
+    "home": 56,
+    "kitchen_and_dining": 18,
+    "meta": 2,
+    "none": 702,
+    "small_talk": 25,
+    "travel": 30,
+    "utility": 57,
+    "work": 9
+   },
+   "nofit_without_flagged": {
+    "caught": {
+     "hi": 0.805208,
+     "lo": 0.728604,
+     "rate": 0.768018
+    },
+    "requests": 444
+   },
+   "same_pick_both_passes": 0.979,
+   "share_with_reasoning": 0.025,
+   "wait": {
+    "calls": 2000,
+    "mean_s": 0.815481,
+    "median_hi": 0.783205,
+    "median_lo": 0.7642,
+    "median_s": 0.77415,
+    "p95_s": 1.076855
+   }
+  }
+ },
+ "break_even": {
+  "dm_api vs dm_api->llm_luna": {
+   "fit_requests": 500,
+   "hi": 0.107058,
+   "lo": 0.0,
+   "nofit_requests": 498,
+   "share": 0.053179
+  },
+  "dm_api vs dm_api->llm_sol": {
+   "fit_requests": 500,
+   "hi": 0.372894,
+   "lo": 0.110716,
+   "nofit_requests": 498,
+   "share": 0.232928
+  },
+  "dm_api vs llm_luna": {
+   "fit_requests": 500,
+   "hi": 0.030404,
+   "lo": 0.0,
+   "nofit_requests": 498,
+   "share": 0.009589
+  },
+  "dm_api vs llm_luna_medium": {
+   "fit_requests": 500,
+   "hi": 0.042852,
+   "lo": 0.0,
+   "nofit_requests": 498,
+   "share": 0.009559
+  },
+  "dm_api vs llm_luna_none": {
+   "fit_requests": 500,
+   "hi": 0.025585,
+   "lo": 0.0,
+   "nofit_requests": 498,
+   "share": 0.0
+  },
+  "dm_api vs llm_sol": {
+   "fit_requests": 500,
+   "hi": 0.286969,
+   "lo": 0.090561,
+   "nofit_requests": 498,
+   "share": 0.183609
+  }
+ },
+ "cuts": {
+  "dm_api": {
+   "accepted_right": 0.953177,
+   "accepted_share": 0.749373,
+   "cut": 0.83,
+   "rule": "lowest probability where accepted picks were right at least 95% of the time",
+   "val_calls": 798
+  },
+  "embed": {
+   "balanced": 0.9325,
+   "cut": 0.4504,
+   "rule": "score with the best mean of the 2 validation rates",
+   "val_calls": 800,
+   "val_fit_right": 0.93,
+   "val_nofit_caught": 0.935
+  }
+ },
+ "data": {
+  "files": [
+   "2026-12-05-190643-none-s0.jsonl",
+   "2026-12-05-190643-none-s1.jsonl",
+   "2026-12-05-190643-none-s2.jsonl",
+   "2026-12-05-190643-none-s3.jsonl",
+   "2026-12-05-190643-test-s0.jsonl",
+   "2026-12-05-190643-test-s1.jsonl",
+   "2026-12-05-190643-test-s2.jsonl",
+   "2026-12-05-190643-test-s3.jsonl",
+   "2026-12-05-190643-val-s0.jsonl"
+  ],
+  "flagged_nofit": 56,
+  "raw_calls": 13600,
+  "spent_usd": 6.784733,
+  "test_fit": 500,
+  "test_nofit": 500
+ },
+ "errors": {
+  "dm_api/test": 4,
+  "dm_api/val": 2,
+  "embed/test": 0,
+  "embed/val": 0,
+  "llm_luna/test": 0,
+  "llm_luna_medium/test": 0,
+  "llm_luna_none/test": 0,
+  "llm_sol/test": 0
+ },
+ "fallback": {
+  "dm_api->llm_luna": {
+   "calls": 1996,
+   "cost_per_1000_usd": 0.107464,
+   "escalated_share": 0.234469,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.986,
+     "lo": 0.958,
+     "rate": 0.973
+    },
+    "said_none": {
+     "hi": 0.014,
+     "lo": 0.0,
+     "rate": 0.006
+    },
+    "wrong_agent": {
+     "hi": 0.034,
+     "lo": 0.01,
+     "rate": 0.021
+    }
+   },
+   "nofit": {
+    "caught": {
+     "hi": 0.604418,
+     "lo": 0.514056,
+     "rate": 0.560241
+    },
+    "requests": 498
+   },
+   "nofit_sent_to": {
+    "auto_and_commute": 70,
+    "banking": 25,
+    "credit_cards": 12,
+    "home": 105,
+    "kitchen_and_dining": 36,
+    "meta": 7,
+    "none": 558,
+    "small_talk": 56,
+    "travel": 38,
+    "utility": 76,
+    "work": 13
+   },
+   "nofit_without_flagged": {
+    "caught": {
+     "hi": 0.672686,
+     "lo": 0.582393,
+     "rate": 0.62754
+    },
+    "requests": 443
+   },
+   "same_pick_both_passes": 0.973948,
+   "wait": {
+    "calls": 1996,
+    "mean_s": 0.448805,
+    "median_hi": 0.3031,
+    "median_lo": 0.29855,
+    "median_s": 0.3008,
+    "p95_s": 0.935475
+   }
+  },
+  "dm_api->llm_sol": {
+   "calls": 1996,
+   "cost_per_1000_usd": 0.812493,
+   "escalated_share": 0.234469,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.993,
+     "lo": 0.971,
+     "rate": 0.983
+    },
+    "said_none": {
+     "hi": 0.014,
+     "lo": 0.0,
+     "rate": 0.006
+    },
+    "wrong_agent": {
+     "hi": 0.020025,
+     "lo": 0.003,
+     "rate": 0.011
+    }
+   },
+   "nofit": {
+    "caught": {
+     "hi": 0.78012,
+     "lo": 0.706827,
+     "rate": 0.74498
+    },
+    "requests": 498
+   },
+   "nofit_sent_to": {
+    "auto_and_commute": 58,
+    "banking": 19,
+    "credit_cards": 12,
+    "home": 40,
+    "kitchen_and_dining": 18,
+    "meta": 2,
+    "none": 742,
+    "small_talk": 18,
+    "travel": 30,
+    "utility": 49,
+    "work": 8
+   },
+   "nofit_without_flagged": {
+    "caught": {
+     "hi": 0.852144,
+     "lo": 0.777652,
+     "rate": 0.814898
+    },
+    "requests": 443
+   },
+   "same_pick_both_passes": 0.986974,
+   "wait": {
+    "calls": 1996,
+    "mean_s": 0.494047,
+    "median_hi": 0.3031,
+    "median_lo": 0.29855,
+    "median_s": 0.3008,
+    "p95_s": 1.258675
+   }
+  }
+ },
+ "paired": {
+  "dm_api vs llm_luna": {
+   "fit": {
+    "only_first_right": 9,
+    "only_second_right": 13,
+    "p_value": 0.523467,
+    "requests": 500
+   },
+   "nofit": {
+    "only_first_right": 411,
+    "only_second_right": 0,
+    "p_value": 0.0,
+    "requests": 498
+   }
+  },
+  "dm_api vs llm_luna_medium": {
+   "fit": {
+    "only_first_right": 8,
+    "only_second_right": 12,
+    "p_value": 0.503445,
+    "requests": 500
+   },
+   "nofit": {
+    "only_first_right": 257,
+    "only_second_right": 2,
+    "p_value": 0.0,
+    "requests": 498
+   }
+  },
+  "dm_api vs llm_luna_none": {
+   "fit": {
+    "only_first_right": 16,
+    "only_second_right": 13,
+    "p_value": 0.711071,
+    "requests": 500
+   },
+   "nofit": {
+    "only_first_right": 295,
+    "only_second_right": 9,
+    "p_value": 0.0,
+    "requests": 498
+   }
+  },
+  "dm_api vs llm_sol": {
+   "fit": {
+    "only_first_right": 3,
+    "only_second_right": 16,
+    "p_value": 0.004425,
+    "requests": 500
+   },
+   "nofit": {
+    "only_first_right": 70,
+    "only_second_right": 10,
+    "p_value": 0.0,
+    "requests": 498
+   }
+  },
+  "embed_cut vs dm_api": {
+   "fit": {
+    "only_first_right": 16,
+    "only_second_right": 39,
+    "p_value": 0.002667,
+    "requests": 500
+   },
+   "nofit": {
+    "only_first_right": 48,
+    "only_second_right": 49,
+    "p_value": 1.0,
+    "requests": 498
+   }
+  },
+  "llm_luna_none vs llm_luna": {
+   "fit": {
+    "only_first_right": 4,
+    "only_second_right": 11,
+    "p_value": 0.118469,
+    "requests": 500
+   },
+   "nofit": {
+    "only_first_right": 125,
+    "only_second_right": 0,
+    "p_value": 0.0,
+    "requests": 500
+   }
+  },
+  "llm_sol vs llm_luna": {
+   "fit": {
+    "only_first_right": 11,
+    "only_second_right": 2,
+    "p_value": 0.022461,
+    "requests": 500
+   },
+   "nofit": {
+    "only_first_right": 352,
+    "only_second_right": 0,
+    "p_value": 0.0,
+    "requests": 500
+   }
+  }
+ }
+}

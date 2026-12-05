@@ -1,0 +1,1500 @@
+{"text": "find out if la tour d'argent in paris takes reservations", "agent": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"text": "do they take reservations at red robin", "agent": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"text": "is there evening reservations available in the eve", "agent": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"text": "does the zen garden in la take reservations", "agent": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"text": "does gramercy tavern accept reservations", "agent": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"text": "can i make a reservation at chevy's", "agent": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"text": "does bjs take reservations", "agent": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"text": "does iron skillet at the truck stop trake reservations", "agent": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"text": "can i make a reservation for redrobin", "agent": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"text": "does bar tartine in san francisco take reservations", "agent": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"text": "figure out why there is a block on my account please", "agent": "banking", "clinc_intent": "account_blocked"}
+{"text": "can you tell me why there's a hold on my mutualone account", "agent": "banking", "clinc_intent": "account_blocked"}
+{"text": "why don't i have access to my bank account", "agent": "banking", "clinc_intent": "account_blocked"}
+{"text": "can you tell me why my bank account is frozen", "agent": "banking", "clinc_intent": "account_blocked"}
+{"text": "please let me into my bank account", "agent": "banking", "clinc_intent": "account_blocked"}
+{"text": "check for why is my bank account frozen", "agent": "banking", "clinc_intent": "account_blocked"}
+{"text": "why is there a hold on my discover account", "agent": "banking", "clinc_intent": "account_blocked"}
+{"text": "i think my account is blocked", "agent": "banking", "clinc_intent": "account_blocked"}
+{"text": "why can't i get into my account", "agent": "banking", "clinc_intent": "account_blocked"}
+{"text": "help, my account is blocked", "agent": "banking", "clinc_intent": "account_blocked"}
+{"text": "make an alarm 6am", "agent": "utility", "clinc_intent": "alarm"}
+{"text": "make sure my alarm is set for three thirty in the morning", "agent": "utility", "clinc_intent": "alarm"}
+{"text": "please create one alarm for 330 pm and one for 8 pm", "agent": "utility", "clinc_intent": "alarm"}
+{"text": "can you alert me at 6 in the morning", "agent": "utility", "clinc_intent": "alarm"}
+{"text": "i need you to schedule an alarm", "agent": "utility", "clinc_intent": "alarm"}
+{"text": "i need an alarm set for 10:00 and another set for 3:00", "agent": "utility", "clinc_intent": "alarm"}
+{"text": "i want an alarm at 5pm", "agent": "utility", "clinc_intent": "alarm"}
+{"text": "provide assistance by setting an alarm at 8:00 and another for 11:00", "agent": "utility", "clinc_intent": "alarm"}
+{"text": "can you make an alarm for 7 am", "agent": "utility", "clinc_intent": "alarm"}
+{"text": "make a new alarm for 6 in the morning", "agent": "utility", "clinc_intent": "alarm"}
+{"text": "has my credit card application been approved", "agent": "credit_cards", "clinc_intent": "application_status"}
+{"text": "has my application for a trust bank credit card been mailed out and if so was i approved or not", "agent": "credit_cards", "clinc_intent": "application_status"}
+{"text": "how much longer until my credit card application is checked", "agent": "credit_cards", "clinc_intent": "application_status"}
+{"text": "is my application processed for credit card", "agent": "credit_cards", "clinc_intent": "application_status"}
+{"text": "where can i find out the status of my credit card application", "agent": "credit_cards", "clinc_intent": "application_status"}
+{"text": "will i be notified when my application has been processed", "agent": "credit_cards", "clinc_intent": "application_status"}
+{"text": "check on my credit card application", "agent": "credit_cards", "clinc_intent": "application_status"}
+{"text": "has my credit card application been processed", "agent": "credit_cards", "clinc_intent": "application_status"}
+{"text": "i applied for the credit card, have you processed my application", "agent": "credit_cards", "clinc_intent": "application_status"}
+{"text": "did discover get my card application yet", "agent": "credit_cards", "clinc_intent": "application_status"}
+{"text": "check the apr on my disney visa, please", "agent": "credit_cards", "clinc_intent": "apr"}
+{"text": "what is the apr on my american express card", "agent": "credit_cards", "clinc_intent": "apr"}
+{"text": "on my wells fargo mastercard, what is the current apr", "agent": "credit_cards", "clinc_intent": "apr"}
+{"text": "the apr on my visa card is what", "agent": "credit_cards", "clinc_intent": "apr"}
+{"text": "what is the apr on my amex card", "agent": "credit_cards", "clinc_intent": "apr"}
+{"text": "what's the apr on my amex card", "agent": "credit_cards", "clinc_intent": "apr"}
+{"text": "what is the apr for my credit card", "agent": "credit_cards", "clinc_intent": "apr"}
+{"text": "what is the credit card apr exactly", "agent": "credit_cards", "clinc_intent": "apr"}
+{"text": "how good is card apr", "agent": "credit_cards", "clinc_intent": "apr"}
+{"text": "tell me what my credit card's apr is", "agent": "credit_cards", "clinc_intent": "apr"}
+{"text": "are you a human or a bot", "agent": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"text": "should i regard you as a human or as a computer", "agent": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"text": "would you consider yourself to be a bot", "agent": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"text": "i need to know if you are a real person or an ai", "agent": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"text": "would you say that you are human or copmuter", "agent": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"text": "are you really an actual human being", "agent": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"text": "you sound like a bot", "agent": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"text": "can you specify if you are a human or a computer", "agent": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"text": "are you a computer or a real person", "agent": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"text": "are you alive", "agent": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"text": "what is my bank balance for all accounts", "agent": "banking", "clinc_intent": "balance"}
+{"text": "i wish to know the balance of my bank of american account now", "agent": "banking", "clinc_intent": "balance"}
+{"text": "please tell me my bank balance", "agent": "banking", "clinc_intent": "balance"}
+{"text": "i'd like to know my bank balance please", "agent": "banking", "clinc_intent": "balance"}
+{"text": "i want to view my balance", "agent": "banking", "clinc_intent": "balance"}
+{"text": "what is status of my bank account", "agent": "banking", "clinc_intent": "balance"}
+{"text": "how much money is left in my bank accounts", "agent": "banking", "clinc_intent": "balance"}
+{"text": "what's my checking account balance", "agent": "banking", "clinc_intent": "balance"}
+{"text": "what is my balance in checking account", "agent": "banking", "clinc_intent": "balance"}
+{"text": "please find my balance on my chase mastercard", "agent": "banking", "clinc_intent": "balance"}
+{"text": "how much is my electricity bill costing me", "agent": "banking", "clinc_intent": "bill_balance"}
+{"text": "can you check the balance on the water bill", "agent": "banking", "clinc_intent": "bill_balance"}
+{"text": "what do i owe for my utilities bill", "agent": "banking", "clinc_intent": "bill_balance"}
+{"text": "what do i owe bill wise", "agent": "banking", "clinc_intent": "bill_balance"}
+{"text": "what's the final amount of all the money i need to pay in bills this month", "agent": "banking", "clinc_intent": "bill_balance"}
+{"text": "find out what my water bill costs please", "agent": "banking", "clinc_intent": "bill_balance"}
+{"text": "what is the balance on my bills", "agent": "banking", "clinc_intent": "bill_balance"}
+{"text": "can you tell me what the amount on my directv bill is", "agent": "banking", "clinc_intent": "bill_balance"}
+{"text": "the bill for water and electricity is how much", "agent": "banking", "clinc_intent": "bill_balance"}
+{"text": "what's my mortgage payment going to be this month", "agent": "banking", "clinc_intent": "bill_balance"}
+{"text": "when's the electric bill due", "agent": "banking", "clinc_intent": "bill_due"}
+{"text": "when is my chase visa due", "agent": "banking", "clinc_intent": "bill_due"}
+{"text": "what is the due date of my bill", "agent": "banking", "clinc_intent": "bill_due"}
+{"text": "how can i know when my cable bill is due", "agent": "banking", "clinc_intent": "bill_due"}
+{"text": "when do i have to pay my electric bill by", "agent": "banking", "clinc_intent": "bill_due"}
+{"text": "i would like to know when the bill is due", "agent": "banking", "clinc_intent": "bill_due"}
+{"text": "can you tell me when my electric bill is due", "agent": "banking", "clinc_intent": "bill_due"}
+{"text": "whats the due date for z bill", "agent": "banking", "clinc_intent": "bill_due"}
+{"text": "when's the next phone bill", "agent": "banking", "clinc_intent": "bill_due"}
+{"text": "what's the due date for the credit card", "agent": "banking", "clinc_intent": "bill_due"}
+{"text": "i need a flight booked from dallas to miami on american airlines", "agent": "travel", "clinc_intent": "book_flight"}
+{"text": "would you give me available flights out of dallas to miami on june 8 for under $340", "agent": "travel", "clinc_intent": "book_flight"}
+{"text": "are there any flights out of la to chicago on march 3rd for under $500", "agent": "travel", "clinc_intent": "book_flight"}
+{"text": "i need to book a roundtrip flight from dallas to los angeles from march 2 to march 10", "agent": "travel", "clinc_intent": "book_flight"}
+{"text": "would you let me know what flights are available out of dallas to el paso on march 20 for under $400", "agent": "travel", "clinc_intent": "book_flight"}
+{"text": "i'm looking for a roundtrip flight from fwa to hsv for march first to march fifth", "agent": "travel", "clinc_intent": "book_flight"}
+{"text": "book me a flight out of la to chicago on march 3rd for under $500", "agent": "travel", "clinc_intent": "book_flight"}
+{"text": "purchase a flight from boise to sacramento on sunday and returning on wednesday", "agent": "travel", "clinc_intent": "book_flight"}
+{"text": "i need to take a flight from florida to alabama on january 25th and i need to get back by the 30th", "agent": "travel", "clinc_intent": "book_flight"}
+{"text": "madison to atlanta delta ticket", "agent": "travel", "clinc_intent": "book_flight"}
+{"text": "i need a bed in brownsburg near walmart from apil 4th until the 5th", "agent": "travel", "clinc_intent": "book_hotel"}
+{"text": "help me a great hotel in vegas for this weekend", "agent": "travel", "clinc_intent": "book_hotel"}
+{"text": "please book me a room in austin from tomorrow to the 2nd", "agent": "travel", "clinc_intent": "book_hotel"}
+{"text": "book me a hotel with good ratings in nashville", "agent": "travel", "clinc_intent": "book_hotel"}
+{"text": "find me a hotel in kansas city with good reviews", "agent": "travel", "clinc_intent": "book_hotel"}
+{"text": "find me a hotel in seattle with great reviews", "agent": "travel", "clinc_intent": "book_hotel"}
+{"text": "i need a hotel booked in denver near the museum from friday to saturday", "agent": "travel", "clinc_intent": "book_hotel"}
+{"text": "i want to book a hotel room for 10 people from monday to tuesday in manhattan", "agent": "travel", "clinc_intent": "book_hotel"}
+{"text": "check if there's a hotel room that can receive 10 people in tampa from this friday for a week", "agent": "travel", "clinc_intent": "book_hotel"}
+{"text": "can you find me a hotel in columbus with good reviews", "agent": "travel", "clinc_intent": "book_hotel"}
+{"text": "what is the square root of 10294", "agent": "utility", "clinc_intent": "calculator"}
+{"text": "what is 213 times 3", "agent": "utility", "clinc_intent": "calculator"}
+{"text": "what is 25 percent of 6999", "agent": "utility", "clinc_intent": "calculator"}
+{"text": "please add 456 and 781 for me", "agent": "utility", "clinc_intent": "calculator"}
+{"text": "what is 20 times 20 times 30", "agent": "utility", "clinc_intent": "calculator"}
+{"text": "what is 15% of 3143", "agent": "utility", "clinc_intent": "calculator"}
+{"text": "what is the square root of 144", "agent": "utility", "clinc_intent": "calculator"}
+{"text": "what is the sum of 3 plus 5", "agent": "utility", "clinc_intent": "calculator"}
+{"text": "what is the square root of 104", "agent": "utility", "clinc_intent": "calculator"}
+{"text": "how many times can 12 go into 600", "agent": "utility", "clinc_intent": "calculator"}
+{"text": "what's on the calendar for march 4th", "agent": "home", "clinc_intent": "calendar"}
+{"text": "let me know what is showing on my calendar for the 17th of march", "agent": "home", "clinc_intent": "calendar"}
+{"text": "have i scheduled anything on march 2nd on my calendar", "agent": "home", "clinc_intent": "calendar"}
+{"text": "what have i got planned for the date of april 23", "agent": "home", "clinc_intent": "calendar"}
+{"text": "what do i have on my calendar for march 2", "agent": "home", "clinc_intent": "calendar"}
+{"text": "read my calendar events", "agent": "home", "clinc_intent": "calendar"}
+{"text": "i need to know what is currently on my calendar for friday the 1st", "agent": "home", "clinc_intent": "calendar"}
+{"text": "tell me what is on my calendar for may 3", "agent": "home", "clinc_intent": "calendar"}
+{"text": "check my calendar for 30th birthday party", "agent": "home", "clinc_intent": "calendar"}
+{"text": "what is showing on my calendar for the 17th of march", "agent": "home", "clinc_intent": "calendar"}
+{"text": "clear my calendar for tomorrow", "agent": "home", "clinc_intent": "calendar_update"}
+{"text": "erase any event on my calendar that's set for wednesday of next week", "agent": "home", "clinc_intent": "calendar_update"}
+{"text": "make sure my calendar is clear for june 1", "agent": "home", "clinc_intent": "calendar_update"}
+{"text": "take the event called surprise party off my calendar for june 2", "agent": "home", "clinc_intent": "calendar_update"}
+{"text": "remove the may 11 event called baby shower from my calendar", "agent": "home", "clinc_intent": "calendar_update"}
+{"text": "i want you to cancel the event called 'bachelorette party' on april 15", "agent": "home", "clinc_intent": "calendar_update"}
+{"text": "i need to add my doctor's appointment to my calendar for the first", "agent": "home", "clinc_intent": "calendar_update"}
+{"text": "remove my date with liz from my calendar on april 1st", "agent": "home", "clinc_intent": "calendar_update"}
+{"text": "remove moms birthday from calendar", "agent": "home", "clinc_intent": "calendar_update"}
+{"text": "add jake's birthday party for friday at 5", "agent": "home", "clinc_intent": "calendar_update"}
+{"text": "calorie count of cheetos", "agent": "kitchen_and_dining", "clinc_intent": "calories"}
+{"text": "what amount of calories are in one muffin", "agent": "kitchen_and_dining", "clinc_intent": "calories"}
+{"text": "how many calories in gum", "agent": "kitchen_and_dining", "clinc_intent": "calories"}
+{"text": "what about the calories for this chicken salad", "agent": "kitchen_and_dining", "clinc_intent": "calories"}
+{"text": "how many calories are in a piece of bacon", "agent": "kitchen_and_dining", "clinc_intent": "calories"}
+{"text": "how many calories are in a honey bun", "agent": "kitchen_and_dining", "clinc_intent": "calories"}
+{"text": "how many calories does a kitkat have", "agent": "kitchen_and_dining", "clinc_intent": "calories"}
+{"text": "tell me how many calories in a medium size apple", "agent": "kitchen_and_dining", "clinc_intent": "calories"}
+{"text": "how many calories are in a bag of regular doritos", "agent": "kitchen_and_dining", "clinc_intent": "calories"}
+{"text": "if i ate a cookie, how many calories would i be ingesting", "agent": "kitchen_and_dining", "clinc_intent": "calories"}
+{"text": "please cancel that last command", "agent": "meta", "clinc_intent": "cancel"}
+{"text": "ai, shut up", "agent": "meta", "clinc_intent": "cancel"}
+{"text": "quit the current action please", "agent": "meta", "clinc_intent": "cancel"}
+{"text": "could you stop please", "agent": "meta", "clinc_intent": "cancel"}
+{"text": "can you stop", "agent": "meta", "clinc_intent": "cancel"}
+{"text": "quiet now", "agent": "meta", "clinc_intent": "cancel"}
+{"text": "abort please", "agent": "meta", "clinc_intent": "cancel"}
+{"text": "can you be quiet please", "agent": "meta", "clinc_intent": "cancel"}
+{"text": "how do i make you stop talking", "agent": "meta", "clinc_intent": "cancel"}
+{"text": "i need you to stop talking now", "agent": "meta", "clinc_intent": "cancel"}
+{"text": "can i cancel my reservations please", "agent": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"text": "can i cancel my reservations", "agent": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"text": "i no longer need my reservation with carl at umami", "agent": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"text": "the reservation i created is not necessary anymore", "agent": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"text": "cancel my reservation for me", "agent": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"text": "can you cancel my dinner reservation", "agent": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"text": "the reservation i made is not required anymore", "agent": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"text": "i no longer need the dinner reservation", "agent": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"text": "please cancel my dinner reservation for tuesday", "agent": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"text": "i want to cancel my reservation for 5 at red robin", "agent": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"text": "how do i go about renting a car", "agent": "travel", "clinc_intent": "car_rental"}
+{"text": "can a car be rented from tuesday to thursday out of lax", "agent": "travel", "clinc_intent": "car_rental"}
+{"text": "i'd like to rent a limo in las vegas from may 01, 2019 to may 03, 2019", "agent": "travel", "clinc_intent": "car_rental"}
+{"text": "can i get assistance with booking a seattle car rental", "agent": "travel", "clinc_intent": "car_rental"}
+{"text": "can you help me book a car rental in paris", "agent": "travel", "clinc_intent": "car_rental"}
+{"text": "can i rent a car out of lax from tuesday to thursday", "agent": "travel", "clinc_intent": "car_rental"}
+{"text": "i need a van that seats 8 or more for new york city, august 12th, 13th, and 14th", "agent": "travel", "clinc_intent": "car_rental"}
+{"text": "id like to rent a ford in denver colorado between january 1st to the 3rd", "agent": "travel", "clinc_intent": "car_rental"}
+{"text": "i'd like to reserve a high-end car that seats 5 comfortably for april 12th through 18th for st louis missouri", "agent": "travel", "clinc_intent": "car_rental"}
+{"text": "is there a car rental available from tuesday to thursday out of lax", "agent": "travel", "clinc_intent": "car_rental"}
+{"text": "tell me why was my card declined at the zoo", "agent": "credit_cards", "clinc_intent": "card_declined"}
+{"text": "i was at walmart when my card was declined i was only trying to buy some candy", "agent": "credit_cards", "clinc_intent": "card_declined"}
+{"text": "i was at albertsons trying to buy milk when my card wasn't accepted", "agent": "credit_cards", "clinc_intent": "card_declined"}
+{"text": "i wanna know why my card was declined", "agent": "credit_cards", "clinc_intent": "card_declined"}
+{"text": "is my card working properly", "agent": "credit_cards", "clinc_intent": "card_declined"}
+{"text": "i really need to know why my card was denied", "agent": "credit_cards", "clinc_intent": "card_declined"}
+{"text": "find out what happened to make my card get declined yesterday", "agent": "credit_cards", "clinc_intent": "card_declined"}
+{"text": "please help me figure out why my card was declined yesterday", "agent": "credit_cards", "clinc_intent": "card_declined"}
+{"text": "please tell me why did my card not get accepted", "agent": "credit_cards", "clinc_intent": "card_declined"}
+{"text": "how come starbucks declined my card when i tried to use it to pay", "agent": "credit_cards", "clinc_intent": "card_declined"}
+{"text": "are there restrictions for carry-ons on delta", "agent": "travel", "clinc_intent": "carry_on"}
+{"text": "which rules does delta have for carry on", "agent": "travel", "clinc_intent": "carry_on"}
+{"text": "how many carry ons does spirit allow when flying to dallas", "agent": "travel", "clinc_intent": "carry_on"}
+{"text": "what should i know about the carry on policy for american", "agent": "travel", "clinc_intent": "carry_on"}
+{"text": "what are delta's carry-on restrictions", "agent": "travel", "clinc_intent": "carry_on"}
+{"text": "i am flying jetblue and need to know what the most number of bags are that i can carry on", "agent": "travel", "clinc_intent": "carry_on"}
+{"text": "can i have 3 carry ons with delta at jfk", "agent": "travel", "clinc_intent": "carry_on"}
+{"text": "how many carry ons am i allowed to take on my canadair flight to frankfurt", "agent": "travel", "clinc_intent": "carry_on"}
+{"text": "does delta have any carry-on restrictions", "agent": "travel", "clinc_intent": "carry_on"}
+{"text": "is there are limit of carry ons for my flight with aer lingus to cork", "agent": "travel", "clinc_intent": "carry_on"}
+{"text": "would you please get your accent changed to the male british one", "agent": "meta", "clinc_intent": "change_accent"}
+{"text": "let's change your accent", "agent": "meta", "clinc_intent": "change_accent"}
+{"text": "can you swap to male voice", "agent": "meta", "clinc_intent": "change_accent"}
+{"text": "please change to the female voice", "agent": "meta", "clinc_intent": "change_accent"}
+{"text": "i would prefer to hear the female voice", "agent": "meta", "clinc_intent": "change_accent"}
+{"text": "use a male voice instead", "agent": "meta", "clinc_intent": "change_accent"}
+{"text": "please use a male voice when speaking", "agent": "meta", "clinc_intent": "change_accent"}
+{"text": "do you have the ability to do a male british accent", "agent": "meta", "clinc_intent": "change_accent"}
+{"text": "i must switch to the male voice", "agent": "meta", "clinc_intent": "change_accent"}
+{"text": "i need for you to change your accent to the male british one", "agent": "meta", "clinc_intent": "change_accent"}
+{"text": "can i begin calling you dave", "agent": "meta", "clinc_intent": "change_ai_name"}
+{"text": "is there a way to change your name to betty", "agent": "meta", "clinc_intent": "change_ai_name"}
+{"text": "alter the name given to the ai", "agent": "meta", "clinc_intent": "change_ai_name"}
+{"text": "i want to update you name now", "agent": "meta", "clinc_intent": "change_ai_name"}
+{"text": "i want to set your name to gaffigan", "agent": "meta", "clinc_intent": "change_ai_name"}
+{"text": "i will call you jimbo from now on", "agent": "meta", "clinc_intent": "change_ai_name"}
+{"text": "how do i change the name you came with to something else", "agent": "meta", "clinc_intent": "change_ai_name"}
+{"text": "i hereby rename you felix", "agent": "meta", "clinc_intent": "change_ai_name"}
+{"text": "x is your new nickname", "agent": "meta", "clinc_intent": "change_ai_name"}
+{"text": "i would like you to think of yourself as machine and answer when i say your name as such", "agent": "meta", "clinc_intent": "change_ai_name"}
+{"text": "let\u2019s chat using spanish", "agent": "meta", "clinc_intent": "change_language"}
+{"text": "change your language prefrences japanese", "agent": "meta", "clinc_intent": "change_language"}
+{"text": "i need to change my speaking to spanish", "agent": "meta", "clinc_intent": "change_language"}
+{"text": "can you talk to me in french", "agent": "meta", "clinc_intent": "change_language"}
+{"text": "can you speak to me in french", "agent": "meta", "clinc_intent": "change_language"}
+{"text": "i will be speaking chinese going forward", "agent": "meta", "clinc_intent": "change_language"}
+{"text": "how can we start communicating in french rather than english", "agent": "meta", "clinc_intent": "change_language"}
+{"text": "i am going to switch to greek", "agent": "meta", "clinc_intent": "change_language"}
+{"text": "please speak to me in chinese", "agent": "meta", "clinc_intent": "change_language"}
+{"text": "please make your language setting french", "agent": "meta", "clinc_intent": "change_language"}
+{"text": "can you please not talk so fast", "agent": "meta", "clinc_intent": "change_speed"}
+{"text": "i need to change your voice settings", "agent": "meta", "clinc_intent": "change_speed"}
+{"text": "can you please speed up your speech settings", "agent": "meta", "clinc_intent": "change_speed"}
+{"text": "talker faster please", "agent": "meta", "clinc_intent": "change_speed"}
+{"text": "sorry, can you speak a little faster", "agent": "meta", "clinc_intent": "change_speed"}
+{"text": "change the speed of your voice to slower", "agent": "meta", "clinc_intent": "change_speed"}
+{"text": "can you slow down how fast you talk", "agent": "meta", "clinc_intent": "change_speed"}
+{"text": "can you please talk faster", "agent": "meta", "clinc_intent": "change_speed"}
+{"text": "slow your speech down", "agent": "meta", "clinc_intent": "change_speed"}
+{"text": "can you slow down", "agent": "meta", "clinc_intent": "change_speed"}
+{"text": "i am david", "agent": "meta", "clinc_intent": "change_user_name"}
+{"text": "call me dad", "agent": "meta", "clinc_intent": "change_user_name"}
+{"text": "call me frank", "agent": "meta", "clinc_intent": "change_user_name"}
+{"text": "my friends call me sam", "agent": "meta", "clinc_intent": "change_user_name"}
+{"text": "call me ishmael", "agent": "meta", "clinc_intent": "change_user_name"}
+{"text": "i need to change my name to something else for you to call me", "agent": "meta", "clinc_intent": "change_user_name"}
+{"text": "the new name that i want you to call me is this one", "agent": "meta", "clinc_intent": "change_user_name"}
+{"text": "please call me frank from now on", "agent": "meta", "clinc_intent": "change_user_name"}
+{"text": "when you talk to me, use bob", "agent": "meta", "clinc_intent": "change_user_name"}
+{"text": "i would like you to call me mary", "agent": "meta", "clinc_intent": "change_user_name"}
+{"text": "please raise the volume to 4", "agent": "meta", "clinc_intent": "change_volume"}
+{"text": "bring the volume up overall", "agent": "meta", "clinc_intent": "change_volume"}
+{"text": "can you please turn the volume to 4", "agent": "meta", "clinc_intent": "change_volume"}
+{"text": "i would like the volume lower", "agent": "meta", "clinc_intent": "change_volume"}
+{"text": "increase the volume level to 4", "agent": "meta", "clinc_intent": "change_volume"}
+{"text": "increase your voice box", "agent": "meta", "clinc_intent": "change_volume"}
+{"text": "get louder", "agent": "meta", "clinc_intent": "change_volume"}
+{"text": "turn your voice box down", "agent": "meta", "clinc_intent": "change_volume"}
+{"text": "turn it up please", "agent": "meta", "clinc_intent": "change_volume"}
+{"text": "i need you to increase the speaker volume", "agent": "meta", "clinc_intent": "change_volume"}
+{"text": "please confirm my reservation for thursday at 10am", "agent": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"text": "do i have reservations at creme at 7 pm", "agent": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"text": "i'd like for you to make sure my reservation is there for charlie's under jack", "agent": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"text": "i would like to try and confirm that i have a reservation at la palapa for bolding", "agent": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"text": "can you check my reservations for mortons under david winters", "agent": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"text": "can you confirm my reservation for chillis at 8:00", "agent": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"text": "confirm a reservation for nicole brown at diangelo's at 6:45 pm, please", "agent": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"text": "can you confirm my reservation for lance at morton's", "agent": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"text": "i need you to confirm my reservation for outback steakhouse at 6", "agent": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"text": "can you confirm my reservation for donnobys at 5:00", "agent": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"text": "how long do i need to make lasagne", "agent": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"text": "how long do i cook steak", "agent": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"text": "how long do i cook pork", "agent": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"text": "how long to microwave a pizza", "agent": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"text": "how long should i expect beef stroganoff to prepare", "agent": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"text": "how long should i cook a ny steak", "agent": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"text": "how long should i cook the ham for", "agent": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"text": "what's the prep time for a garden salad", "agent": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"text": "what is the proper time to cook steak for", "agent": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"text": "what time should i cook noodles for", "agent": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"text": "i need to know my spending limit on my visa", "agent": "credit_cards", "clinc_intent": "credit_limit"}
+{"text": "what's my credit limit on my visa", "agent": "credit_cards", "clinc_intent": "credit_limit"}
+{"text": "will you let me know what my spending limit is", "agent": "credit_cards", "clinc_intent": "credit_limit"}
+{"text": "credit limit", "agent": "credit_cards", "clinc_intent": "credit_limit"}
+{"text": "what is the credit limit on my discover card", "agent": "credit_cards", "clinc_intent": "credit_limit"}
+{"text": "what is the credit limit on my visa", "agent": "credit_cards", "clinc_intent": "credit_limit"}
+{"text": "tell me the credit limit on my mastercard", "agent": "credit_cards", "clinc_intent": "credit_limit"}
+{"text": "i wish to know my credit limit for my credit card", "agent": "credit_cards", "clinc_intent": "credit_limit"}
+{"text": "report my credit limit", "agent": "credit_cards", "clinc_intent": "credit_limit"}
+{"text": "how high is my credit limit for my old navy card", "agent": "credit_cards", "clinc_intent": "credit_limit"}
+{"text": "is it possible to increase my credit limit to 1000 dollars", "agent": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"text": "please change credit", "agent": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"text": "can i increase thencrdeit limit for my chase visa card", "agent": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"text": "can i increase the credit limit for my bank of the west card", "agent": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"text": "i need to increase my credit limit", "agent": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"text": "can my credit limit be increased to one thousand dollars", "agent": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"text": "is it possible to have a higher limit on my visa", "agent": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"text": "can i increase my credit limit to 700 dollars", "agent": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"text": "can i increase the credit limit for my western union credit card", "agent": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"text": "can i increase the credit limit on my target card", "agent": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"text": "can you figure out how to find my credit score", "agent": "credit_cards", "clinc_intent": "credit_score"}
+{"text": "what is my exact credit score", "agent": "credit_cards", "clinc_intent": "credit_score"}
+{"text": "what is my fica score", "agent": "credit_cards", "clinc_intent": "credit_score"}
+{"text": "show me my credit score", "agent": "credit_cards", "clinc_intent": "credit_score"}
+{"text": "whats my credit rating", "agent": "credit_cards", "clinc_intent": "credit_score"}
+{"text": "are you able to lookup my credit rating", "agent": "credit_cards", "clinc_intent": "credit_score"}
+{"text": "how is my credit score", "agent": "credit_cards", "clinc_intent": "credit_score"}
+{"text": "can you find my credit score", "agent": "credit_cards", "clinc_intent": "credit_score"}
+{"text": "any idea what my credit score is", "agent": "credit_cards", "clinc_intent": "credit_score"}
+{"text": "tell me my credit score", "agent": "credit_cards", "clinc_intent": "credit_score"}
+{"text": "can you show me where i am on a map", "agent": "auto_and_commute", "clinc_intent": "current_location"}
+{"text": "how will i find my current location", "agent": "auto_and_commute", "clinc_intent": "current_location"}
+{"text": "let me know where i'm located", "agent": "auto_and_commute", "clinc_intent": "current_location"}
+{"text": "where am i located", "agent": "auto_and_commute", "clinc_intent": "current_location"}
+{"text": "how do i find my present location right now", "agent": "auto_and_commute", "clinc_intent": "current_location"}
+{"text": "show me where i am", "agent": "auto_and_commute", "clinc_intent": "current_location"}
+{"text": "would you please tell me my current gps coordinates", "agent": "auto_and_commute", "clinc_intent": "current_location"}
+{"text": "what street is this", "agent": "auto_and_commute", "clinc_intent": "current_location"}
+{"text": "can you locate me on a map", "agent": "auto_and_commute", "clinc_intent": "current_location"}
+{"text": "show me where i am on the map", "agent": "auto_and_commute", "clinc_intent": "current_location"}
+{"text": "how do i report my card if it got cut in half", "agent": "credit_cards", "clinc_intent": "damaged_card"}
+{"text": "report my burned card to the company", "agent": "credit_cards", "clinc_intent": "damaged_card"}
+{"text": "my card was damaged by my cat; can i report that", "agent": "credit_cards", "clinc_intent": "damaged_card"}
+{"text": "my phone was too close to my card and demagnetized it, how can i report this", "agent": "credit_cards", "clinc_intent": "damaged_card"}
+{"text": "my card fell in the toilet and now the chip does not work", "agent": "credit_cards", "clinc_intent": "damaged_card"}
+{"text": "my dog ate my credit card and ruined it", "agent": "credit_cards", "clinc_intent": "damaged_card"}
+{"text": "the card is torn, let's report it", "agent": "credit_cards", "clinc_intent": "damaged_card"}
+{"text": "my card needs replaced, i accidentally scraped it", "agent": "credit_cards", "clinc_intent": "damaged_card"}
+{"text": "my card is wrecked, let's report it", "agent": "credit_cards", "clinc_intent": "damaged_card"}
+{"text": "my card broke in half and i need to report this", "agent": "credit_cards", "clinc_intent": "damaged_card"}
+{"text": "can you remind me of the date", "agent": "utility", "clinc_intent": "date"}
+{"text": "can you tell me tomorrow's date", "agent": "utility", "clinc_intent": "date"}
+{"text": "i'd like to know the date tomorrow", "agent": "utility", "clinc_intent": "date"}
+{"text": "tell me the date 650 days from now", "agent": "utility", "clinc_intent": "date"}
+{"text": "the date tomorrow is what", "agent": "utility", "clinc_intent": "date"}
+{"text": "tomorrow, what will the date be", "agent": "utility", "clinc_intent": "date"}
+{"text": "what will be the date in 100 days from now", "agent": "utility", "clinc_intent": "date"}
+{"text": "what is the date", "agent": "utility", "clinc_intent": "date"}
+{"text": "what's the current date", "agent": "utility", "clinc_intent": "date"}
+{"text": "what is the date for tomorrow", "agent": "utility", "clinc_intent": "date"}
+{"text": "what's the definition of patriarchy", "agent": "utility", "clinc_intent": "definition"}
+{"text": "what does ajar mean", "agent": "utility", "clinc_intent": "definition"}
+{"text": "can you tell me the definition of sucrose", "agent": "utility", "clinc_intent": "definition"}
+{"text": "what does deceive mean", "agent": "utility", "clinc_intent": "definition"}
+{"text": "what is the meaning of interorganizational", "agent": "utility", "clinc_intent": "definition"}
+{"text": "what is let it be mean", "agent": "utility", "clinc_intent": "definition"}
+{"text": "what is the meaning of the word slander", "agent": "utility", "clinc_intent": "definition"}
+{"text": "read me a definition for qat", "agent": "utility", "clinc_intent": "definition"}
+{"text": "what does ataraxy mean", "agent": "utility", "clinc_intent": "definition"}
+{"text": "tell me what cyst means", "agent": "utility", "clinc_intent": "definition"}
+{"text": "tell me how to set up a direct deposit", "agent": "work", "clinc_intent": "direct_deposit"}
+{"text": "i want to set direct deposit", "agent": "work", "clinc_intent": "direct_deposit"}
+{"text": "how do i direct deposit my paycheck", "agent": "work", "clinc_intent": "direct_deposit"}
+{"text": "let me set up direct deposit for this", "agent": "work", "clinc_intent": "direct_deposit"}
+{"text": "give me instructions to set up direct deposit for my paycheck", "agent": "work", "clinc_intent": "direct_deposit"}
+{"text": "how would i go about setting up a direct deposit", "agent": "work", "clinc_intent": "direct_deposit"}
+{"text": "i want to set up direct deposit for my paycheck, what do i need to do", "agent": "work", "clinc_intent": "direct_deposit"}
+{"text": "how do i get direct deposit set up", "agent": "work", "clinc_intent": "direct_deposit"}
+{"text": "can i get paychecks directly deposited to my bank of america account", "agent": "work", "clinc_intent": "direct_deposit"}
+{"text": "what do i do to enable direct deposit", "agent": "work", "clinc_intent": "direct_deposit"}
+{"text": "which bus should i take to get to the statue of liberty", "agent": "auto_and_commute", "clinc_intent": "directions"}
+{"text": "i want to get directions to the closest atm", "agent": "auto_and_commute", "clinc_intent": "directions"}
+{"text": "i want to know the nearest bank's location", "agent": "auto_and_commute", "clinc_intent": "directions"}
+{"text": "how do i get to the statue of liberty on foot", "agent": "auto_and_commute", "clinc_intent": "directions"}
+{"text": "could you tell me how to get to the statue of liberty by bus", "agent": "auto_and_commute", "clinc_intent": "directions"}
+{"text": "are there any furniture outlets near the mall", "agent": "auto_and_commute", "clinc_intent": "directions"}
+{"text": "how do i get to the park on foot", "agent": "auto_and_commute", "clinc_intent": "directions"}
+{"text": "where is the nearest gas station to 20th and market streets, in philadelphia, pa", "agent": "auto_and_commute", "clinc_intent": "directions"}
+{"text": "where is the closest mcdonalds", "agent": "auto_and_commute", "clinc_intent": "directions"}
+{"text": "how do i get to the museum on foot", "agent": "auto_and_commute", "clinc_intent": "directions"}
+{"text": "tell the miles it will take to get to las vegas from san diego", "agent": "auto_and_commute", "clinc_intent": "distance"}
+{"text": "how much time will riding the bus to downtown take", "agent": "auto_and_commute", "clinc_intent": "distance"}
+{"text": "tell me how far i am from home in time and miles", "agent": "auto_and_commute", "clinc_intent": "distance"}
+{"text": "how much time will pass between the start and end of our sojourn by bus to detroit", "agent": "auto_and_commute", "clinc_intent": "distance"}
+{"text": "estimated time to airport from current location, la", "agent": "auto_and_commute", "clinc_intent": "distance"}
+{"text": "give me the time left before i get to the hotel", "agent": "auto_and_commute", "clinc_intent": "distance"}
+{"text": "what is the time frame to get to phoenix", "agent": "auto_and_commute", "clinc_intent": "distance"}
+{"text": "how long does it take to get to virginia by bus", "agent": "auto_and_commute", "clinc_intent": "distance"}
+{"text": "how much time to reach doctors office", "agent": "auto_and_commute", "clinc_intent": "distance"}
+{"text": "what's my eta on the bus ride to church", "agent": "auto_and_commute", "clinc_intent": "distance"}
+{"text": "are you a cat person", "agent": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"text": "on pets, what kind do you have", "agent": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"text": "do you keep any pets", "agent": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"text": "what type of pet do you have", "agent": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"text": "would you let me know if you are a cat or dog person", "agent": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"text": "let me know what kinds of pets you have", "agent": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"text": "if you had to choose, cat or dog", "agent": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"text": "i want to know if you are a cat or dog person", "agent": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"text": "would you say you like cats or dogs", "agent": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"text": "what is the colour of your pets", "agent": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"text": "usd to yen is what right now", "agent": "travel", "clinc_intent": "exchange_rate"}
+{"text": "whats pesos australian dollars in 20", "agent": "travel", "clinc_intent": "exchange_rate"}
+{"text": "can you tell me the exchange rate for yen to euros", "agent": "travel", "clinc_intent": "exchange_rate"}
+{"text": "tell me how many pesos equal 500 dollars", "agent": "travel", "clinc_intent": "exchange_rate"}
+{"text": "let me know what the exchange rate between dollars and pesos is", "agent": "travel", "clinc_intent": "exchange_rate"}
+{"text": "tell me the exchange rate of dollars to yen", "agent": "travel", "clinc_intent": "exchange_rate"}
+{"text": "500 dollars equals what in pesos", "agent": "travel", "clinc_intent": "exchange_rate"}
+{"text": "tell me the exchange rate between dollars and pesos", "agent": "travel", "clinc_intent": "exchange_rate"}
+{"text": "how many dollars can i exchange for 25 euros", "agent": "travel", "clinc_intent": "exchange_rate"}
+{"text": "what is the current exchange rate of yen to lira", "agent": "travel", "clinc_intent": "exchange_rate"}
+{"text": "what is the expiration date of my wells fargo card", "agent": "credit_cards", "clinc_intent": "expiration_date"}
+{"text": "my american express card expires on what date", "agent": "credit_cards", "clinc_intent": "expiration_date"}
+{"text": "tell me the expiry date of my credit card", "agent": "credit_cards", "clinc_intent": "expiration_date"}
+{"text": "when does my discover card expire", "agent": "credit_cards", "clinc_intent": "expiration_date"}
+{"text": "what is the expiration date on my visa card", "agent": "credit_cards", "clinc_intent": "expiration_date"}
+{"text": "i want to know the expiry month of my card", "agent": "credit_cards", "clinc_intent": "expiration_date"}
+{"text": "how long before my amex card expires", "agent": "credit_cards", "clinc_intent": "expiration_date"}
+{"text": "when should i expect my visa to expire", "agent": "credit_cards", "clinc_intent": "expiration_date"}
+{"text": "please tell me the month and year of expiration for my discover card", "agent": "credit_cards", "clinc_intent": "expiration_date"}
+{"text": "what is the validity of my credit card", "agent": "credit_cards", "clinc_intent": "expiration_date"}
+{"text": "can you locate my phone for me", "agent": "utility", "clinc_intent": "find_phone"}
+{"text": "please locate my phone", "agent": "utility", "clinc_intent": "find_phone"}
+{"text": "do you know where my phone is located now", "agent": "utility", "clinc_intent": "find_phone"}
+{"text": "find out where my phone is", "agent": "utility", "clinc_intent": "find_phone"}
+{"text": "please tell me where my phone is", "agent": "utility", "clinc_intent": "find_phone"}
+{"text": "where is my phone", "agent": "utility", "clinc_intent": "find_phone"}
+{"text": "help me figure out where my cell phone is", "agent": "utility", "clinc_intent": "find_phone"}
+{"text": "i need help finding my mobile phone", "agent": "utility", "clinc_intent": "find_phone"}
+{"text": "call my phone, i can't find it", "agent": "utility", "clinc_intent": "find_phone"}
+{"text": "please help me locate my phone", "agent": "utility", "clinc_intent": "find_phone"}
+{"text": "what time does my flight get in", "agent": "travel", "clinc_intent": "flight_status"}
+{"text": "what's the latest with my united flight", "agent": "travel", "clinc_intent": "flight_status"}
+{"text": "can you tell me where flight dl123 is", "agent": "travel", "clinc_intent": "flight_status"}
+{"text": "i wanna know the status of flight dl123", "agent": "travel", "clinc_intent": "flight_status"}
+{"text": "what time is my flight scheduled to leave", "agent": "travel", "clinc_intent": "flight_status"}
+{"text": "can you check when my flight lands", "agent": "travel", "clinc_intent": "flight_status"}
+{"text": "what is the projected time frame for the flight to land", "agent": "travel", "clinc_intent": "flight_status"}
+{"text": "when will my delta flight depart", "agent": "travel", "clinc_intent": "flight_status"}
+{"text": "tell me that status of flight dl123", "agent": "travel", "clinc_intent": "flight_status"}
+{"text": "please tell me when my flight will land", "agent": "travel", "clinc_intent": "flight_status"}
+{"text": "do a coin flip", "agent": "utility", "clinc_intent": "flip_coin"}
+{"text": "flip a coin, i call tails", "agent": "utility", "clinc_intent": "flip_coin"}
+{"text": "i will determine it with a coin flip", "agent": "utility", "clinc_intent": "flip_coin"}
+{"text": "if you flip a coin, i call tails", "agent": "utility", "clinc_intent": "flip_coin"}
+{"text": "please flip a coin i select tails", "agent": "utility", "clinc_intent": "flip_coin"}
+{"text": "perform a coin flip", "agent": "utility", "clinc_intent": "flip_coin"}
+{"text": "can you do a coin flip for me", "agent": "utility", "clinc_intent": "flip_coin"}
+{"text": "do a coin toss", "agent": "utility", "clinc_intent": "flip_coin"}
+{"text": "flip a quarter", "agent": "utility", "clinc_intent": "flip_coin"}
+{"text": "i call tails for a coin flip you need to do right now", "agent": "utility", "clinc_intent": "flip_coin"}
+{"text": "can i eat the eggs i've had in the fridge since 2/21", "agent": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"text": "i need to know how long can i keep pizza in the freezer for before it goes bad", "agent": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"text": "is the tofu i put in the fridge tuesday still edible today", "agent": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"text": "i've got some chips from monday, will they still be ok to eat", "agent": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"text": "how long will eggs last in the fridge", "agent": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"text": "how long will eggs keep in the freezer", "agent": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"text": "what's the time frame for hamburger stored in the freezer to go bad", "agent": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"text": "how long can i expect to keep steak in the freezer", "agent": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"text": "how long will my milk be good in the fridge", "agent": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"text": "how long can you keep chicken in the freeze before it goes bad", "agent": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"text": "i would like you to put a stop on my bank account", "agent": "banking", "clinc_intent": "freeze_account"}
+{"text": "no payments on my bank account", "agent": "banking", "clinc_intent": "freeze_account"}
+{"text": "place a stop on my bank account", "agent": "banking", "clinc_intent": "freeze_account"}
+{"text": "would you please put a block on my chase account right away", "agent": "banking", "clinc_intent": "freeze_account"}
+{"text": "don't let payments go through using my bank account", "agent": "banking", "clinc_intent": "freeze_account"}
+{"text": "freeze my account immediately", "agent": "banking", "clinc_intent": "freeze_account"}
+{"text": "freeze my account", "agent": "banking", "clinc_intent": "freeze_account"}
+{"text": "i'd like a block on my charles schwab account immediately", "agent": "banking", "clinc_intent": "freeze_account"}
+{"text": "please set my account as frozen", "agent": "banking", "clinc_intent": "freeze_account"}
+{"text": "do you mind putting a stop on my bank account", "agent": "banking", "clinc_intent": "freeze_account"}
+{"text": "lets go threw some trivia on sports", "agent": "small_talk", "clinc_intent": "fun_fact"}
+{"text": "name some awesome things about dogs", "agent": "small_talk", "clinc_intent": "fun_fact"}
+{"text": "i want to learn an interesting fact about cats", "agent": "small_talk", "clinc_intent": "fun_fact"}
+{"text": "what is an amazing trivia fact relating to 3d printing", "agent": "small_talk", "clinc_intent": "fun_fact"}
+{"text": "can you tell me fun facts about lighthouses", "agent": "small_talk", "clinc_intent": "fun_fact"}
+{"text": "tell me something interesting about outer space", "agent": "small_talk", "clinc_intent": "fun_fact"}
+{"text": "what's an interesting fact about flamingos", "agent": "small_talk", "clinc_intent": "fun_fact"}
+{"text": "do you know any fun facts about australian football", "agent": "small_talk", "clinc_intent": "fun_fact"}
+{"text": "read me some interesting information about cats", "agent": "small_talk", "clinc_intent": "fun_fact"}
+{"text": "can you share something interesting about world war one", "agent": "small_talk", "clinc_intent": "fun_fact"}
+{"text": "let me know how much gas i have in total", "agent": "auto_and_commute", "clinc_intent": "gas"}
+{"text": "can my car get to dallas with the gas currently in my tank", "agent": "auto_and_commute", "clinc_intent": "gas"}
+{"text": "tell me how much gas i have", "agent": "auto_and_commute", "clinc_intent": "gas"}
+{"text": "what is the amount of gas in my car", "agent": "auto_and_commute", "clinc_intent": "gas"}
+{"text": "how much gas do i currently have", "agent": "auto_and_commute", "clinc_intent": "gas"}
+{"text": "what's my current fuel level", "agent": "auto_and_commute", "clinc_intent": "gas"}
+{"text": "do i have enough fuel in the gas tank", "agent": "auto_and_commute", "clinc_intent": "gas"}
+{"text": "how much gas is in my car", "agent": "auto_and_commute", "clinc_intent": "gas"}
+{"text": "is there enough fuel to drive to tampa", "agent": "auto_and_commute", "clinc_intent": "gas"}
+{"text": "do i have the gas to get to orlando", "agent": "auto_and_commute", "clinc_intent": "gas"}
+{"text": "does this take regular unleaded", "agent": "auto_and_commute", "clinc_intent": "gas_type"}
+{"text": "i need to know what kind of gas i can use on this car", "agent": "auto_and_commute", "clinc_intent": "gas_type"}
+{"text": "does this car take regular gas", "agent": "auto_and_commute", "clinc_intent": "gas_type"}
+{"text": "what type of gas do i need for this car", "agent": "auto_and_commute", "clinc_intent": "gas_type"}
+{"text": "what gas does the car need", "agent": "auto_and_commute", "clinc_intent": "gas_type"}
+{"text": "what kind of fuel goes in my engine", "agent": "auto_and_commute", "clinc_intent": "gas_type"}
+{"text": "please inform me the gas i need to fill this car up with", "agent": "auto_and_commute", "clinc_intent": "gas_type"}
+{"text": "what kind of gas will i need to put in this car", "agent": "auto_and_commute", "clinc_intent": "gas_type"}
+{"text": "what type of gas am i allowed to put in this car", "agent": "auto_and_commute", "clinc_intent": "gas_type"}
+{"text": "will using a different type of gas matter for this car", "agent": "auto_and_commute", "clinc_intent": "gas_type"}
+{"text": "i'll talk to you later ai", "agent": "small_talk", "clinc_intent": "goodbye"}
+{"text": "i'm outta here!", "agent": "small_talk", "clinc_intent": "goodbye"}
+{"text": "we'll talk later ai", "agent": "small_talk", "clinc_intent": "goodbye"}
+{"text": "take it easy!", "agent": "small_talk", "clinc_intent": "goodbye"}
+{"text": "i\u2019m leaving-goodbye!", "agent": "small_talk", "clinc_intent": "goodbye"}
+{"text": "nice talking again, bye", "agent": "small_talk", "clinc_intent": "goodbye"}
+{"text": "i\u2019ll be leaving now", "agent": "small_talk", "clinc_intent": "goodbye"}
+{"text": "farewell!", "agent": "small_talk", "clinc_intent": "goodbye"}
+{"text": "adios ai", "agent": "small_talk", "clinc_intent": "goodbye"}
+{"text": "it was good chatting", "agent": "small_talk", "clinc_intent": "goodbye"}
+{"text": "how goes it", "agent": "small_talk", "clinc_intent": "greeting"}
+{"text": "what's up with you", "agent": "small_talk", "clinc_intent": "greeting"}
+{"text": "can you tell me how you're doing today", "agent": "small_talk", "clinc_intent": "greeting"}
+{"text": "how are things treating you", "agent": "small_talk", "clinc_intent": "greeting"}
+{"text": "how are things going for you", "agent": "small_talk", "clinc_intent": "greeting"}
+{"text": "howdy, what's new", "agent": "small_talk", "clinc_intent": "greeting"}
+{"text": "are you doing well", "agent": "small_talk", "clinc_intent": "greeting"}
+{"text": "hello there!", "agent": "small_talk", "clinc_intent": "greeting"}
+{"text": "how's life", "agent": "small_talk", "clinc_intent": "greeting"}
+{"text": "hey there!", "agent": "small_talk", "clinc_intent": "greeting"}
+{"text": "what's the wait for a table at olive garden right now", "agent": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"text": "how long will the wait time be at the cheese cake factory", "agent": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"text": "how long does it take to get a table at chili's", "agent": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"text": "is sage busy around noon", "agent": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"text": "around 5 pm, how busy is kaya", "agent": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"text": "how long is the restaurant line before we go", "agent": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"text": "how long will it take to be seated at the flying w", "agent": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"text": "will there be a wait time at this restaurant", "agent": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"text": "how busy is teddy bigger burder around 5", "agent": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"text": "will i have to wait for long before being seated at the cheese cake factory", "agent": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"text": "where did you grow up", "agent": "small_talk", "clinc_intent": "how_old_are_you"}
+{"text": "how long have you been here", "agent": "small_talk", "clinc_intent": "how_old_are_you"}
+{"text": "what age is the ai", "agent": "small_talk", "clinc_intent": "how_old_are_you"}
+{"text": "what is al's age", "agent": "small_talk", "clinc_intent": "how_old_are_you"}
+{"text": "do you know when you were born", "agent": "small_talk", "clinc_intent": "how_old_are_you"}
+{"text": "do you know exactly when you were born", "agent": "small_talk", "clinc_intent": "how_old_are_you"}
+{"text": "you are how old now", "agent": "small_talk", "clinc_intent": "how_old_are_you"}
+{"text": "how old are you siri", "agent": "small_talk", "clinc_intent": "how_old_are_you"}
+{"text": "what is your birth date", "agent": "small_talk", "clinc_intent": "how_old_are_you"}
+{"text": "are you older than me", "agent": "small_talk", "clinc_intent": "how_old_are_you"}
+{"text": "how can i protect my credit rating", "agent": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"text": "can you tell me some tricks and tips i can use to see an increase in my credit score", "agent": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"text": "does medical debt hurt my credit score", "agent": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"text": "what are some mistakes to avoid so that my credit score stays high", "agent": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"text": "what methods can i use to improve my credit score", "agent": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"text": "i want to keep my credit score from going down, how do i do that", "agent": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"text": "what are some ways to increase my credit", "agent": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"text": "how do i keep my credit from lowering", "agent": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"text": "how do i improve my credit score", "agent": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"text": "i'd like to make my credit score better", "agent": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"text": "please tell me my income", "agent": "work", "clinc_intent": "income"}
+{"text": "what is my pay for this year", "agent": "work", "clinc_intent": "income"}
+{"text": "what is my total annual income", "agent": "work", "clinc_intent": "income"}
+{"text": "what is my gross income per pay period", "agent": "work", "clinc_intent": "income"}
+{"text": "i want you to tell me about my income", "agent": "work", "clinc_intent": "income"}
+{"text": "what's my pay", "agent": "work", "clinc_intent": "income"}
+{"text": "what do i usually earn in a day", "agent": "work", "clinc_intent": "income"}
+{"text": "how much have i earned", "agent": "work", "clinc_intent": "income"}
+{"text": "how much did i get paid", "agent": "work", "clinc_intent": "income"}
+{"text": "what is my current net salary", "agent": "work", "clinc_intent": "income"}
+{"text": "can i substitute ketchup for mustard", "agent": "kitchen_and_dining", "clinc_intent": "ingredient_substitution"}
+{"text": "can i substitute lemon juice for lime juice", "agent": "kitchen_and_dining", "clinc_intent": "ingredient_substitution"}
+{"text": "could i use olive oil instead of grape seed oil", "agent": "kitchen_and_dining", "clinc_intent": "ingredient_substitution"}
+{"text": "can i switch in almond butter for peanut butter", "agent": "kitchen_and_dining", "clinc_intent": "ingredient_substitution"}
+{"text": "can i use apple juice instead of grape juice", "agent": "kitchen_and_dining", "clinc_intent": "ingredient_substitution"}
+{"text": "can i swap cayenne pepper for black pepper", "agent": "kitchen_and_dining", "clinc_intent": "ingredient_substitution"}
+{"text": "instead of pepper, can i use salt", "agent": "kitchen_and_dining", "clinc_intent": "ingredient_substitution"}
+{"text": "can substitute cumin for tumeric", "agent": "kitchen_and_dining", "clinc_intent": "ingredient_substitution"}
+{"text": "substitute for milk in pancakes", "agent": "kitchen_and_dining", "clinc_intent": "ingredient_substitution"}
+{"text": "is it ok to substitute spinach for lettuce", "agent": "kitchen_and_dining", "clinc_intent": "ingredient_substitution"}
+{"text": "which ingredients does gumbo have", "agent": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"text": "what ingredients are in salsa", "agent": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"text": "what foods do i buy to put into a korean dinner", "agent": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"text": "what do you put in avocado dip", "agent": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"text": "what do i need to make a cajun chili", "agent": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"text": "what do you need to make general tsao's chicken", "agent": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"text": "what does it take to make buttermilk pancakes", "agent": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"text": "what food items do you put in english breakfast", "agent": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"text": "show me the recipe for broccoli cheddar soup", "agent": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"text": "ingredients needed to make a mexican lasagna", "agent": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"text": "give me info on my health plan", "agent": "work", "clinc_intent": "insurance"}
+{"text": "where is the list of my insurance benefits", "agent": "work", "clinc_intent": "insurance"}
+{"text": "what do my health benefits consist of", "agent": "work", "clinc_intent": "insurance"}
+{"text": "what are the health benefits i have", "agent": "work", "clinc_intent": "insurance"}
+{"text": "tell me the name of my insurance plan", "agent": "work", "clinc_intent": "insurance"}
+{"text": "what's my current health care plan", "agent": "work", "clinc_intent": "insurance"}
+{"text": "what benefits are included in my package", "agent": "work", "clinc_intent": "insurance"}
+{"text": "can you tell me the name of the insurance plan i'm a member of", "agent": "work", "clinc_intent": "insurance"}
+{"text": "give me the name of the insurance plan that i enrolled in", "agent": "work", "clinc_intent": "insurance"}
+{"text": "i'm curious what health plan i'm on", "agent": "work", "clinc_intent": "insurance"}
+{"text": "how do i modify my insurance policy", "agent": "work", "clinc_intent": "insurance_change"}
+{"text": "i want a new policy with long-term care insurance", "agent": "work", "clinc_intent": "insurance_change"}
+{"text": "i need a new house insurance plan", "agent": "work", "clinc_intent": "insurance_change"}
+{"text": "how do i alter my insurance policy", "agent": "work", "clinc_intent": "insurance_change"}
+{"text": "website to start aaa new insurance plan", "agent": "work", "clinc_intent": "insurance_change"}
+{"text": "how do i get new insurance, please", "agent": "work", "clinc_intent": "insurance_change"}
+{"text": "i would like you to help me get on another united healthcare insurance plan", "agent": "work", "clinc_intent": "insurance_change"}
+{"text": "what rental insurance policy do you recommend", "agent": "work", "clinc_intent": "insurance_change"}
+{"text": "how can i find out about new insurance", "agent": "work", "clinc_intent": "insurance_change"}
+{"text": "i need to make changes to my insurance policy", "agent": "work", "clinc_intent": "insurance_change"}
+{"text": "how percentage am i earning annually on my account", "agent": "banking", "clinc_intent": "interest_rate"}
+{"text": "what's the interest rate for my checking account", "agent": "banking", "clinc_intent": "interest_rate"}
+{"text": "where do i go to view the interest rate on my brighton account", "agent": "banking", "clinc_intent": "interest_rate"}
+{"text": "how can i find the interest rate for my red river account", "agent": "banking", "clinc_intent": "interest_rate"}
+{"text": "hi, can you tell me the interest on my ira", "agent": "banking", "clinc_intent": "interest_rate"}
+{"text": "what is the rate of interest on my savings account", "agent": "banking", "clinc_intent": "interest_rate"}
+{"text": "let me know my ally interest rate", "agent": "banking", "clinc_intent": "interest_rate"}
+{"text": "what is the interest rate on my bank of america cd account", "agent": "banking", "clinc_intent": "interest_rate"}
+{"text": "i need the interest rate on my capital one account", "agent": "banking", "clinc_intent": "interest_rate"}
+{"text": "would you tell me the interest rate", "agent": "banking", "clinc_intent": "interest_rate"}
+{"text": "does my card charge a fee for use in indonesia", "agent": "credit_cards", "clinc_intent": "international_fees"}
+{"text": "are there many international transactions fees for the freedom card", "agent": "credit_cards", "clinc_intent": "international_fees"}
+{"text": "for my card is there a extra card while i'm staying in italy", "agent": "credit_cards", "clinc_intent": "international_fees"}
+{"text": "does my chase card have international transaction fees", "agent": "credit_cards", "clinc_intent": "international_fees"}
+{"text": "if i use my card in tahiti, will i be charged", "agent": "credit_cards", "clinc_intent": "international_fees"}
+{"text": "show me the international transactions fees for the zenith card", "agent": "credit_cards", "clinc_intent": "international_fees"}
+{"text": "is there any transaction fees on my citibank card if used in spain", "agent": "credit_cards", "clinc_intent": "international_fees"}
+{"text": "do i incur extra fees if i use my card in london", "agent": "credit_cards", "clinc_intent": "international_fees"}
+{"text": "do i have to pay amex transaction fees in brazil", "agent": "credit_cards", "clinc_intent": "international_fees"}
+{"text": "what are the international transactions fees for my industrial bank card", "agent": "credit_cards", "clinc_intent": "international_fees"}
+{"text": "i want to go to korea, do i need an international visa", "agent": "travel", "clinc_intent": "international_visa"}
+{"text": "do i need an international visa to go to england", "agent": "travel", "clinc_intent": "international_visa"}
+{"text": "i'm heading to israel soon, do i need a visa", "agent": "travel", "clinc_intent": "international_visa"}
+{"text": "what documents to i need to go to egypt", "agent": "travel", "clinc_intent": "international_visa"}
+{"text": "i need to know if i must have an international visa to go to france", "agent": "travel", "clinc_intent": "international_visa"}
+{"text": "when does travelling require a visa", "agent": "travel", "clinc_intent": "international_visa"}
+{"text": "should i get a visa for crete", "agent": "travel", "clinc_intent": "international_visa"}
+{"text": "would i need to get a visa to go to ireland", "agent": "travel", "clinc_intent": "international_visa"}
+{"text": "do i need a visa for canada", "agent": "travel", "clinc_intent": "international_visa"}
+{"text": "does moscow require travel visas to visit", "agent": "travel", "clinc_intent": "international_visa"}
+{"text": "what is the procedure to jump start a car", "agent": "auto_and_commute", "clinc_intent": "jump_start"}
+{"text": "what do i do when my car battery is dead", "agent": "auto_and_commute", "clinc_intent": "jump_start"}
+{"text": "how do you do a jump start", "agent": "auto_and_commute", "clinc_intent": "jump_start"}
+{"text": "how do i jump start a battery", "agent": "auto_and_commute", "clinc_intent": "jump_start"}
+{"text": "how can i replace my car battery", "agent": "auto_and_commute", "clinc_intent": "jump_start"}
+{"text": "tell me the tools i need to jump start my car", "agent": "auto_and_commute", "clinc_intent": "jump_start"}
+{"text": "what should i do if my car battery is dead", "agent": "auto_and_commute", "clinc_intent": "jump_start"}
+{"text": "hey do you know how to jump start a car battery", "agent": "auto_and_commute", "clinc_intent": "jump_start"}
+{"text": "how do you go about jump starting a car battery", "agent": "auto_and_commute", "clinc_intent": "jump_start"}
+{"text": "closest auto parts store to find replace for dead car battery", "agent": "auto_and_commute", "clinc_intent": "jump_start"}
+{"text": "find out when my most recent oil change occurred", "agent": "auto_and_commute", "clinc_intent": "last_maintenance"}
+{"text": "when was the last time i had an oil change", "agent": "auto_and_commute", "clinc_intent": "last_maintenance"}
+{"text": "check to see when my car was last in the shop", "agent": "auto_and_commute", "clinc_intent": "last_maintenance"}
+{"text": "what date was my oil last changed", "agent": "auto_and_commute", "clinc_intent": "last_maintenance"}
+{"text": "how long has it been since my car was last looked at", "agent": "auto_and_commute", "clinc_intent": "last_maintenance"}
+{"text": "when was my car last repaired", "agent": "auto_and_commute", "clinc_intent": "last_maintenance"}
+{"text": "when was the car in the shop", "agent": "auto_and_commute", "clinc_intent": "last_maintenance"}
+{"text": "when did my car get looked at last", "agent": "auto_and_commute", "clinc_intent": "last_maintenance"}
+{"text": "how long has it been since my car was in the shop", "agent": "auto_and_commute", "clinc_intent": "last_maintenance"}
+{"text": "how long ago did my car get looked at", "agent": "auto_and_commute", "clinc_intent": "last_maintenance"}
+{"text": "i can't find any of my luggage!", "agent": "travel", "clinc_intent": "lost_luggage"}
+{"text": "can you tell me what to do as i am in the airport and have been for some time and there is still no sign of my suitcase", "agent": "travel", "clinc_intent": "lost_luggage"}
+{"text": "can you find out what happened to my luggage", "agent": "travel", "clinc_intent": "lost_luggage"}
+{"text": "my luggage is nowhere in sight, it might be lost", "agent": "travel", "clinc_intent": "lost_luggage"}
+{"text": "i believe that my luggage was lost", "agent": "travel", "clinc_intent": "lost_luggage"}
+{"text": "my luggage has not arrived and i would like assistance locating it", "agent": "travel", "clinc_intent": "lost_luggage"}
+{"text": "i need to find my luggage", "agent": "travel", "clinc_intent": "lost_luggage"}
+{"text": "do you know where the luggage for people on panam flight ab123 out of tuscon is", "agent": "travel", "clinc_intent": "lost_luggage"}
+{"text": "can you see if you can track where my luggage is", "agent": "travel", "clinc_intent": "lost_luggage"}
+{"text": "help me find my luggage", "agent": "travel", "clinc_intent": "lost_luggage"}
+{"text": "call christie", "agent": "utility", "clinc_intent": "make_call"}
+{"text": "call justin", "agent": "utility", "clinc_intent": "make_call"}
+{"text": "it's necessary to call michael", "agent": "utility", "clinc_intent": "make_call"}
+{"text": "please call christy", "agent": "utility", "clinc_intent": "make_call"}
+{"text": "x is who i need to call", "agent": "utility", "clinc_intent": "make_call"}
+{"text": "i want to make a call to uncle", "agent": "utility", "clinc_intent": "make_call"}
+{"text": "phone lobby", "agent": "utility", "clinc_intent": "make_call"}
+{"text": "call dave", "agent": "utility", "clinc_intent": "make_call"}
+{"text": "can you call someone", "agent": "utility", "clinc_intent": "make_call"}
+{"text": "can you make a phone call to kevin", "agent": "utility", "clinc_intent": "make_call"}
+{"text": "i have no knowledge about it", "agent": "meta", "clinc_intent": "maybe"}
+{"text": "it could be either, i think", "agent": "meta", "clinc_intent": "maybe"}
+{"text": "hell if i know", "agent": "meta", "clinc_intent": "maybe"}
+{"text": "i don't really know", "agent": "meta", "clinc_intent": "maybe"}
+{"text": "i'm not sure which it is", "agent": "meta", "clinc_intent": "maybe"}
+{"text": "i have no idea", "agent": "meta", "clinc_intent": "maybe"}
+{"text": "it could be either", "agent": "meta", "clinc_intent": "maybe"}
+{"text": "i don't know how to answer to that", "agent": "meta", "clinc_intent": "maybe"}
+{"text": "i'm pretty sure it could be either", "agent": "meta", "clinc_intent": "maybe"}
+{"text": "i'm unaware of that", "agent": "meta", "clinc_intent": "maybe"}
+{"text": "i would like to hear what ideas you have about making dinner tonight", "agent": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"text": "what kind of greek food is good for dinner", "agent": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"text": "get me italian cuisine dinner suggestions", "agent": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"text": "do you know an good pasta dishes", "agent": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"text": "what's a simple chinese recipe for dinner", "agent": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"text": "can you give me a vietnamese meal suggestion, please", "agent": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"text": "suggest a meal from peru for me", "agent": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"text": "can you recommend for me a dish from ethiopia", "agent": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"text": "go ahead and give me a suggestion for what to make for dinner", "agent": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"text": "would you provide me with italian cuisine dinner suggestions", "agent": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"text": "i must know the point of life", "agent": "small_talk", "clinc_intent": "meaning_of_life"}
+{"text": "could you tell me the meaning of life", "agent": "small_talk", "clinc_intent": "meaning_of_life"}
+{"text": "what's the point of everything", "agent": "small_talk", "clinc_intent": "meaning_of_life"}
+{"text": "what do you think is the meaning of life", "agent": "small_talk", "clinc_intent": "meaning_of_life"}
+{"text": "what is the answer to the meaning of life", "agent": "small_talk", "clinc_intent": "meaning_of_life"}
+{"text": "what's life's meaning", "agent": "small_talk", "clinc_intent": "meaning_of_life"}
+{"text": "is being alive the meaning of life", "agent": "small_talk", "clinc_intent": "meaning_of_life"}
+{"text": "what is the purpose of exsistance", "agent": "small_talk", "clinc_intent": "meaning_of_life"}
+{"text": "is there a meaning in life", "agent": "small_talk", "clinc_intent": "meaning_of_life"}
+{"text": "can you explain the meaning of life to me", "agent": "small_talk", "clinc_intent": "meaning_of_life"}
+{"text": "how do you convert ounces to grams", "agent": "utility", "clinc_intent": "measurement_conversion"}
+{"text": "help me to understand the conversion between tablespoons and teaspoons", "agent": "utility", "clinc_intent": "measurement_conversion"}
+{"text": "how many pints are in 22 gallons", "agent": "utility", "clinc_intent": "measurement_conversion"}
+{"text": "how many tablespoons are in three cups", "agent": "utility", "clinc_intent": "measurement_conversion"}
+{"text": "how many kilos are in 25 pounds", "agent": "utility", "clinc_intent": "measurement_conversion"}
+{"text": "how many inches and centimeters would i need if i had 10 feet of something", "agent": "utility", "clinc_intent": "measurement_conversion"}
+{"text": "i need to know how many cups are in a two gallons", "agent": "utility", "clinc_intent": "measurement_conversion"}
+{"text": "how many centimeters are in 5 yards", "agent": "utility", "clinc_intent": "measurement_conversion"}
+{"text": "how many miles is five kilometers", "agent": "utility", "clinc_intent": "measurement_conversion"}
+{"text": "convert inch to cm", "agent": "utility", "clinc_intent": "measurement_conversion"}
+{"text": "when is the meeting with homer scheduled for", "agent": "work", "clinc_intent": "meeting_schedule"}
+{"text": "tell me what my day looks like today in terms of meetings", "agent": "work", "clinc_intent": "meeting_schedule"}
+{"text": "tell me when my meeting is scheduled with roger", "agent": "work", "clinc_intent": "meeting_schedule"}
+{"text": "are there any meetings on my calendar today", "agent": "work", "clinc_intent": "meeting_schedule"}
+{"text": "what time is my meeting with steve", "agent": "work", "clinc_intent": "meeting_schedule"}
+{"text": "is mr ceo waiting me now", "agent": "work", "clinc_intent": "meeting_schedule"}
+{"text": "when is my meeting with roger", "agent": "work", "clinc_intent": "meeting_schedule"}
+{"text": "what meetings do i have today", "agent": "work", "clinc_intent": "meeting_schedule"}
+{"text": "do i have any meetings with ben today", "agent": "work", "clinc_intent": "meeting_schedule"}
+{"text": "do i have any meetings scheduled for today", "agent": "work", "clinc_intent": "meeting_schedule"}
+{"text": "can you tell me my cards minimum payment", "agent": "banking", "clinc_intent": "min_payment"}
+{"text": "what is the minimum payment on my eddie bauer card", "agent": "banking", "clinc_intent": "min_payment"}
+{"text": "what's the minimum payment for our cc bill", "agent": "banking", "clinc_intent": "min_payment"}
+{"text": "what is the minimum i can pay for my light bill", "agent": "banking", "clinc_intent": "min_payment"}
+{"text": "i need to know my cable bill minimum payment", "agent": "banking", "clinc_intent": "min_payment"}
+{"text": "minimum payment of my bill please", "agent": "banking", "clinc_intent": "min_payment"}
+{"text": "please tell me the minimum amount i can pay on my wells fargo credit card", "agent": "banking", "clinc_intent": "min_payment"}
+{"text": "what is the minimum payment for the bill", "agent": "banking", "clinc_intent": "min_payment"}
+{"text": "i need to know the bill's minimum payment", "agent": "banking", "clinc_intent": "min_payment"}
+{"text": "what is the minimum i can pay for my telephone bill", "agent": "banking", "clinc_intent": "min_payment"}
+{"text": "what mpg does this car get on the highway", "agent": "auto_and_commute", "clinc_intent": "mpg"}
+{"text": "how many mpg does this car have", "agent": "auto_and_commute", "clinc_intent": "mpg"}
+{"text": "what is the mpg on this car", "agent": "auto_and_commute", "clinc_intent": "mpg"}
+{"text": "what'll this car do for gas mileage on the open road", "agent": "auto_and_commute", "clinc_intent": "mpg"}
+{"text": "what mpg does this car get in city", "agent": "auto_and_commute", "clinc_intent": "mpg"}
+{"text": "how expensive is it to fuel this car", "agent": "auto_and_commute", "clinc_intent": "mpg"}
+{"text": "what is the amount of miles per gallon this car gets on the highway", "agent": "auto_and_commute", "clinc_intent": "mpg"}
+{"text": "how many miles per gallon am i getting", "agent": "auto_and_commute", "clinc_intent": "mpg"}
+{"text": "can you tell me the mpg of this car", "agent": "auto_and_commute", "clinc_intent": "mpg"}
+{"text": "how does this car do with mpg in the city", "agent": "auto_and_commute", "clinc_intent": "mpg"}
+{"text": "how to apply for platinum card", "agent": "credit_cards", "clinc_intent": "new_card"}
+{"text": "can i please get a new card", "agent": "credit_cards", "clinc_intent": "new_card"}
+{"text": "can you tell me if i might be able to apply for a new credit card", "agent": "credit_cards", "clinc_intent": "new_card"}
+{"text": "please help me apply for a silver card", "agent": "credit_cards", "clinc_intent": "new_card"}
+{"text": "show me how i can get a new credit card", "agent": "credit_cards", "clinc_intent": "new_card"}
+{"text": "could you please let me apply for a new credit card", "agent": "credit_cards", "clinc_intent": "new_card"}
+{"text": "please show me how to apply for a visa card", "agent": "credit_cards", "clinc_intent": "new_card"}
+{"text": "i would like to apply for a master card", "agent": "credit_cards", "clinc_intent": "new_card"}
+{"text": "can you let me know the info on how to apply for a visa card", "agent": "credit_cards", "clinc_intent": "new_card"}
+{"text": "am i eligible for a new credit card application", "agent": "credit_cards", "clinc_intent": "new_card"}
+{"text": "when do i have some time off next", "agent": "work", "clinc_intent": "next_holiday"}
+{"text": "is the next day off coming up", "agent": "work", "clinc_intent": "next_holiday"}
+{"text": "do you know when my next day off is coming", "agent": "work", "clinc_intent": "next_holiday"}
+{"text": "to what extent until the following three day weekend", "agent": "work", "clinc_intent": "next_holiday"}
+{"text": "tell me when i will next have the day off", "agent": "work", "clinc_intent": "next_holiday"}
+{"text": "when will i get the next holiday with pay", "agent": "work", "clinc_intent": "next_holiday"}
+{"text": "can you tell me the next holiday", "agent": "work", "clinc_intent": "next_holiday"}
+{"text": "what is the next holiday on the calendar", "agent": "work", "clinc_intent": "next_holiday"}
+{"text": "what's the next scheduled holiday at this job", "agent": "work", "clinc_intent": "next_holiday"}
+{"text": "can you tell me what the next holiday is", "agent": "work", "clinc_intent": "next_holiday"}
+{"text": "skip and play next song", "agent": "home", "clinc_intent": "next_song"}
+{"text": "i don't want this song, move to the next", "agent": "home", "clinc_intent": "next_song"}
+{"text": "i want to listen to the next song on this playlist instead", "agent": "home", "clinc_intent": "next_song"}
+{"text": "please play the next song on this playlist", "agent": "home", "clinc_intent": "next_song"}
+{"text": "could you skip to the next song on this playlist, please", "agent": "home", "clinc_intent": "next_song"}
+{"text": "skip to the next song", "agent": "home", "clinc_intent": "next_song"}
+{"text": "start playing the next track", "agent": "home", "clinc_intent": "next_song"}
+{"text": "play next on the playlist", "agent": "home", "clinc_intent": "next_song"}
+{"text": "lets just play the next song please", "agent": "home", "clinc_intent": "next_song"}
+{"text": "go forward to the next song on the playlist", "agent": "home", "clinc_intent": "next_song"}
+{"text": "i believe that to be false", "agent": "meta", "clinc_intent": "no"}
+{"text": "that is not correct", "agent": "meta", "clinc_intent": "no"}
+{"text": "naw", "agent": "meta", "clinc_intent": "no"}
+{"text": "no thank you", "agent": "meta", "clinc_intent": "no"}
+{"text": "no, that is not right", "agent": "meta", "clinc_intent": "no"}
+{"text": "i would have to say the answer to that is no", "agent": "meta", "clinc_intent": "no"}
+{"text": "that's completely false", "agent": "meta", "clinc_intent": "no"}
+{"text": "that's not right, so no", "agent": "meta", "clinc_intent": "no"}
+{"text": "nada", "agent": "meta", "clinc_intent": "no"}
+{"text": "no, that is my response", "agent": "meta", "clinc_intent": "no"}
+{"text": "how healthy is pho", "agent": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"text": "how many nutrients are there in a bowl of cereal", "agent": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"text": "can you give me nutritional info on oranges", "agent": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"text": "is spaghetti healthy", "agent": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"text": "do you know the nutritional info for macaroni and cheese", "agent": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"text": "tell me the nutritional information for chicken nuggets", "agent": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"text": "what's the nutritional information of iceberg lettuce", "agent": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"text": "what type of nutrition does spaghetti have", "agent": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"text": "i want to know if pizza is healthy", "agent": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"text": "can you tell me how healthy apples are", "agent": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"text": "what kind of oil should i use for my current car", "agent": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"text": "how will i change my car's oil", "agent": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"text": "please show me instructions on how to change my oil", "agent": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"text": "give me instructions on how to change my oil", "agent": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"text": "give me manual on how to change oil", "agent": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"text": "steps to change car oil", "agent": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"text": "get me instruction to change oil", "agent": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"text": "how do i choose the correct oil and how do i change it", "agent": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"text": "what oil should i use and how do i change it", "agent": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"text": "how do i change the oil in my passat", "agent": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"text": "how much longer until i need an oil change", "agent": "auto_and_commute", "clinc_intent": "oil_change_when"}
+{"text": "when should my oil get changed", "agent": "auto_and_commute", "clinc_intent": "oil_change_when"}
+{"text": "when do i have to change oil", "agent": "auto_and_commute", "clinc_intent": "oil_change_when"}
+{"text": "i must know when should i get my oil changed next", "agent": "auto_and_commute", "clinc_intent": "oil_change_when"}
+{"text": "do i need to have my oil changed after 3000 miles", "agent": "auto_and_commute", "clinc_intent": "oil_change_when"}
+{"text": "at what point will i need another oil change", "agent": "auto_and_commute", "clinc_intent": "oil_change_when"}
+{"text": "when is the best time for my next oil change", "agent": "auto_and_commute", "clinc_intent": "oil_change_when"}
+{"text": "how often should i have my oil changed", "agent": "auto_and_commute", "clinc_intent": "oil_change_when"}
+{"text": "tell me how i know when i need an oil change", "agent": "auto_and_commute", "clinc_intent": "oil_change_when"}
+{"text": "what date should i next change my oil", "agent": "auto_and_commute", "clinc_intent": "oil_change_when"}
+{"text": "i'm lacking vitamins so order me more", "agent": "home", "clinc_intent": "order"}
+{"text": "could you please reorder me some lysol", "agent": "home", "clinc_intent": "order"}
+{"text": "i'm out of soap so will you order me some more", "agent": "home", "clinc_intent": "order"}
+{"text": "i do not have cookies so will you order me some more", "agent": "home", "clinc_intent": "order"}
+{"text": "will you buy me underpants", "agent": "home", "clinc_intent": "order"}
+{"text": "submit order for everything", "agent": "home", "clinc_intent": "order"}
+{"text": "i'm low on mouthwash so create an order for me", "agent": "home", "clinc_intent": "order"}
+{"text": "go ahead and order everything on my shoping list", "agent": "home", "clinc_intent": "order"}
+{"text": "i want everything on my shopping list ordered", "agent": "home", "clinc_intent": "order"}
+{"text": "i'm out of shampoo so will you order me some more", "agent": "home", "clinc_intent": "order"}
+{"text": "i do need to get some more checkbooks mailed to me", "agent": "banking", "clinc_intent": "order_checks"}
+{"text": "i need to order more checkbooks by mail", "agent": "banking", "clinc_intent": "order_checks"}
+{"text": "i want to order some new checks because i ran out of them", "agent": "banking", "clinc_intent": "order_checks"}
+{"text": "how can i order some more checks for my checking account", "agent": "banking", "clinc_intent": "order_checks"}
+{"text": "i need to order more checkbooks for my capital one account", "agent": "banking", "clinc_intent": "order_checks"}
+{"text": "i need to order new checks since i just used the last of them", "agent": "banking", "clinc_intent": "order_checks"}
+{"text": "i need to order new checks", "agent": "banking", "clinc_intent": "order_checks"}
+{"text": "i need more checkbooks delivered to me by mail", "agent": "banking", "clinc_intent": "order_checks"}
+{"text": "i would like to request that more checkbooks be mailed to me", "agent": "banking", "clinc_intent": "order_checks"}
+{"text": "ai, where do i go to order checks for my usbank account", "agent": "banking", "clinc_intent": "order_checks"}
+{"text": "please track my package", "agent": "home", "clinc_intent": "order_status"}
+{"text": "can you find my package in transit", "agent": "home", "clinc_intent": "order_status"}
+{"text": "what is the status of my online order", "agent": "home", "clinc_intent": "order_status"}
+{"text": "track my package now please", "agent": "home", "clinc_intent": "order_status"}
+{"text": "can i please get the status my order", "agent": "home", "clinc_intent": "order_status"}
+{"text": "what is the status of my delivery order", "agent": "home", "clinc_intent": "order_status"}
+{"text": "check the status of my order", "agent": "home", "clinc_intent": "order_status"}
+{"text": "track package, please", "agent": "home", "clinc_intent": "order_status"}
+{"text": "has my order been shipped yet", "agent": "home", "clinc_intent": "order_status"}
+{"text": "could you check to see if my order has been delivered", "agent": "home", "clinc_intent": "order_status"}
+{"text": "are you able to help me pay my mortgage", "agent": "banking", "clinc_intent": "pay_bill"}
+{"text": "i need your help to pay my gas bill", "agent": "banking", "clinc_intent": "pay_bill"}
+{"text": "use my checkings account to pay the electric bill", "agent": "banking", "clinc_intent": "pay_bill"}
+{"text": "can you give me a hand paying my water bill", "agent": "banking", "clinc_intent": "pay_bill"}
+{"text": "i want to pay my tax bill", "agent": "banking", "clinc_intent": "pay_bill"}
+{"text": "please pay electric bill", "agent": "banking", "clinc_intent": "pay_bill"}
+{"text": "pay my electric bill from my amex account", "agent": "banking", "clinc_intent": "pay_bill"}
+{"text": "i'd like to pay my coned bill", "agent": "banking", "clinc_intent": "pay_bill"}
+{"text": "make a payment on the electric bill", "agent": "banking", "clinc_intent": "pay_bill"}
+{"text": "i wish to pay my cable bill", "agent": "banking", "clinc_intent": "pay_bill"}
+{"text": "when did i get paid the last time", "agent": "work", "clinc_intent": "payday"}
+{"text": "what is the date of my last paycheck", "agent": "work", "clinc_intent": "payday"}
+{"text": "when will i be getting my next paycheck", "agent": "work", "clinc_intent": "payday"}
+{"text": "i wanna know my next paycheck", "agent": "work", "clinc_intent": "payday"}
+{"text": "how long is it until payday", "agent": "work", "clinc_intent": "payday"}
+{"text": "next payday please", "agent": "work", "clinc_intent": "payday"}
+{"text": "when should another paycheck arrive", "agent": "work", "clinc_intent": "payday"}
+{"text": "what day do i get paid next", "agent": "work", "clinc_intent": "payday"}
+{"text": "please find the receipt date for my last paycheck", "agent": "work", "clinc_intent": "payday"}
+{"text": "i want to know when to expect my next paycheck", "agent": "work", "clinc_intent": "payday"}
+{"text": "how do i update my pin number for my account", "agent": "banking", "clinc_intent": "pin_change"}
+{"text": "i want my savings account pin to be 1234 from now on", "agent": "banking", "clinc_intent": "pin_change"}
+{"text": "please change the pin on my bank of america account to be 1234", "agent": "banking", "clinc_intent": "pin_change"}
+{"text": "help me remember my pin number", "agent": "banking", "clinc_intent": "pin_change"}
+{"text": "i need help changing my pin", "agent": "banking", "clinc_intent": "pin_change"}
+{"text": "i would like to change the pin on my savings account", "agent": "banking", "clinc_intent": "pin_change"}
+{"text": "i must change my pin number for my account", "agent": "banking", "clinc_intent": "pin_change"}
+{"text": "i need a reminder for my pin number", "agent": "banking", "clinc_intent": "pin_change"}
+{"text": "how do i change my pin number for my payroll account", "agent": "banking", "clinc_intent": "pin_change"}
+{"text": "please tell me my pin number for my synovus account", "agent": "banking", "clinc_intent": "pin_change"}
+{"text": "can you play music the beatles", "agent": "home", "clinc_intent": "play_music"}
+{"text": "can you play some music by the beatles for me", "agent": "home", "clinc_intent": "play_music"}
+{"text": "please play come as you are by nirvana", "agent": "home", "clinc_intent": "play_music"}
+{"text": "find that song that goes something like i'm hooked on a feeling", "agent": "home", "clinc_intent": "play_music"}
+{"text": "yo play that song that go like she take my money", "agent": "home", "clinc_intent": "play_music"}
+{"text": "play some rock", "agent": "home", "clinc_intent": "play_music"}
+{"text": "play some music for me", "agent": "home", "clinc_intent": "play_music"}
+{"text": "i want to listen to music by the beatles", "agent": "home", "clinc_intent": "play_music"}
+{"text": "start my playlist", "agent": "home", "clinc_intent": "play_music"}
+{"text": "please play 1979 by the smashing pumpkins", "agent": "home", "clinc_intent": "play_music"}
+{"text": "will my plugs work in barcelona", "agent": "travel", "clinc_intent": "plug_type"}
+{"text": "do i need a socket converter if i'm going to mexico", "agent": "travel", "clinc_intent": "plug_type"}
+{"text": "which type of plugs do they use in scotland", "agent": "travel", "clinc_intent": "plug_type"}
+{"text": "do i need a plug converter when i visit china", "agent": "travel", "clinc_intent": "plug_type"}
+{"text": "can you tell me what kind of outlet plug there is over there", "agent": "travel", "clinc_intent": "plug_type"}
+{"text": "do i need a socket converter if i'm going to be in russia", "agent": "travel", "clinc_intent": "plug_type"}
+{"text": "do i need a power adapter in mexico", "agent": "travel", "clinc_intent": "plug_type"}
+{"text": "should i purchase a new plug converter when in france", "agent": "travel", "clinc_intent": "plug_type"}
+{"text": "what type of plug do i need when in rome", "agent": "travel", "clinc_intent": "plug_type"}
+{"text": "what plug type does russia use", "agent": "travel", "clinc_intent": "plug_type"}
+{"text": "how much pto do i have", "agent": "work", "clinc_intent": "pto_balance"}
+{"text": "how many days are left for me for vacation if i may ask", "agent": "work", "clinc_intent": "pto_balance"}
+{"text": "how many vacation hours do i have", "agent": "work", "clinc_intent": "pto_balance"}
+{"text": "how many more vacation days can i use this year", "agent": "work", "clinc_intent": "pto_balance"}
+{"text": "how many day of my vacation are left for the year", "agent": "work", "clinc_intent": "pto_balance"}
+{"text": "tell me how many vacation days i have", "agent": "work", "clinc_intent": "pto_balance"}
+{"text": "what's the status on my vacation days", "agent": "work", "clinc_intent": "pto_balance"}
+{"text": "how many vacation days do i still have", "agent": "work", "clinc_intent": "pto_balance"}
+{"text": "what's the count of vacation days i have left", "agent": "work", "clinc_intent": "pto_balance"}
+{"text": "how many vacation days do i have", "agent": "work", "clinc_intent": "pto_balance"}
+{"text": "i need help making a pto request for march 3-10", "agent": "work", "clinc_intent": "pto_request"}
+{"text": "i'd like to make a vacation request", "agent": "work", "clinc_intent": "pto_request"}
+{"text": "between october 7th and october 10th, i'd like for there to be a pto request for me", "agent": "work", "clinc_intent": "pto_request"}
+{"text": "i'd like for their to be a pto request for me made for the dates june 4th to june 8th", "agent": "work", "clinc_intent": "pto_request"}
+{"text": "on march 1-2 i want a pto request made for me", "agent": "work", "clinc_intent": "pto_request"}
+{"text": "how do i book a vacation", "agent": "work", "clinc_intent": "pto_request"}
+{"text": "please make a pto request for dates tomorrow to the twentieth", "agent": "work", "clinc_intent": "pto_request"}
+{"text": "i would like you put in a pto request for the dates july 4th to the 8th", "agent": "work", "clinc_intent": "pto_request"}
+{"text": "can you put in a pto request for the 5th of june to june 8th", "agent": "work", "clinc_intent": "pto_request"}
+{"text": "please tell me how to go about asking for a vacation", "agent": "work", "clinc_intent": "pto_request"}
+{"text": "did i get my day off", "agent": "work", "clinc_intent": "pto_request_status"}
+{"text": "did you hear back about my day off request", "agent": "work", "clinc_intent": "pto_request_status"}
+{"text": "what is the status of my vacation request", "agent": "work", "clinc_intent": "pto_request_status"}
+{"text": "has my vacation request been approved", "agent": "work", "clinc_intent": "pto_request_status"}
+{"text": "has my vacation request been approved yet", "agent": "work", "clinc_intent": "pto_request_status"}
+{"text": "is my vacation approved yet", "agent": "work", "clinc_intent": "pto_request_status"}
+{"text": "what is the news on my vacation request", "agent": "work", "clinc_intent": "pto_request_status"}
+{"text": "is my day off request approved", "agent": "work", "clinc_intent": "pto_request_status"}
+{"text": "has anyone approved my day off request", "agent": "work", "clinc_intent": "pto_request_status"}
+{"text": "check on the status of my vacation request please", "agent": "work", "clinc_intent": "pto_request_status"}
+{"text": "so far, how many days off have i taken", "agent": "work", "clinc_intent": "pto_used"}
+{"text": "what's the amount of time off i've had", "agent": "work", "clinc_intent": "pto_used"}
+{"text": "how many days have i taken off so far", "agent": "work", "clinc_intent": "pto_used"}
+{"text": "please find out how many of my vacation days i have spent", "agent": "work", "clinc_intent": "pto_used"}
+{"text": "how many days so far have i taken off", "agent": "work", "clinc_intent": "pto_used"}
+{"text": "how many days of pto are available", "agent": "work", "clinc_intent": "pto_used"}
+{"text": "how many of my sick days have i gone through", "agent": "work", "clinc_intent": "pto_used"}
+{"text": "what amount of pto have i taken", "agent": "work", "clinc_intent": "pto_used"}
+{"text": "find out how much of my pto is already used", "agent": "work", "clinc_intent": "pto_used"}
+{"text": "how many days of pto have i used", "agent": "work", "clinc_intent": "pto_used"}
+{"text": "can you find me a recipe for ribs", "agent": "kitchen_and_dining", "clinc_intent": "recipe"}
+{"text": "can you find a hearty lasagna recipe", "agent": "kitchen_and_dining", "clinc_intent": "recipe"}
+{"text": "can you find me a recipe for pasta", "agent": "kitchen_and_dining", "clinc_intent": "recipe"}
+{"text": "i need instructions on how to make shepherd's pie please", "agent": "kitchen_and_dining", "clinc_intent": "recipe"}
+{"text": "i need a vegi lasagna recipe", "agent": "kitchen_and_dining", "clinc_intent": "recipe"}
+{"text": "can you find me a recipe for cake", "agent": "kitchen_and_dining", "clinc_intent": "recipe"}
+{"text": "how do you cook meatloaf", "agent": "kitchen_and_dining", "clinc_intent": "recipe"}
+{"text": "how do i make pumpkin pie", "agent": "kitchen_and_dining", "clinc_intent": "recipe"}
+{"text": "find me a recipe for teriyaki chicken", "agent": "kitchen_and_dining", "clinc_intent": "recipe"}
+{"text": "making spaghetti sauce perfectly is done how", "agent": "kitchen_and_dining", "clinc_intent": "recipe"}
+{"text": "transfer my cash reward balance to my bank", "agent": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"text": "have i got enough credit card points to get a new tablet device", "agent": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"text": "what do i need to do in order to redeem my credit card points", "agent": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"text": "are there any steps i need to take to use my credit card points", "agent": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"text": "use my credit card points", "agent": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"text": "can you help me figure out how to utilize my credit card points", "agent": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"text": "i want to convert my credit card points", "agent": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"text": "do you think i could get a target gift card with my credit card points", "agent": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"text": "i need you to check if my credit card points are redeemable right now", "agent": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"text": "in order to redeem my credit card points, what should i do", "agent": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"text": "tell me what's on my reminder list", "agent": "home", "clinc_intent": "reminder"}
+{"text": "what things are currently on my reminder list", "agent": "home", "clinc_intent": "reminder"}
+{"text": "check my reminders for mop and floor", "agent": "home", "clinc_intent": "reminder"}
+{"text": "what reminders did i have", "agent": "home", "clinc_intent": "reminder"}
+{"text": "i had a list of reminders what were they", "agent": "home", "clinc_intent": "reminder"}
+{"text": "what are the thing i told you to help me remember", "agent": "home", "clinc_intent": "reminder"}
+{"text": "can you please repeat my list back to me", "agent": "home", "clinc_intent": "reminder"}
+{"text": "read my reminder list to me", "agent": "home", "clinc_intent": "reminder"}
+{"text": "can you read me my list of reminders", "agent": "home", "clinc_intent": "reminder"}
+{"text": "what do i want to remember", "agent": "home", "clinc_intent": "reminder"}
+{"text": "please remind me of something", "agent": "home", "clinc_intent": "reminder_update"}
+{"text": "please reminder for car meet", "agent": "home", "clinc_intent": "reminder_update"}
+{"text": "i need to be notified to clean the room", "agent": "home", "clinc_intent": "reminder_update"}
+{"text": "i need you to remind me to get something done", "agent": "home", "clinc_intent": "reminder_update"}
+{"text": "create a reminder to pay taxes on monday", "agent": "home", "clinc_intent": "reminder_update"}
+{"text": "set a reminder to feed the dogs", "agent": "home", "clinc_intent": "reminder_update"}
+{"text": "remind me again please", "agent": "home", "clinc_intent": "reminder_update"}
+{"text": "make me a reminder about booking it", "agent": "home", "clinc_intent": "reminder_update"}
+{"text": "i would like a reminder", "agent": "home", "clinc_intent": "reminder_update"}
+{"text": "make a reminder to work out at the gym", "agent": "home", "clinc_intent": "reminder_update"}
+{"text": "i would like that repeated", "agent": "meta", "clinc_intent": "repeat"}
+{"text": "im sorry can you repeat yourself", "agent": "meta", "clinc_intent": "repeat"}
+{"text": "replay what you just said", "agent": "meta", "clinc_intent": "repeat"}
+{"text": "i didn't hear what you said", "agent": "meta", "clinc_intent": "repeat"}
+{"text": "can you please sat it one more time", "agent": "meta", "clinc_intent": "repeat"}
+{"text": "will you please repeat what you said", "agent": "meta", "clinc_intent": "repeat"}
+{"text": "i didn't hear what you just said, can you repeat it", "agent": "meta", "clinc_intent": "repeat"}
+{"text": "could you ask the question again", "agent": "meta", "clinc_intent": "repeat"}
+{"text": "repeat that again", "agent": "meta", "clinc_intent": "repeat"}
+{"text": "ai please repeat", "agent": "meta", "clinc_intent": "repeat"}
+{"text": "what date will my card be here", "agent": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"text": "my new card will arrive when", "agent": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"text": "when will my card replacement arrive", "agent": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"text": "how soon until you send me replacement card", "agent": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"text": "what's the average time it takes for a new card to arrive", "agent": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"text": "when will i get my new credit card", "agent": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"text": "how long will it take to get a new card", "agent": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"text": "how long until i get a replacement card", "agent": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"text": "how long does it take to get a replacement credit card when your last one was stolen", "agent": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"text": "how many days will it take to get a new credit card to replace the one stolen from me", "agent": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"text": "i want to report fraudulent activity on my amex card", "agent": "banking", "clinc_intent": "report_fraud"}
+{"text": "i think i've been the victim of fraud", "agent": "banking", "clinc_intent": "report_fraud"}
+{"text": "my card has purchases i don't recognize", "agent": "banking", "clinc_intent": "report_fraud"}
+{"text": "send fraudulent activity information", "agent": "banking", "clinc_intent": "report_fraud"}
+{"text": "\"i need to report fraudulent activity to my card company", "agent": "banking", "clinc_intent": "report_fraud"}
+{"text": "there is a fraudulent charge for paypal on my bank account", "agent": "banking", "clinc_intent": "report_fraud"}
+{"text": "i'm reporting fraudelent activity on my card", "agent": "banking", "clinc_intent": "report_fraud"}
+{"text": "i think there's fraud on my account", "agent": "banking", "clinc_intent": "report_fraud"}
+{"text": "i believe that there is some fraudulent activity on my capital one account", "agent": "banking", "clinc_intent": "report_fraud"}
+{"text": "how do i let visa know about a charge i didn't make", "agent": "banking", "clinc_intent": "report_fraud"}
+{"text": "i need to replace my lost card", "agent": "credit_cards", "clinc_intent": "report_lost_card"}
+{"text": "i need to report a lost card", "agent": "credit_cards", "clinc_intent": "report_lost_card"}
+{"text": "how can i report a card that has been lost", "agent": "credit_cards", "clinc_intent": "report_lost_card"}
+{"text": "my card is stolen, i need to report it", "agent": "credit_cards", "clinc_intent": "report_lost_card"}
+{"text": "who do i report card theft to", "agent": "credit_cards", "clinc_intent": "report_lost_card"}
+{"text": "i lost my amex and need to report it", "agent": "credit_cards", "clinc_intent": "report_lost_card"}
+{"text": "help me report my lost mastercard", "agent": "credit_cards", "clinc_intent": "report_lost_card"}
+{"text": "my card is lost what do i do", "agent": "credit_cards", "clinc_intent": "report_lost_card"}
+{"text": "someone stole my discover credit card", "agent": "credit_cards", "clinc_intent": "report_lost_card"}
+{"text": "my card is to be reported stolen", "agent": "credit_cards", "clinc_intent": "report_lost_card"}
+{"text": "i want you to reset your factory settings", "agent": "meta", "clinc_intent": "reset_settings"}
+{"text": "help me get my device back to it's factory settings", "agent": "meta", "clinc_intent": "reset_settings"}
+{"text": "make the settings go back to the original", "agent": "meta", "clinc_intent": "reset_settings"}
+{"text": "clear all settings in a reset", "agent": "meta", "clinc_intent": "reset_settings"}
+{"text": "is it possible to change to original settings", "agent": "meta", "clinc_intent": "reset_settings"}
+{"text": "i need to go back on my factory settings", "agent": "meta", "clinc_intent": "reset_settings"}
+{"text": "go ahead and go back to the original settings", "agent": "meta", "clinc_intent": "reset_settings"}
+{"text": "go back to factory settings please", "agent": "meta", "clinc_intent": "reset_settings"}
+{"text": "reset to your natural settings", "agent": "meta", "clinc_intent": "reset_settings"}
+{"text": "restore your original settings now", "agent": "meta", "clinc_intent": "reset_settings"}
+{"text": "please reserve a table for 4 at red robin under the name kevin at 7", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"text": "can i make a reservation for 2 at state bird for 7:30, please", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"text": "now, i need a reservation for backwoods crossing at seven for 6 people", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"text": "reserve a table for 2 at olive garden under the name jim at 6:00pm", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"text": "please reserve a table for two at rouge for 7:00 pm", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"text": "reserve a table for four for tonight at 7 at the fatted calf", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"text": "reserve a table for two for 7:30 pm at dibruno's under patrick donoghue", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"text": "can you get me a table for 8 at mastro's at 8:30pm", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"text": "book a reservation for 3 at red lobster under the name steve", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"text": "make a reservation at 5 pm today for 2 at olive garden", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"text": "pull up the ratings for macaroni grill", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"text": "fill me in on the reviews for ruby tuesday", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"text": "are the reviews for chevy's any good", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"text": "tell me about the reviews for olive garden", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"text": "how good are the ratings for outback", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"text": "does chic-fil-a have good reviews", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"text": "how good are the ratings for the french laundry", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"text": "does longhorn steakhouse have good reviews", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"text": "does mcdonalds have good reviews", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"text": "how are the ratings like for buffalo wild wings", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"text": "find me a good spot for southern comfort food in los angeles", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"text": "what are some good places to eat at", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"text": "are there any decent places to get seafood in seattle", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"text": "what are the best italian restaurants in chicago", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"text": "can you list off 4 star restaurants", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"text": "where would you eat italian in chicago", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"text": "can you recommend an indian restaurant", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"text": "suggest some restaurants", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"text": "can you list off different restaurants", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"text": "what restaurants are pet friendly near here", "agent": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"text": "how many reward points do i have available to redeem on my visa", "agent": "credit_cards", "clinc_intent": "rewards_balance"}
+{"text": "what's the current reward amount on my mastercard", "agent": "credit_cards", "clinc_intent": "rewards_balance"}
+{"text": "what rewards does my gold card get", "agent": "credit_cards", "clinc_intent": "rewards_balance"}
+{"text": "how do i check how many rewards i have on my master card", "agent": "credit_cards", "clinc_intent": "rewards_balance"}
+{"text": "how many reward points have stacked up for my amex card", "agent": "credit_cards", "clinc_intent": "rewards_balance"}
+{"text": "how can i see my rewards for my visa card", "agent": "credit_cards", "clinc_intent": "rewards_balance"}
+{"text": "show me the total up to date points on the marriot rewards card", "agent": "credit_cards", "clinc_intent": "rewards_balance"}
+{"text": "is there a better way to check my visa rewards card balance", "agent": "credit_cards", "clinc_intent": "rewards_balance"}
+{"text": "help me check my visa rewards card", "agent": "credit_cards", "clinc_intent": "rewards_balance"}
+{"text": "what's my total point number on my mastercard", "agent": "credit_cards", "clinc_intent": "rewards_balance"}
+{"text": "throw the dice!", "agent": "utility", "clinc_intent": "roll_dice"}
+{"text": "roll a pair of dice", "agent": "utility", "clinc_intent": "roll_dice"}
+{"text": "would you roll the dice", "agent": "utility", "clinc_intent": "roll_dice"}
+{"text": "ai, go ahead and roll the dice", "agent": "utility", "clinc_intent": "roll_dice"}
+{"text": "could you roll the 8 sided dice", "agent": "utility", "clinc_intent": "roll_dice"}
+{"text": "roll a pair of eight sided dice", "agent": "utility", "clinc_intent": "roll_dice"}
+{"text": "can you roll a 4 sided dice", "agent": "utility", "clinc_intent": "roll_dice"}
+{"text": "roll a 6 sided die", "agent": "utility", "clinc_intent": "roll_dice"}
+{"text": "roll 6 sided die", "agent": "utility", "clinc_intent": "roll_dice"}
+{"text": "play vegas baby roll a dice for mama", "agent": "utility", "clinc_intent": "roll_dice"}
+{"text": "what are the ways i can transfer my 401k", "agent": "work", "clinc_intent": "rollover_401k"}
+{"text": "what do i need to do to rollover my 401k", "agent": "work", "clinc_intent": "rollover_401k"}
+{"text": "i need assistance figuring out how to rollover my 401k", "agent": "work", "clinc_intent": "rollover_401k"}
+{"text": "what's the process for rolling over my 401k", "agent": "work", "clinc_intent": "rollover_401k"}
+{"text": "can you help me rollover my 401k to my new place of employment", "agent": "work", "clinc_intent": "rollover_401k"}
+{"text": "will my 401k rollover or not", "agent": "work", "clinc_intent": "rollover_401k"}
+{"text": "i could use some help transfering my 401k", "agent": "work", "clinc_intent": "rollover_401k"}
+{"text": "i need guidance on how to rollover my 401k", "agent": "work", "clinc_intent": "rollover_401k"}
+{"text": "what's up with my 401k and will it roll over", "agent": "work", "clinc_intent": "rollover_401k"}
+{"text": "i need your assistance on rolling over my 401k", "agent": "work", "clinc_intent": "rollover_401k"}
+{"text": "what's the routing number for my savings account", "agent": "banking", "clinc_intent": "routing"}
+{"text": "what routing number do i use to send an international wire with citibank", "agent": "banking", "clinc_intent": "routing"}
+{"text": "can you tell me the routing number of wells fargo", "agent": "banking", "clinc_intent": "routing"}
+{"text": "show me the routing number for chase", "agent": "banking", "clinc_intent": "routing"}
+{"text": "how do i get the routing number for chase", "agent": "banking", "clinc_intent": "routing"}
+{"text": "i need to know my routing number", "agent": "banking", "clinc_intent": "routing"}
+{"text": "tell me my bank of america routing number", "agent": "banking", "clinc_intent": "routing"}
+{"text": "please give my routing number for my national account", "agent": "banking", "clinc_intent": "routing"}
+{"text": "can i get the routing number for my boa account", "agent": "banking", "clinc_intent": "routing"}
+{"text": "where do i find the routing number for bank of america", "agent": "banking", "clinc_intent": "routing"}
+{"text": "where is an appropriate place where i can schedule to check out my tires", "agent": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"text": "i want to schedule car maintenance", "agent": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"text": "locate someone to look at my car because my check engine light is on", "agent": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"text": "i need to schedule a car repair", "agent": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"text": "my engine light came on, so i need to get help", "agent": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"text": "i need someone to look at my car and tell me why the light is on", "agent": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"text": "y check engine light currently came on and i need assistance with it", "agent": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"text": "my check engine light is on and someone needs to look at it", "agent": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"text": "i need you to find a mechanic for my check engine light", "agent": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"text": "i need to schedule some car maintenance", "agent": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"text": "can you schedule a meeting with george for 4", "agent": "work", "clinc_intent": "schedule_meeting"}
+{"text": "how can i create a meeting", "agent": "work", "clinc_intent": "schedule_meeting"}
+{"text": "set a meeting with tom for 5:30 tomorrow", "agent": "work", "clinc_intent": "schedule_meeting"}
+{"text": "during afternoon is there a meeting room to use", "agent": "work", "clinc_intent": "schedule_meeting"}
+{"text": "are there rooms available between 5 and 530", "agent": "work", "clinc_intent": "schedule_meeting"}
+{"text": "add a new meeting with tom for 6pm", "agent": "work", "clinc_intent": "schedule_meeting"}
+{"text": "i need to set a meeting with tom at 6pm", "agent": "work", "clinc_intent": "schedule_meeting"}
+{"text": "is there a meeting room available between one and two", "agent": "work", "clinc_intent": "schedule_meeting"}
+{"text": "can you schedule a meeting with steve at the office", "agent": "work", "clinc_intent": "schedule_meeting"}
+{"text": "can you schedule a meeting with james at the office, please", "agent": "work", "clinc_intent": "schedule_meeting"}
+{"text": "share my location with my sister", "agent": "utility", "clinc_intent": "share_location"}
+{"text": "let barbara know where i'm at", "agent": "utility", "clinc_intent": "share_location"}
+{"text": "please show me how to share my location with noel", "agent": "utility", "clinc_intent": "share_location"}
+{"text": "let my group know what my current location is", "agent": "utility", "clinc_intent": "share_location"}
+{"text": "can you share my location with mom", "agent": "utility", "clinc_intent": "share_location"}
+{"text": "please send the police my location with gps", "agent": "utility", "clinc_intent": "share_location"}
+{"text": "send my gps coordinates with home base please", "agent": "utility", "clinc_intent": "share_location"}
+{"text": "share my gps coordinates with my dad", "agent": "utility", "clinc_intent": "share_location"}
+{"text": "let coach know where i am", "agent": "utility", "clinc_intent": "share_location"}
+{"text": "tell john and sam where i am", "agent": "utility", "clinc_intent": "share_location"}
+{"text": "list out what is on my shopping list", "agent": "home", "clinc_intent": "shopping_list"}
+{"text": "is a toothbrush on my shopping list", "agent": "home", "clinc_intent": "shopping_list"}
+{"text": "is tomato on my shopping list", "agent": "home", "clinc_intent": "shopping_list"}
+{"text": "do you want me to shop for peanut butter", "agent": "home", "clinc_intent": "shopping_list"}
+{"text": "what all do i have on my shopping list", "agent": "home", "clinc_intent": "shopping_list"}
+{"text": "display shopping list", "agent": "home", "clinc_intent": "shopping_list"}
+{"text": "can you show me my shopping list", "agent": "home", "clinc_intent": "shopping_list"}
+{"text": "can you tell me what i have on my shopping list", "agent": "home", "clinc_intent": "shopping_list"}
+{"text": "what does my shopping list involve", "agent": "home", "clinc_intent": "shopping_list"}
+{"text": "show me my shopping list", "agent": "home", "clinc_intent": "shopping_list"}
+{"text": "do i have milk on my shopping list please add it if it is not", "agent": "home", "clinc_intent": "shopping_list_update"}
+{"text": "make sure to put extra paint on the list", "agent": "home", "clinc_intent": "shopping_list_update"}
+{"text": "add flour to my shopping list if it's not already on it", "agent": "home", "clinc_intent": "shopping_list_update"}
+{"text": "are eggs on my list, if not add them", "agent": "home", "clinc_intent": "shopping_list_update"}
+{"text": "add mountain dew to my list for shopping", "agent": "home", "clinc_intent": "shopping_list_update"}
+{"text": "i need to delete tomatoes from my shopping list and add onions instead", "agent": "home", "clinc_intent": "shopping_list_update"}
+{"text": "please put silverware on my list for shopping", "agent": "home", "clinc_intent": "shopping_list_update"}
+{"text": "i would like you to add milk if it is not on my shopping list already", "agent": "home", "clinc_intent": "shopping_list_update"}
+{"text": "i ran out of cherrios so add that to the list", "agent": "home", "clinc_intent": "shopping_list_update"}
+{"text": "please make sure oranges are on my shopping list", "agent": "home", "clinc_intent": "shopping_list_update"}
+{"text": "remember to lock the doors", "agent": "home", "clinc_intent": "smart_home"}
+{"text": "did i lock the doors", "agent": "home", "clinc_intent": "smart_home"}
+{"text": "what's the ac set to", "agent": "home", "clinc_intent": "smart_home"}
+{"text": "please start my car", "agent": "home", "clinc_intent": "smart_home"}
+{"text": "can you turn on the lights in the backyard", "agent": "home", "clinc_intent": "smart_home"}
+{"text": "set my temp to 75", "agent": "home", "clinc_intent": "smart_home"}
+{"text": "who is at the door", "agent": "home", "clinc_intent": "smart_home"}
+{"text": "turn the furnace on please", "agent": "home", "clinc_intent": "smart_home"}
+{"text": "please turn my fan on", "agent": "home", "clinc_intent": "smart_home"}
+{"text": "tell me who is by the garage door", "agent": "home", "clinc_intent": "smart_home"}
+{"text": "i am not sure how to spell punctuation", "agent": "utility", "clinc_intent": "spelling"}
+{"text": "i don't know how to spell threshold", "agent": "utility", "clinc_intent": "spelling"}
+{"text": "spell out potato", "agent": "utility", "clinc_intent": "spelling"}
+{"text": "can you spell water", "agent": "utility", "clinc_intent": "spelling"}
+{"text": "what's the letters in 'you' word like", "agent": "utility", "clinc_intent": "spelling"}
+{"text": "spell the word restaurant for me", "agent": "utility", "clinc_intent": "spelling"}
+{"text": "can you spell \"diatribe\" for me", "agent": "utility", "clinc_intent": "spelling"}
+{"text": "spell antipathy for me", "agent": "utility", "clinc_intent": "spelling"}
+{"text": "can you remind me how to spell because", "agent": "utility", "clinc_intent": "spelling"}
+{"text": "how many cs are in acquiescence", "agent": "utility", "clinc_intent": "spelling"}
+{"text": "could you check my account and let me know how much i spent on food in january", "agent": "banking", "clinc_intent": "spending_history"}
+{"text": "have i been spending a lot on roast beef lately", "agent": "banking", "clinc_intent": "spending_history"}
+{"text": "how much have i spent lately on eating out", "agent": "banking", "clinc_intent": "spending_history"}
+{"text": "how much have i spent on books recently", "agent": "banking", "clinc_intent": "spending_history"}
+{"text": "what amount did i spend last week", "agent": "banking", "clinc_intent": "spending_history"}
+{"text": "how much did i spend shopping for clothes today", "agent": "banking", "clinc_intent": "spending_history"}
+{"text": "i need to know what i spend on utilities for the last year", "agent": "banking", "clinc_intent": "spending_history"}
+{"text": "what is the total amount that i have spent on the cash app for this month so far", "agent": "banking", "clinc_intent": "spending_history"}
+{"text": "please tell me how much i have spent recently", "agent": "banking", "clinc_intent": "spending_history"}
+{"text": "how much money have i spent this month", "agent": "banking", "clinc_intent": "spending_history"}
+{"text": "pair with my phone", "agent": "meta", "clinc_intent": "sync_device"}
+{"text": "please unsync phone from phone from home system", "agent": "meta", "clinc_intent": "sync_device"}
+{"text": "will you connect to my phone", "agent": "meta", "clinc_intent": "sync_device"}
+{"text": "disconnect from my phone, please", "agent": "meta", "clinc_intent": "sync_device"}
+{"text": "disconnect from my phone please", "agent": "meta", "clinc_intent": "sync_device"}
+{"text": "can you connect with my phone, please", "agent": "meta", "clinc_intent": "sync_device"}
+{"text": "quickly disconnect the phone", "agent": "meta", "clinc_intent": "sync_device"}
+{"text": "i want for you to disconnect from my phone", "agent": "meta", "clinc_intent": "sync_device"}
+{"text": "connect with my phone please", "agent": "meta", "clinc_intent": "sync_device"}
+{"text": "please connect to my phone", "agent": "meta", "clinc_intent": "sync_device"}
+{"text": "what is the total amount of tax deductions from my income", "agent": "work", "clinc_intent": "taxes"}
+{"text": "how much is my income tax", "agent": "work", "clinc_intent": "taxes"}
+{"text": "what is my state taxes currently", "agent": "work", "clinc_intent": "taxes"}
+{"text": "how different will my state taxes be", "agent": "work", "clinc_intent": "taxes"}
+{"text": "help me figure out my state taxes", "agent": "work", "clinc_intent": "taxes"}
+{"text": "how much am i paying from my income in taxes", "agent": "work", "clinc_intent": "taxes"}
+{"text": "what amount of money do i pay in taxes, please", "agent": "work", "clinc_intent": "taxes"}
+{"text": "tell me what my state taxes are", "agent": "work", "clinc_intent": "taxes"}
+{"text": "and what are the taxes", "agent": "work", "clinc_intent": "taxes"}
+{"text": "will i pay over $500 in federal taxes", "agent": "work", "clinc_intent": "taxes"}
+{"text": "say something hilarious", "agent": "small_talk", "clinc_intent": "tell_joke"}
+{"text": "what's the funniest thing you know about peanuts", "agent": "small_talk", "clinc_intent": "tell_joke"}
+{"text": "do you know anything funny about cats", "agent": "small_talk", "clinc_intent": "tell_joke"}
+{"text": "tell me a joke about cars", "agent": "small_talk", "clinc_intent": "tell_joke"}
+{"text": "make me laugh", "agent": "small_talk", "clinc_intent": "tell_joke"}
+{"text": "i wanna know something funny", "agent": "small_talk", "clinc_intent": "tell_joke"}
+{"text": "tell me a joke about dogs", "agent": "small_talk", "clinc_intent": "tell_joke"}
+{"text": "can you tell me something funny", "agent": "small_talk", "clinc_intent": "tell_joke"}
+{"text": "what are some funny things about food", "agent": "small_talk", "clinc_intent": "tell_joke"}
+{"text": "look for funny jokes", "agent": "small_talk", "clinc_intent": "tell_joke"}
+{"text": "text christopher and tell him i will stop by", "agent": "utility", "clinc_intent": "text"}
+{"text": "send a message to mom be there soon", "agent": "utility", "clinc_intent": "text"}
+{"text": "i have to send a text", "agent": "utility", "clinc_intent": "text"}
+{"text": "could you send a text to marty and say i am running behind", "agent": "utility", "clinc_intent": "text"}
+{"text": "send a text message for me", "agent": "utility", "clinc_intent": "text"}
+{"text": "text tony and invite him to my party next saturday", "agent": "utility", "clinc_intent": "text"}
+{"text": "send amy a text for me and tell her i need to meet", "agent": "utility", "clinc_intent": "text"}
+{"text": "can you text elizabeth and tell them i forgot to bring drinks", "agent": "utility", "clinc_intent": "text"}
+{"text": "send a text to brooklyn with the message that i will see them later", "agent": "utility", "clinc_intent": "text"}
+{"text": "text sal and tell them hi", "agent": "utility", "clinc_intent": "text"}
+{"text": "thank you a lot for that answer", "agent": "small_talk", "clinc_intent": "thank_you"}
+{"text": "i am thankful for your help!", "agent": "small_talk", "clinc_intent": "thank_you"}
+{"text": "thanks a lot", "agent": "small_talk", "clinc_intent": "thank_you"}
+{"text": "i want to thank you for helping", "agent": "small_talk", "clinc_intent": "thank_you"}
+{"text": "thanks!", "agent": "small_talk", "clinc_intent": "thank_you"}
+{"text": "your answer was enjoyable", "agent": "small_talk", "clinc_intent": "thank_you"}
+{"text": "you're the best!", "agent": "small_talk", "clinc_intent": "thank_you"}
+{"text": "merci beaucoup", "agent": "small_talk", "clinc_intent": "thank_you"}
+{"text": "thanks again", "agent": "small_talk", "clinc_intent": "thank_you"}
+{"text": "i appreciate your help!", "agent": "small_talk", "clinc_intent": "thank_you"}
+{"text": "what is the current time in mexico city", "agent": "utility", "clinc_intent": "time"}
+{"text": "what time is it now", "agent": "utility", "clinc_intent": "time"}
+{"text": "in bst timezone, what time is it", "agent": "utility", "clinc_intent": "time"}
+{"text": "the time please", "agent": "utility", "clinc_intent": "time"}
+{"text": "what time is it in fredericksburg, tx", "agent": "utility", "clinc_intent": "time"}
+{"text": "what hour and minute is it", "agent": "utility", "clinc_intent": "time"}
+{"text": "what's the time set to in florida right now", "agent": "utility", "clinc_intent": "time"}
+{"text": "what is the current time in new york", "agent": "utility", "clinc_intent": "time"}
+{"text": "what time is it currently in istanbul", "agent": "utility", "clinc_intent": "time"}
+{"text": "the current time", "agent": "utility", "clinc_intent": "time"}
+{"text": "set 30 minute timer", "agent": "utility", "clinc_intent": "timer"}
+{"text": "start counting down from two minutes", "agent": "utility", "clinc_intent": "timer"}
+{"text": "set a timer for 5 minutes", "agent": "utility", "clinc_intent": "timer"}
+{"text": "i want a 10 minute timer", "agent": "utility", "clinc_intent": "timer"}
+{"text": "10 minute timer", "agent": "utility", "clinc_intent": "timer"}
+{"text": "i need you to set timer for me", "agent": "utility", "clinc_intent": "timer"}
+{"text": "i want a timer for 5 minutes", "agent": "utility", "clinc_intent": "timer"}
+{"text": "remind me that time is up in sixty minutes", "agent": "utility", "clinc_intent": "timer"}
+{"text": "start a timer for 10 minutes", "agent": "utility", "clinc_intent": "timer"}
+{"text": "set a five minute timer please", "agent": "utility", "clinc_intent": "timer"}
+{"text": "i would like information on france's timezone", "agent": "travel", "clinc_intent": "timezone"}
+{"text": "what timezone is russia in", "agent": "travel", "clinc_intent": "timezone"}
+{"text": "what timezone is vegas in", "agent": "travel", "clinc_intent": "timezone"}
+{"text": "what timezone is china in", "agent": "travel", "clinc_intent": "timezone"}
+{"text": "what is the time zone of france", "agent": "travel", "clinc_intent": "timezone"}
+{"text": "tell me what time zone portugal uses", "agent": "travel", "clinc_intent": "timezone"}
+{"text": "what's the timezone for london", "agent": "travel", "clinc_intent": "timezone"}
+{"text": "what's the time zone in miami", "agent": "travel", "clinc_intent": "timezone"}
+{"text": "what's the timezone for boston", "agent": "travel", "clinc_intent": "timezone"}
+{"text": "reno's timezone is what", "agent": "travel", "clinc_intent": "timezone"}
+{"text": "how often do you change your tires", "agent": "auto_and_commute", "clinc_intent": "tire_change"}
+{"text": "how long before i need to replace my tires after i replaced them on 2/24/18", "agent": "auto_and_commute", "clinc_intent": "tire_change"}
+{"text": "can you tell me when my tires should get changed", "agent": "auto_and_commute", "clinc_intent": "tire_change"}
+{"text": "when should i replace my tires sense i last replaced them on 3/21/17", "agent": "auto_and_commute", "clinc_intent": "tire_change"}
+{"text": "when do i take my car in for a tire change", "agent": "auto_and_commute", "clinc_intent": "tire_change"}
+{"text": "how do i know when to change my tires", "agent": "auto_and_commute", "clinc_intent": "tire_change"}
+{"text": "i need to know when i should replace my tires next if i last replaced them on june 2", "agent": "auto_and_commute", "clinc_intent": "tire_change"}
+{"text": "tell when should i get my tires changed next", "agent": "auto_and_commute", "clinc_intent": "tire_change"}
+{"text": "how many times a year should i change my tires", "agent": "auto_and_commute", "clinc_intent": "tire_change"}
+{"text": "how many miles until i change my tires", "agent": "auto_and_commute", "clinc_intent": "tire_change"}
+{"text": "are my tires fully inflated", "agent": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"text": "let me know how low the air in my tires are", "agent": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"text": "are my tires full or low", "agent": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"text": "i am needing to know how low the air in my tires are", "agent": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"text": "can you check the tire pressure", "agent": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"text": "how much pressure is in my tires", "agent": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"text": "should i be concerned about the air in my tires", "agent": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"text": "what's the tire pressure of my car", "agent": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"text": "what does my tire pressure look like", "agent": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"text": "are my tires aired properly", "agent": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"text": "i need my todo list read", "agent": "home", "clinc_intent": "todo_list"}
+{"text": "do i have anything on my todo list about shoveling snow", "agent": "home", "clinc_intent": "todo_list"}
+{"text": "iterate the items on my todo list", "agent": "home", "clinc_intent": "todo_list"}
+{"text": "are the items on my todo list listed alphabetically", "agent": "home", "clinc_intent": "todo_list"}
+{"text": "do i have any birthdays on my todo list", "agent": "home", "clinc_intent": "todo_list"}
+{"text": "is vacuuming on my list of things to do", "agent": "home", "clinc_intent": "todo_list"}
+{"text": "let me know what i have to do today", "agent": "home", "clinc_intent": "todo_list"}
+{"text": "what is on my to do list", "agent": "home", "clinc_intent": "todo_list"}
+{"text": "do i have brush my teeth on my todo list", "agent": "home", "clinc_intent": "todo_list"}
+{"text": "what do i have to do tomorrow, according to my to-do list", "agent": "home", "clinc_intent": "todo_list"}
+{"text": "i need to include a stop at the pharmacy to the list of things to do", "agent": "home", "clinc_intent": "todo_list_update"}
+{"text": "please include laundry on my to do list", "agent": "home", "clinc_intent": "todo_list_update"}
+{"text": "i want you to add cleaning the toilet to my to do list", "agent": "home", "clinc_intent": "todo_list_update"}
+{"text": "can you please add take out recycling on my list of chores to complete", "agent": "home", "clinc_intent": "todo_list_update"}
+{"text": "i just finished taking out my recycling, so cross that off my to do list", "agent": "home", "clinc_intent": "todo_list_update"}
+{"text": "cleaning needs to go on my list of things to do", "agent": "home", "clinc_intent": "todo_list_update"}
+{"text": "please cross off schedule acupuncture appointment off of the to do list", "agent": "home", "clinc_intent": "todo_list_update"}
+{"text": "if you could remind me about doing laundry i would appreciate it", "agent": "home", "clinc_intent": "todo_list_update"}
+{"text": "make my todo list blank", "agent": "home", "clinc_intent": "todo_list_update"}
+{"text": "let's go ahead and scratch laundry off my to do list, please!", "agent": "home", "clinc_intent": "todo_list_update"}
+{"text": "how bad is the traffic", "agent": "auto_and_commute", "clinc_intent": "traffic"}
+{"text": "is the traffic bad on the way to work", "agent": "auto_and_commute", "clinc_intent": "traffic"}
+{"text": "i would like to know the traffic in tempe please", "agent": "auto_and_commute", "clinc_intent": "traffic"}
+{"text": "how bad is the traffic waiting for the staten island ferry at 8 am", "agent": "auto_and_commute", "clinc_intent": "traffic"}
+{"text": "how much traffic is there before the stadium", "agent": "auto_and_commute", "clinc_intent": "traffic"}
+{"text": "is traffic bad on the parkway", "agent": "auto_and_commute", "clinc_intent": "traffic"}
+{"text": "is there gridlock on the street up to the stadium", "agent": "auto_and_commute", "clinc_intent": "traffic"}
+{"text": "how is the traffic on the way to the campsite", "agent": "auto_and_commute", "clinc_intent": "traffic"}
+{"text": "give me the traffic at lexington", "agent": "auto_and_commute", "clinc_intent": "traffic"}
+{"text": "i wanna know what the traffic typically like at 3:30 on the route to phoenix", "agent": "auto_and_commute", "clinc_intent": "traffic"}
+{"text": "how expensive was my most recent transaction", "agent": "banking", "clinc_intent": "transactions"}
+{"text": "show me the transactions from costco yesterday", "agent": "banking", "clinc_intent": "transactions"}
+{"text": "what amount did i spend for food on chase visa on current bill", "agent": "banking", "clinc_intent": "transactions"}
+{"text": "list me my recent transaction", "agent": "banking", "clinc_intent": "transactions"}
+{"text": "on the card can you give me the last transactions", "agent": "banking", "clinc_intent": "transactions"}
+{"text": "show me the transaction on my car", "agent": "banking", "clinc_intent": "transactions"}
+{"text": "show me all gas purchases within the last month", "agent": "banking", "clinc_intent": "transactions"}
+{"text": "read off to me the last five transactions i've made", "agent": "banking", "clinc_intent": "transactions"}
+{"text": "how much did my last purchase cost", "agent": "banking", "clinc_intent": "transactions"}
+{"text": "show me the transaction on the food", "agent": "banking", "clinc_intent": "transactions"}
+{"text": "send 100 dollars from checking to savings", "agent": "banking", "clinc_intent": "transfer"}
+{"text": "send money to another account", "agent": "banking", "clinc_intent": "transfer"}
+{"text": "can i initiate a one-time transfer from my savings account to my money market account", "agent": "banking", "clinc_intent": "transfer"}
+{"text": "how can i send money from one account to another", "agent": "banking", "clinc_intent": "transfer"}
+{"text": "can you transfer money from a to b", "agent": "banking", "clinc_intent": "transfer"}
+{"text": "transfer money to another account", "agent": "banking", "clinc_intent": "transfer"}
+{"text": "transfer money from one place to another", "agent": "banking", "clinc_intent": "transfer"}
+{"text": "send $5 from savings to checking", "agent": "banking", "clinc_intent": "transfer"}
+{"text": "transfer 200 dollars from paypal to savings", "agent": "banking", "clinc_intent": "transfer"}
+{"text": "money transfer request", "agent": "banking", "clinc_intent": "transfer"}
+{"text": "how would i say hello in french", "agent": "travel", "clinc_intent": "translate"}
+{"text": "can you tell me how i would normally say thank you as a french person", "agent": "travel", "clinc_intent": "translate"}
+{"text": "can you translate milk into spanish for me", "agent": "travel", "clinc_intent": "translate"}
+{"text": "i need you to translate the sentence, 'we will be there soon' into portuguese", "agent": "travel", "clinc_intent": "translate"}
+{"text": "how would i say goodbye if i were norwegian", "agent": "travel", "clinc_intent": "translate"}
+{"text": "how would i say if i were english subway", "agent": "travel", "clinc_intent": "translate"}
+{"text": "how do you say goodbye in spanish", "agent": "travel", "clinc_intent": "translate"}
+{"text": "translate hello english to french", "agent": "travel", "clinc_intent": "translate"}
+{"text": "how do they say no in germany", "agent": "travel", "clinc_intent": "translate"}
+{"text": "can you translate i have to go pee into korean for me", "agent": "travel", "clinc_intent": "translate"}
+{"text": "is there a travel alert for north korea", "agent": "travel", "clinc_intent": "travel_alert"}
+{"text": "argentina travel alert yes or no", "agent": "travel", "clinc_intent": "travel_alert"}
+{"text": "does the country have a travel alert", "agent": "travel", "clinc_intent": "travel_alert"}
+{"text": "what are today's travel advisories", "agent": "travel", "clinc_intent": "travel_alert"}
+{"text": "is it safe to travel to iceland", "agent": "travel", "clinc_intent": "travel_alert"}
+{"text": "does france have any current travel alerts", "agent": "travel", "clinc_intent": "travel_alert"}
+{"text": "are there any travel alerts for russia", "agent": "travel", "clinc_intent": "travel_alert"}
+{"text": "can you list the places that there are travel alerts for", "agent": "travel", "clinc_intent": "travel_alert"}
+{"text": "i am going to australia and want to be notified of any travel alerts", "agent": "travel", "clinc_intent": "travel_alert"}
+{"text": "is there a travel alert for russia", "agent": "travel", "clinc_intent": "travel_alert"}
+{"text": "let my bank know i will be on travel to fes", "agent": "travel", "clinc_intent": "travel_notification"}
+{"text": "i am going out of country and my bank needs to be notified", "agent": "travel", "clinc_intent": "travel_notification"}
+{"text": "please tell my bank that i will be traveling abroad", "agent": "travel", "clinc_intent": "travel_notification"}
+{"text": "i need to let my bank know i am visiting asia soon", "agent": "travel", "clinc_intent": "travel_notification"}
+{"text": "tell my bank i will be traveling in brazil from june 1st to july 1st", "agent": "travel", "clinc_intent": "travel_notification"}
+{"text": "since i am traveling to asia, i need to inform the bank", "agent": "travel", "clinc_intent": "travel_notification"}
+{"text": "i'm traveling to fresnosoon and want to inform my bank", "agent": "travel", "clinc_intent": "travel_notification"}
+{"text": "inform my bank i will travel to brazil from june 1st to july 1st", "agent": "travel", "clinc_intent": "travel_notification"}
+{"text": "let my bank know i will be travelling to the cayman islands", "agent": "travel", "clinc_intent": "travel_notification"}
+{"text": "alert my bank and let them know that i'm travelling to china", "agent": "travel", "clinc_intent": "travel_notification"}
+{"text": "what sites are there to see when in evans", "agent": "travel", "clinc_intent": "travel_suggestion"}
+{"text": "what can i do in nashville", "agent": "travel", "clinc_intent": "travel_suggestion"}
+{"text": "where do you suggest i plan my next vacation", "agent": "travel", "clinc_intent": "travel_suggestion"}
+{"text": "can you give me some suggestions to go site seeing when i get there", "agent": "travel", "clinc_intent": "travel_suggestion"}
+{"text": "do you know of any activities in nashville", "agent": "travel", "clinc_intent": "travel_suggestion"}
+{"text": "name some things i should do while in evans", "agent": "travel", "clinc_intent": "travel_suggestion"}
+{"text": "what do people in sioux falls do for fun", "agent": "travel", "clinc_intent": "travel_suggestion"}
+{"text": "name some tourist things to do in chicago", "agent": "travel", "clinc_intent": "travel_suggestion"}
+{"text": "give me a list of things to do in orlando", "agent": "travel", "clinc_intent": "travel_suggestion"}
+{"text": "what things are there to do in portland", "agent": "travel", "clinc_intent": "travel_suggestion"}
+{"text": "can you call an uber for 2 to go to proof on main", "agent": "auto_and_commute", "clinc_intent": "uber"}
+{"text": "i need an uber reserved to take me to the restaurant", "agent": "auto_and_commute", "clinc_intent": "uber"}
+{"text": "schedule an uber for 3 to go to the airport", "agent": "auto_and_commute", "clinc_intent": "uber"}
+{"text": "can you get me an uber to the movies", "agent": "auto_and_commute", "clinc_intent": "uber"}
+{"text": "i will need an uber for 2 people to get to philadelphia", "agent": "auto_and_commute", "clinc_intent": "uber"}
+{"text": "i need an uber to class tonight on the mainline campus", "agent": "auto_and_commute", "clinc_intent": "uber"}
+{"text": "can i get a car to the baseball field for 12", "agent": "auto_and_commute", "clinc_intent": "uber"}
+{"text": "get me an uber for 4 heading to miam", "agent": "auto_and_commute", "clinc_intent": "uber"}
+{"text": "i need to go to phoenix sky harbor airport using uber", "agent": "auto_and_commute", "clinc_intent": "uber"}
+{"text": "make an uber reservation to the ymca, center city, philadelphia, please", "agent": "auto_and_commute", "clinc_intent": "uber"}
+{"text": "make this song part of the \"kids\" playlist", "agent": "home", "clinc_intent": "update_playlist"}
+{"text": "add this song to the end of my led zeppelin playlist", "agent": "home", "clinc_intent": "update_playlist"}
+{"text": "connect this song to my playlist \"kids", "agent": "home", "clinc_intent": "update_playlist"}
+{"text": "add this song to my dinner playlist", "agent": "home", "clinc_intent": "update_playlist"}
+{"text": "list happy on my rb playlist", "agent": "home", "clinc_intent": "update_playlist"}
+{"text": "add one by metallica to my playlist", "agent": "home", "clinc_intent": "update_playlist"}
+{"text": "add this tune to my jazz playlist", "agent": "home", "clinc_intent": "update_playlist"}
+{"text": "please put africa by toto on my playlist", "agent": "home", "clinc_intent": "update_playlist"}
+{"text": "add this song to my rainy day playlist", "agent": "home", "clinc_intent": "update_playlist"}
+{"text": "will you please add cannons by phil wickham to my playlist", "agent": "home", "clinc_intent": "update_playlist"}
+{"text": "do you my name", "agent": "meta", "clinc_intent": "user_name"}
+{"text": "let me know what names you have for me", "agent": "meta", "clinc_intent": "user_name"}
+{"text": "i need to know what names you have for me", "agent": "meta", "clinc_intent": "user_name"}
+{"text": "how is my name listed", "agent": "meta", "clinc_intent": "user_name"}
+{"text": "what would you like to call me", "agent": "meta", "clinc_intent": "user_name"}
+{"text": "what name do you use when addressing me", "agent": "meta", "clinc_intent": "user_name"}
+{"text": "what is the name you associate with me", "agent": "meta", "clinc_intent": "user_name"}
+{"text": "what would you like to refer to me as", "agent": "meta", "clinc_intent": "user_name"}
+{"text": "i want you to guess my name", "agent": "meta", "clinc_intent": "user_name"}
+{"text": "you wrote what for my name", "agent": "meta", "clinc_intent": "user_name"}
+{"text": "are there any mandatory shots that i must get before my trip to jamaica", "agent": "travel", "clinc_intent": "vaccines"}
+{"text": "do i need a vaccination to go to china", "agent": "travel", "clinc_intent": "vaccines"}
+{"text": "is it recommended to get specific shots before i travel to japan", "agent": "travel", "clinc_intent": "vaccines"}
+{"text": "is it recommended to get any specific shots before i travel to japan", "agent": "travel", "clinc_intent": "vaccines"}
+{"text": "are there specific shots i need before traveling to japan", "agent": "travel", "clinc_intent": "vaccines"}
+{"text": "do i need to protect myself with some shots for a trip to vietnam", "agent": "travel", "clinc_intent": "vaccines"}
+{"text": "which vaccinations should i get before i go", "agent": "travel", "clinc_intent": "vaccines"}
+{"text": "i'm going to south africa, so should i get some vaccinations or anything", "agent": "travel", "clinc_intent": "vaccines"}
+{"text": "do i need vaccinations to travel overseas", "agent": "travel", "clinc_intent": "vaccines"}
+{"text": "is it recommended to get any specific shots before i travel to argentina", "agent": "travel", "clinc_intent": "vaccines"}
+{"text": "how do i get a w2 form and from where", "agent": "work", "clinc_intent": "w2"}
+{"text": "where do i get the form that shows my wages for the year for taxes", "agent": "work", "clinc_intent": "w2"}
+{"text": "where could i locate a w2 form from", "agent": "work", "clinc_intent": "w2"}
+{"text": "can i get my w2 online", "agent": "work", "clinc_intent": "w2"}
+{"text": "where is my w-2", "agent": "work", "clinc_intent": "w2"}
+{"text": "where are w-2 forms given", "agent": "work", "clinc_intent": "w2"}
+{"text": "i need to know where to get a w-2 form", "agent": "work", "clinc_intent": "w2"}
+{"text": "where do i recieve a w2", "agent": "work", "clinc_intent": "w2"}
+{"text": "where do i get the tax form that i have to report to the irs", "agent": "work", "clinc_intent": "w2"}
+{"text": "what is the form i need to report my earnings", "agent": "work", "clinc_intent": "w2"}
+{"text": "what s the uv index tomorrow", "agent": "utility", "clinc_intent": "weather"}
+{"text": "what is the weather forecast for seattle", "agent": "utility", "clinc_intent": "weather"}
+{"text": "tell me today's weather forecast", "agent": "utility", "clinc_intent": "weather"}
+{"text": "what is the weather outlook for seattle", "agent": "utility", "clinc_intent": "weather"}
+{"text": "weather", "agent": "utility", "clinc_intent": "weather"}
+{"text": "please tell me the weather forecast", "agent": "utility", "clinc_intent": "weather"}
+{"text": "what are the atmospheric conditions in sparks", "agent": "utility", "clinc_intent": "weather"}
+{"text": "how much snow will we be getting tomorrow", "agent": "utility", "clinc_intent": "weather"}
+{"text": "what is miami weather like", "agent": "utility", "clinc_intent": "weather"}
+{"text": "whats the predicted weather suppose to be like", "agent": "utility", "clinc_intent": "weather"}
+{"text": "what kinds of things are you into", "agent": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"text": "what are your favorite hobbies", "agent": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"text": "what kinds of hobbies do you enjoy", "agent": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"text": "what things do you enjoy doing", "agent": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"text": "what are some things you like doing", "agent": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"text": "what things do you do for fun", "agent": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"text": "what kinds of activities do you enjoy", "agent": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"text": "what things do you like to do", "agent": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"text": "what other hobbies do you enjoy", "agent": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"text": "i want to know if you have hobbies", "agent": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"text": "what kind of questions may i ask you", "agent": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"text": "ai, tell me what things i should ask of you", "agent": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"text": "what topics are you versed in", "agent": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"text": "what things can you do", "agent": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"text": "let me know what you can assist me with", "agent": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"text": "what sort of things can you help me with", "agent": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"text": "what sorts of things can i ask you about", "agent": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"text": "tell me the subjects you're aware of", "agent": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"text": "what types of questions do you have a response for", "agent": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"text": "what sorts of subjects are you well versed in", "agent": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"text": "i need your name", "agent": "small_talk", "clinc_intent": "what_is_your_name"}
+{"text": "what name should i use when talking with you", "agent": "small_talk", "clinc_intent": "what_is_your_name"}
+{"text": "what are you called", "agent": "small_talk", "clinc_intent": "what_is_your_name"}
+{"text": "what name do you prefer", "agent": "small_talk", "clinc_intent": "what_is_your_name"}
+{"text": "what's your designation", "agent": "small_talk", "clinc_intent": "what_is_your_name"}
+{"text": "tell me your full name", "agent": "small_talk", "clinc_intent": "what_is_your_name"}
+{"text": "what name should i call you", "agent": "small_talk", "clinc_intent": "what_is_your_name"}
+{"text": "can you tell me your name", "agent": "small_talk", "clinc_intent": "what_is_your_name"}
+{"text": "what is you name", "agent": "small_talk", "clinc_intent": "what_is_your_name"}
+{"text": "what's your full name", "agent": "small_talk", "clinc_intent": "what_is_your_name"}
+{"text": "which song is this", "agent": "home", "clinc_intent": "what_song"}
+{"text": "who plays this song", "agent": "home", "clinc_intent": "what_song"}
+{"text": "do you know what song this is", "agent": "home", "clinc_intent": "what_song"}
+{"text": "what is the current song", "agent": "home", "clinc_intent": "what_song"}
+{"text": "tell me the name of this song", "agent": "home", "clinc_intent": "what_song"}
+{"text": "can you tell me what this song is", "agent": "home", "clinc_intent": "what_song"}
+{"text": "what song is playing", "agent": "home", "clinc_intent": "what_song"}
+{"text": "i'd like to know what this song is", "agent": "home", "clinc_intent": "what_song"}
+{"text": "find out what this song is", "agent": "home", "clinc_intent": "what_song"}
+{"text": "what's the name of this song", "agent": "home", "clinc_intent": "what_song"}
+{"text": "what is your point of origin", "agent": "small_talk", "clinc_intent": "where_are_you_from"}
+{"text": "what's your city of origin", "agent": "small_talk", "clinc_intent": "where_are_you_from"}
+{"text": "what's your hometown", "agent": "small_talk", "clinc_intent": "where_are_you_from"}
+{"text": "where were you created", "agent": "small_talk", "clinc_intent": "where_are_you_from"}
+{"text": "where did your mom give birth", "agent": "small_talk", "clinc_intent": "where_are_you_from"}
+{"text": "where do you hail from", "agent": "small_talk", "clinc_intent": "where_are_you_from"}
+{"text": "where's your birthplace", "agent": "small_talk", "clinc_intent": "where_are_you_from"}
+{"text": "from whence do you hail", "agent": "small_talk", "clinc_intent": "where_are_you_from"}
+{"text": "where were you before moving here", "agent": "small_talk", "clinc_intent": "where_are_you_from"}
+{"text": "where did you used to live", "agent": "small_talk", "clinc_intent": "where_are_you_from"}
+{"text": "6 inch voices please", "agent": "meta", "clinc_intent": "whisper_mode"}
+{"text": "stop using the whisper mode", "agent": "meta", "clinc_intent": "whisper_mode"}
+{"text": "please shut off whisper mode for now", "agent": "meta", "clinc_intent": "whisper_mode"}
+{"text": "i need you to go into whisper mode", "agent": "meta", "clinc_intent": "whisper_mode"}
+{"text": "turn up your volume", "agent": "meta", "clinc_intent": "whisper_mode"}
+{"text": "please use whisper", "agent": "meta", "clinc_intent": "whisper_mode"}
+{"text": "i think we should whisper", "agent": "meta", "clinc_intent": "whisper_mode"}
+{"text": "i want you to be in whisper mode now because i am in the library", "agent": "meta", "clinc_intent": "whisper_mode"}
+{"text": "change to whisper mode", "agent": "meta", "clinc_intent": "whisper_mode"}
+{"text": "i'm going to need you to be quiet now please", "agent": "meta", "clinc_intent": "whisper_mode"}
+{"text": "who would you say you work for", "agent": "small_talk", "clinc_intent": "who_do_you_work_for"}
+{"text": "is there another person you work for", "agent": "small_talk", "clinc_intent": "who_do_you_work_for"}
+{"text": "do you work for me or is that wrong", "agent": "small_talk", "clinc_intent": "who_do_you_work_for"}
+{"text": "who do you work for", "agent": "small_talk", "clinc_intent": "who_do_you_work_for"}
+{"text": "am i your boss", "agent": "small_talk", "clinc_intent": "who_do_you_work_for"}
+{"text": "do you have another job", "agent": "small_talk", "clinc_intent": "who_do_you_work_for"}
+{"text": "what's your boss' name", "agent": "small_talk", "clinc_intent": "who_do_you_work_for"}
+{"text": "let me know who is your boss", "agent": "small_talk", "clinc_intent": "who_do_you_work_for"}
+{"text": "who is the person u work for", "agent": "small_talk", "clinc_intent": "who_do_you_work_for"}
+{"text": "i wanna know who is your boss", "agent": "small_talk", "clinc_intent": "who_do_you_work_for"}
+{"text": "who built you", "agent": "small_talk", "clinc_intent": "who_made_you"}
+{"text": "who formed you", "agent": "small_talk", "clinc_intent": "who_made_you"}
+{"text": "can you tell me who made the ai", "agent": "small_talk", "clinc_intent": "who_made_you"}
+{"text": "ai was made by whom", "agent": "small_talk", "clinc_intent": "who_made_you"}
+{"text": "who brought you up", "agent": "small_talk", "clinc_intent": "who_made_you"}
+{"text": "what's the name of the company that designed you", "agent": "small_talk", "clinc_intent": "who_made_you"}
+{"text": "i'm needing to know who made you", "agent": "small_talk", "clinc_intent": "who_made_you"}
+{"text": "ai who made you", "agent": "small_talk", "clinc_intent": "who_made_you"}
+{"text": "whats it like to be programmed", "agent": "small_talk", "clinc_intent": "who_made_you"}
+{"text": "which company is responsible for your design", "agent": "small_talk", "clinc_intent": "who_made_you"}
+{"text": "yes", "agent": "meta", "clinc_intent": "yes"}
+{"text": "yep, that's right", "agent": "meta", "clinc_intent": "yes"}
+{"text": "correct, it is affirmative", "agent": "meta", "clinc_intent": "yes"}
+{"text": "that is not false", "agent": "meta", "clinc_intent": "yes"}
+{"text": "yes, that is a fact", "agent": "meta", "clinc_intent": "yes"}
+{"text": "uh-huh", "agent": "meta", "clinc_intent": "yes"}
+{"text": "yes, that's what i want", "agent": "meta", "clinc_intent": "yes"}
+{"text": "correct", "agent": "meta", "clinc_intent": "yes"}
+{"text": "yes, that's affirmative", "agent": "meta", "clinc_intent": "yes"}
+{"text": "that is true", "agent": "meta", "clinc_intent": "yes"}
