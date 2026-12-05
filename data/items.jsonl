@@ -1,0 +1,1400 @@
+{"id": "test-0000", "split": "test", "text": "find my current location", "gold": "auto_and_commute", "clinc_intent": "current_location"}
+{"id": "test-0001", "split": "test", "text": "i need to know what traffic is going to be like at 3:00 pm on the new jersey turnpike heading into camden from north jersey", "gold": "auto_and_commute", "clinc_intent": "traffic"}
+{"id": "test-0002", "split": "test", "text": "how much time is left until we get there", "gold": "auto_and_commute", "clinc_intent": "distance"}
+{"id": "test-0003", "split": "test", "text": "tell me my gas tank levels", "gold": "auto_and_commute", "clinc_intent": "gas"}
+{"id": "test-0004", "split": "test", "text": "how low are my tires right now on air", "gold": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"id": "test-0005", "split": "test", "text": "where is the nearest wal mart", "gold": "auto_and_commute", "clinc_intent": "directions"}
+{"id": "test-0006", "split": "test", "text": "is there traffic expected", "gold": "auto_and_commute", "clinc_intent": "traffic"}
+{"id": "test-0007", "split": "test", "text": "contact uber and have them pick me up", "gold": "auto_and_commute", "clinc_intent": "uber"}
+{"id": "test-0008", "split": "test", "text": "did i take my car to the mechanics recently", "gold": "auto_and_commute", "clinc_intent": "last_maintenance"}
+{"id": "test-0009", "split": "test", "text": "what should i do now that my car battery is dead", "gold": "auto_and_commute", "clinc_intent": "jump_start"}
+{"id": "test-0010", "split": "test", "text": "on my way to work, is there traffic", "gold": "auto_and_commute", "clinc_intent": "traffic"}
+{"id": "test-0011", "split": "test", "text": "call an uber to take a group of 4 from this bar to the one on maple st", "gold": "auto_and_commute", "clinc_intent": "uber"}
+{"id": "test-0012", "split": "test", "text": "can someone look at my check engine light", "gold": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"id": "test-0013", "split": "test", "text": "how full or empty is my tank of gas", "gold": "auto_and_commute", "clinc_intent": "gas"}
+{"id": "test-0014", "split": "test", "text": "i must kniw how low are my tires on air", "gold": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"id": "test-0015", "split": "test", "text": "can you please instruct me on the proper way to change the oil in my car", "gold": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"id": "test-0016", "split": "test", "text": "what kind of gas does your car use", "gold": "auto_and_commute", "clinc_intent": "gas_type"}
+{"id": "test-0017", "split": "test", "text": "show me where i am on the map please", "gold": "auto_and_commute", "clinc_intent": "current_location"}
+{"id": "test-0018", "split": "test", "text": "what is the process for jump starting my car", "gold": "auto_and_commute", "clinc_intent": "jump_start"}
+{"id": "test-0019", "split": "test", "text": "i need to get to the staples center; can you call me an uber", "gold": "auto_and_commute", "clinc_intent": "uber"}
+{"id": "test-0020", "split": "test", "text": "which way do we go and how long will it take to get to the sears tower in chicago", "gold": "auto_and_commute", "clinc_intent": "distance"}
+{"id": "test-0021", "split": "test", "text": "what types of gas can i get for this car", "gold": "auto_and_commute", "clinc_intent": "gas_type"}
+{"id": "test-0022", "split": "test", "text": "on feb 3rd i changed my tires are they still good", "gold": "auto_and_commute", "clinc_intent": "tire_change"}
+{"id": "test-0023", "split": "test", "text": "i need assistance with my current location", "gold": "auto_and_commute", "clinc_intent": "current_location"}
+{"id": "test-0024", "split": "test", "text": "i need an uber for 5 to go to the concerthall", "gold": "auto_and_commute", "clinc_intent": "uber"}
+{"id": "test-0025", "split": "test", "text": "how bad is traffic at 9:00 going to detroit", "gold": "auto_and_commute", "clinc_intent": "traffic"}
+{"id": "test-0026", "split": "test", "text": "where am i on the map", "gold": "auto_and_commute", "clinc_intent": "current_location"}
+{"id": "test-0027", "split": "test", "text": "what could help me locate myself", "gold": "auto_and_commute", "clinc_intent": "current_location"}
+{"id": "test-0028", "split": "test", "text": "whats the mpg for this car", "gold": "auto_and_commute", "clinc_intent": "mpg"}
+{"id": "test-0029", "split": "test", "text": "where is my gas tank located", "gold": "auto_and_commute", "clinc_intent": "gas"}
+{"id": "test-0030", "split": "test", "text": "should i call a car maintenance", "gold": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"id": "test-0031", "split": "test", "text": "do i have enough gas in my tank to make it to washington dc", "gold": "auto_and_commute", "clinc_intent": "gas"}
+{"id": "test-0032", "split": "test", "text": "will you guide me through the process to jump start my car, please", "gold": "auto_and_commute", "clinc_intent": "jump_start"}
+{"id": "test-0033", "split": "test", "text": "how do i know if it is time to replace my tires", "gold": "auto_and_commute", "clinc_intent": "tire_change"}
+{"id": "test-0034", "split": "test", "text": "will i make it to my current destination on this fuel tank", "gold": "auto_and_commute", "clinc_intent": "gas"}
+{"id": "test-0035", "split": "test", "text": "where is the closest mcdonald's to foxwoods casino", "gold": "auto_and_commute", "clinc_intent": "directions"}
+{"id": "test-0036", "split": "test", "text": "find me an uber to the liberty bell", "gold": "auto_and_commute", "clinc_intent": "uber"}
+{"id": "test-0037", "split": "test", "text": "can i get someone to look at my check engine light that is on", "gold": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"id": "test-0038", "split": "test", "text": "figure out when my car will next need an oil change", "gold": "auto_and_commute", "clinc_intent": "oil_change_when"}
+{"id": "test-0039", "split": "test", "text": "will there be heavy traffic near downtown philadelphia from lincoln drive in the next two hours", "gold": "auto_and_commute", "clinc_intent": "traffic"}
+{"id": "test-0040", "split": "test", "text": "can you tell me my vehicles mpg", "gold": "auto_and_commute", "clinc_intent": "mpg"}
+{"id": "test-0041", "split": "test", "text": "how many minutes am i from texaco", "gold": "auto_and_commute", "clinc_intent": "distance"}
+{"id": "test-0042", "split": "test", "text": "where is the closest pharmacy", "gold": "auto_and_commute", "clinc_intent": "directions"}
+{"id": "test-0043", "split": "test", "text": "my tires are how low on air", "gold": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"id": "test-0044", "split": "test", "text": "what is the highway mpg of this car", "gold": "auto_and_commute", "clinc_intent": "mpg"}
+{"id": "test-0045", "split": "test", "text": "where is the nearest k mart", "gold": "auto_and_commute", "clinc_intent": "directions"}
+{"id": "test-0046", "split": "test", "text": "how do i get to the airport by foot", "gold": "auto_and_commute", "clinc_intent": "directions"}
+{"id": "test-0047", "split": "test", "text": "can you see if i can make an appointment to have my oil changed", "gold": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"id": "test-0048", "split": "test", "text": "when will my tires need to be changed", "gold": "auto_and_commute", "clinc_intent": "tire_change"}
+{"id": "test-0049", "split": "test", "text": "help me change my oil", "gold": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"id": "test-0050", "split": "test", "text": "i would like to change the name on my credit card account", "gold": "banking", "clinc_intent": "pin_change"}
+{"id": "test-0051", "split": "test", "text": "help me transfer $100 from my checking to saving account", "gold": "banking", "clinc_intent": "transfer"}
+{"id": "test-0052", "split": "test", "text": "what interest rate am i getting from nfcu", "gold": "banking", "clinc_intent": "interest_rate"}
+{"id": "test-0053", "split": "test", "text": "i have a false charge on my account from mcdonald's", "gold": "banking", "clinc_intent": "report_fraud"}
+{"id": "test-0054", "split": "test", "text": "what transactions did i make on electronics this morning after 6am", "gold": "banking", "clinc_intent": "transactions"}
+{"id": "test-0055", "split": "test", "text": "i want to see all transactions in the past month for all accounts", "gold": "banking", "clinc_intent": "transactions"}
+{"id": "test-0056", "split": "test", "text": "i would like to report fraudulent activity on my chase card", "gold": "banking", "clinc_intent": "report_fraud"}
+{"id": "test-0057", "split": "test", "text": "how do i pay my electric bill", "gold": "banking", "clinc_intent": "pay_bill"}
+{"id": "test-0058", "split": "test", "text": "does my checking account have a pin number", "gold": "banking", "clinc_intent": "pin_change"}
+{"id": "test-0059", "split": "test", "text": "i need the pin number for my checking account", "gold": "banking", "clinc_intent": "pin_change"}
+{"id": "test-0060", "split": "test", "text": "i would like the interest rate for my savings account", "gold": "banking", "clinc_intent": "interest_rate"}
+{"id": "test-0061", "split": "test", "text": "why did my bank place a hold on my bank account", "gold": "banking", "clinc_intent": "account_blocked"}
+{"id": "test-0062", "split": "test", "text": "i want to know what my recent transaction was", "gold": "banking", "clinc_intent": "transactions"}
+{"id": "test-0063", "split": "test", "text": "how do i order some more checks for my bank of america account", "gold": "banking", "clinc_intent": "order_checks"}
+{"id": "test-0064", "split": "test", "text": "what's the total i've spent on shoes this month", "gold": "banking", "clinc_intent": "spending_history"}
+{"id": "test-0065", "split": "test", "text": "what interest rate am i getting from bank of america", "gold": "banking", "clinc_intent": "interest_rate"}
+{"id": "test-0066", "split": "test", "text": "tell me the interest for my savings account", "gold": "banking", "clinc_intent": "interest_rate"}
+{"id": "test-0067", "split": "test", "text": "i must pay verizon what minimum amount on my bill", "gold": "banking", "clinc_intent": "min_payment"}
+{"id": "test-0068", "split": "test", "text": "how do i change the account pin number for me", "gold": "banking", "clinc_intent": "pin_change"}
+{"id": "test-0069", "split": "test", "text": "what is the lowest amount i can pay for my insurance bill", "gold": "banking", "clinc_intent": "min_payment"}
+{"id": "test-0070", "split": "test", "text": "do i have enough in my wells fargo account to get some nike's", "gold": "banking", "clinc_intent": "balance"}
+{"id": "test-0071", "split": "test", "text": "i do not recall the pin number to my card", "gold": "banking", "clinc_intent": "pin_change"}
+{"id": "test-0072", "split": "test", "text": "what's the balance in my bank accounts", "gold": "banking", "clinc_intent": "balance"}
+{"id": "test-0073", "split": "test", "text": "did someone who is unauthorized try to get into my bank account", "gold": "banking", "clinc_intent": "account_blocked"}
+{"id": "test-0074", "split": "test", "text": "can i get some more checkbooks sent to me, please", "gold": "banking", "clinc_intent": "order_checks"}
+{"id": "test-0075", "split": "test", "text": "what price is my credit card and my water bill at", "gold": "banking", "clinc_intent": "bill_balance"}
+{"id": "test-0076", "split": "test", "text": "how much money do i have in my various bank accounts", "gold": "banking", "clinc_intent": "balance"}
+{"id": "test-0077", "split": "test", "text": "i need to get the interest rate of my savings account", "gold": "banking", "clinc_intent": "interest_rate"}
+{"id": "test-0078", "split": "test", "text": "tell me the minimum i can pay on my utilities bill", "gold": "banking", "clinc_intent": "min_payment"}
+{"id": "test-0079", "split": "test", "text": "can you freeze my bank account", "gold": "banking", "clinc_intent": "freeze_account"}
+{"id": "test-0080", "split": "test", "text": "where can i find my routing number", "gold": "banking", "clinc_intent": "routing"}
+{"id": "test-0081", "split": "test", "text": "what the numerical number inside my bank accounts", "gold": "banking", "clinc_intent": "balance"}
+{"id": "test-0082", "split": "test", "text": "what have i spent on food this month", "gold": "banking", "clinc_intent": "spending_history"}
+{"id": "test-0083", "split": "test", "text": "i'm having trouble remembering the pin number to my card", "gold": "banking", "clinc_intent": "pin_change"}
+{"id": "test-0084", "split": "test", "text": "what day of the month do i have to pay my mortgage", "gold": "banking", "clinc_intent": "bill_due"}
+{"id": "test-0085", "split": "test", "text": "i want to know what my routing number is", "gold": "banking", "clinc_intent": "routing"}
+{"id": "test-0086", "split": "test", "text": "i need to know when my water bill is due", "gold": "banking", "clinc_intent": "bill_due"}
+{"id": "test-0087", "split": "test", "text": "for my savings account i would like to know the interest rate", "gold": "banking", "clinc_intent": "interest_rate"}
+{"id": "test-0088", "split": "test", "text": "how do i freeze my bank account", "gold": "banking", "clinc_intent": "freeze_account"}
+{"id": "test-0089", "split": "test", "text": "i would like to distribute some money between my accounts", "gold": "banking", "clinc_intent": "transfer"}
+{"id": "test-0090", "split": "test", "text": "for my chase account can i order some checkbooks", "gold": "banking", "clinc_intent": "order_checks"}
+{"id": "test-0091", "split": "test", "text": "transfer seventeen dollars from rbs to woodforest account, please", "gold": "banking", "clinc_intent": "transfer"}
+{"id": "test-0092", "split": "test", "text": "put a block on bank of amerian immediately", "gold": "banking", "clinc_intent": "freeze_account"}
+{"id": "test-0093", "split": "test", "text": "check to see why us bank placed a hold on my account", "gold": "banking", "clinc_intent": "account_blocked"}
+{"id": "test-0094", "split": "test", "text": "can you please help me move $100 from my checking to saving account", "gold": "banking", "clinc_intent": "transfer"}
+{"id": "test-0095", "split": "test", "text": "make an immediate transfer of ten thousand from money market to checking", "gold": "banking", "clinc_intent": "transfer"}
+{"id": "test-0096", "split": "test", "text": "how much will my monthly bill be", "gold": "banking", "clinc_intent": "bill_balance"}
+{"id": "test-0097", "split": "test", "text": "pay my gas bill with my checking account", "gold": "banking", "clinc_intent": "pay_bill"}
+{"id": "test-0098", "split": "test", "text": "state recent transaction", "gold": "banking", "clinc_intent": "transactions"}
+{"id": "test-0099", "split": "test", "text": "i want to freeze my bank account", "gold": "banking", "clinc_intent": "freeze_account"}
+{"id": "test-0100", "split": "test", "text": "i want to report a damaged card", "gold": "credit_cards", "clinc_intent": "damaged_card"}
+{"id": "test-0101", "split": "test", "text": "does bank of america give credit cards to people like me", "gold": "credit_cards", "clinc_intent": "new_card"}
+{"id": "test-0102", "split": "test", "text": "my report card was lost help!", "gold": "credit_cards", "clinc_intent": "report_lost_card"}
+{"id": "test-0103", "split": "test", "text": "time to replace my credit card", "gold": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"id": "test-0104", "split": "test", "text": "i need to know the apr on my wells fargo credit card", "gold": "credit_cards", "clinc_intent": "apr"}
+{"id": "test-0105", "split": "test", "text": "let me know when the replacement card will arrive", "gold": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"id": "test-0106", "split": "test", "text": "can i get cash back for my points", "gold": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"id": "test-0107", "split": "test", "text": "can i hurt my credit rating if i open several credit cards in a short time frame", "gold": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"id": "test-0108", "split": "test", "text": "show me the expiration date for my visa card", "gold": "credit_cards", "clinc_intent": "expiration_date"}
+{"id": "test-0109", "split": "test", "text": "has my application for american express gone through yet", "gold": "credit_cards", "clinc_intent": "application_status"}
+{"id": "test-0110", "split": "test", "text": "i would like to increase my credit limit, can i do so by 500 dollars", "gold": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"id": "test-0111", "split": "test", "text": "will my fico score decrease if i increase my student loan debt", "gold": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"id": "test-0112", "split": "test", "text": "my card got declined; why", "gold": "credit_cards", "clinc_intent": "card_declined"}
+{"id": "test-0113", "split": "test", "text": "how long will it takes to get a new credit card", "gold": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"id": "test-0114", "split": "test", "text": "do i get charged extra for using my card in portland", "gold": "credit_cards", "clinc_intent": "international_fees"}
+{"id": "test-0115", "split": "test", "text": "can you tell me the status of my credit card application", "gold": "credit_cards", "clinc_intent": "application_status"}
+{"id": "test-0116", "split": "test", "text": "how can i up my credit score", "gold": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"id": "test-0117", "split": "test", "text": "what should i do if i need to report my card lost", "gold": "credit_cards", "clinc_intent": "report_lost_card"}
+{"id": "test-0118", "split": "test", "text": "who do i call to report my card as lost", "gold": "credit_cards", "clinc_intent": "report_lost_card"}
+{"id": "test-0119", "split": "test", "text": "so i get charged if i use my card in france", "gold": "credit_cards", "clinc_intent": "international_fees"}
+{"id": "test-0120", "split": "test", "text": "i want to shop using credit card points", "gold": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"id": "test-0121", "split": "test", "text": "tell me the number of points on my visa card", "gold": "credit_cards", "clinc_intent": "rewards_balance"}
+{"id": "test-0122", "split": "test", "text": "i lost my card, what do i do next", "gold": "credit_cards", "clinc_intent": "report_lost_card"}
+{"id": "test-0123", "split": "test", "text": "how is my credit score numberwise", "gold": "credit_cards", "clinc_intent": "credit_score"}
+{"id": "test-0124", "split": "test", "text": "would you consider my apr to be good", "gold": "credit_cards", "clinc_intent": "apr"}
+{"id": "test-0125", "split": "test", "text": "whats the policy to redeem my visa reward points", "gold": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"id": "test-0126", "split": "test", "text": "when i go to cuba will there be a transaction fee for using my discover card", "gold": "credit_cards", "clinc_intent": "international_fees"}
+{"id": "test-0127", "split": "test", "text": "how do i apply for a new credit card", "gold": "credit_cards", "clinc_intent": "new_card"}
+{"id": "test-0128", "split": "test", "text": "my credit card got torn and i need a new one", "gold": "credit_cards", "clinc_intent": "damaged_card"}
+{"id": "test-0129", "split": "test", "text": "when will the replaecment card arrive", "gold": "credit_cards", "clinc_intent": "replacement_card_duration"}
+{"id": "test-0130", "split": "test", "text": "how many points do i have on my six flags rewards card", "gold": "credit_cards", "clinc_intent": "rewards_balance"}
+{"id": "test-0131", "split": "test", "text": "how do i replace a damaged card", "gold": "credit_cards", "clinc_intent": "damaged_card"}
+{"id": "test-0132", "split": "test", "text": "can you find what my credit score is", "gold": "credit_cards", "clinc_intent": "credit_score"}
+{"id": "test-0133", "split": "test", "text": "is my apr rate better than most", "gold": "credit_cards", "clinc_intent": "apr"}
+{"id": "test-0134", "split": "test", "text": "tell me my credit limit", "gold": "credit_cards", "clinc_intent": "credit_limit"}
+{"id": "test-0135", "split": "test", "text": "i would like to know how many points have i earned with my credit card", "gold": "credit_cards", "clinc_intent": "rewards_balance"}
+{"id": "test-0136", "split": "test", "text": "i gotta know how many points i have gotten with my debit card", "gold": "credit_cards", "clinc_intent": "rewards_balance"}
+{"id": "test-0137", "split": "test", "text": "how do i report that i lost the card", "gold": "credit_cards", "clinc_intent": "report_lost_card"}
+{"id": "test-0138", "split": "test", "text": "how much am i paying for apr on my credit card", "gold": "credit_cards", "clinc_intent": "apr"}
+{"id": "test-0139", "split": "test", "text": "does using my card in portland charge me extra", "gold": "credit_cards", "clinc_intent": "international_fees"}
+{"id": "test-0140", "split": "test", "text": "when it my citi card expired", "gold": "credit_cards", "clinc_intent": "expiration_date"}
+{"id": "test-0141", "split": "test", "text": "let me know when my credit card expire", "gold": "credit_cards", "clinc_intent": "expiration_date"}
+{"id": "test-0142", "split": "test", "text": "can i get my limit increased on my discover card", "gold": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"id": "test-0143", "split": "test", "text": "i lost my card and need to report it", "gold": "credit_cards", "clinc_intent": "report_lost_card"}
+{"id": "test-0144", "split": "test", "text": "what's my spending limit on my discover", "gold": "credit_cards", "clinc_intent": "credit_limit"}
+{"id": "test-0145", "split": "test", "text": "can you report a lost card for me", "gold": "credit_cards", "clinc_intent": "report_lost_card"}
+{"id": "test-0146", "split": "test", "text": "who should i talk to about the fact that i inadvertently split my card almost in half", "gold": "credit_cards", "clinc_intent": "damaged_card"}
+{"id": "test-0147", "split": "test", "text": "what's the month, year, and day that my card expires", "gold": "credit_cards", "clinc_intent": "expiration_date"}
+{"id": "test-0148", "split": "test", "text": "what can i get with my mastercard points", "gold": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"id": "test-0149", "split": "test", "text": "will i incur transaction fees if i use my american card internationally", "gold": "credit_cards", "clinc_intent": "international_fees"}
+{"id": "test-0150", "split": "test", "text": "clear my calendar for may 3rd", "gold": "home", "clinc_intent": "calendar_update"}
+{"id": "test-0151", "split": "test", "text": "please put lawn mowing on my list of to dos", "gold": "home", "clinc_intent": "todo_list_update"}
+{"id": "test-0152", "split": "test", "text": "take grocery shopping off my todo list", "gold": "home", "clinc_intent": "todo_list_update"}
+{"id": "test-0153", "split": "test", "text": "can we move onto the next song", "gold": "home", "clinc_intent": "next_song"}
+{"id": "test-0154", "split": "test", "text": "please turn the lights down low", "gold": "home", "clinc_intent": "smart_home"}
+{"id": "test-0155", "split": "test", "text": "read my list of reminders", "gold": "home", "clinc_intent": "reminder"}
+{"id": "test-0156", "split": "test", "text": "what items are on my list of to-dos", "gold": "home", "clinc_intent": "todo_list"}
+{"id": "test-0157", "split": "test", "text": "start the dishwasher", "gold": "home", "clinc_intent": "smart_home"}
+{"id": "test-0158", "split": "test", "text": "will you remove the dinner with june on saturday the 4th at 7pm from my calendar", "gold": "home", "clinc_intent": "calendar_update"}
+{"id": "test-0159", "split": "test", "text": "add laundry detergent to the list", "gold": "home", "clinc_intent": "shopping_list_update"}
+{"id": "test-0160", "split": "test", "text": "take soda from my shopping list, and while you're at it add tea", "gold": "home", "clinc_intent": "shopping_list_update"}
+{"id": "test-0161", "split": "test", "text": "will you play the song that goes like, \"starships were meant to fly", "gold": "home", "clinc_intent": "play_music"}
+{"id": "test-0162", "split": "test", "text": "please play music by acdc", "gold": "home", "clinc_intent": "play_music"}
+{"id": "test-0163", "split": "test", "text": "what is my to-do list like today", "gold": "home", "clinc_intent": "todo_list"}
+{"id": "test-0164", "split": "test", "text": "make sure to put eggs on the grocery list", "gold": "home", "clinc_intent": "shopping_list_update"}
+{"id": "test-0165", "split": "test", "text": "do you know what song is playing on the speaker", "gold": "home", "clinc_intent": "what_song"}
+{"id": "test-0166", "split": "test", "text": "can you tell me where my item is", "gold": "home", "clinc_intent": "order_status"}
+{"id": "test-0167", "split": "test", "text": "please set the temperature to 70 f", "gold": "home", "clinc_intent": "smart_home"}
+{"id": "test-0168", "split": "test", "text": "what is this song called", "gold": "home", "clinc_intent": "what_song"}
+{"id": "test-0169", "split": "test", "text": "has my package been sent", "gold": "home", "clinc_intent": "order_status"}
+{"id": "test-0170", "split": "test", "text": "check what is on my to-do list", "gold": "home", "clinc_intent": "todo_list"}
+{"id": "test-0171", "split": "test", "text": "list my todo list items", "gold": "home", "clinc_intent": "todo_list"}
+{"id": "test-0172", "split": "test", "text": "tack on a gallon of milk to the grocery list", "gold": "home", "clinc_intent": "shopping_list_update"}
+{"id": "test-0173", "split": "test", "text": "can you play music by led zepplin", "gold": "home", "clinc_intent": "play_music"}
+{"id": "test-0174", "split": "test", "text": "remind me to exercise", "gold": "home", "clinc_intent": "reminder_update"}
+{"id": "test-0175", "split": "test", "text": "is \"cleaning the bathroom\" an item on my todo list", "gold": "home", "clinc_intent": "todo_list"}
+{"id": "test-0176", "split": "test", "text": "please set up a reminder for me", "gold": "home", "clinc_intent": "reminder_update"}
+{"id": "test-0177", "split": "test", "text": "set a reminder to buy bread", "gold": "home", "clinc_intent": "reminder_update"}
+{"id": "test-0178", "split": "test", "text": "at ac, what's the temperature like", "gold": "home", "clinc_intent": "smart_home"}
+{"id": "test-0179", "split": "test", "text": "turn on the microwave for 3 minutes", "gold": "home", "clinc_intent": "smart_home"}
+{"id": "test-0180", "split": "test", "text": "tell me what this song is called that's playing", "gold": "home", "clinc_intent": "what_song"}
+{"id": "test-0181", "split": "test", "text": "remove wrestlemania from my calendar for may 7th", "gold": "home", "clinc_intent": "calendar_update"}
+{"id": "test-0182", "split": "test", "text": "include rap god on the motivational playlist", "gold": "home", "clinc_intent": "update_playlist"}
+{"id": "test-0183", "split": "test", "text": "turn on the tv on channel 6", "gold": "home", "clinc_intent": "smart_home"}
+{"id": "test-0184", "split": "test", "text": "did i put grocery shopping on my todo list", "gold": "home", "clinc_intent": "todo_list"}
+{"id": "test-0185", "split": "test", "text": "i need to know the title of this song", "gold": "home", "clinc_intent": "what_song"}
+{"id": "test-0186", "split": "test", "text": "can you help with delivery tracking", "gold": "home", "clinc_intent": "order_status"}
+{"id": "test-0187", "split": "test", "text": "what's on my purchase list", "gold": "home", "clinc_intent": "shopping_list"}
+{"id": "test-0188", "split": "test", "text": "what is the name of this song that's on right now", "gold": "home", "clinc_intent": "what_song"}
+{"id": "test-0189", "split": "test", "text": "cross grocery shopping off the todo list", "gold": "home", "clinc_intent": "todo_list_update"}
+{"id": "test-0190", "split": "test", "text": "on the speaker do you know what song is on", "gold": "home", "clinc_intent": "what_song"}
+{"id": "test-0191", "split": "test", "text": "i want to put this on my rock playlist", "gold": "home", "clinc_intent": "update_playlist"}
+{"id": "test-0192", "split": "test", "text": "pull up the songs under slow", "gold": "home", "clinc_intent": "play_music"}
+{"id": "test-0193", "split": "test", "text": "please throw this song onto my cleaning playlist", "gold": "home", "clinc_intent": "update_playlist"}
+{"id": "test-0194", "split": "test", "text": "can you add this song to my driving playlist", "gold": "home", "clinc_intent": "update_playlist"}
+{"id": "test-0195", "split": "test", "text": "remove laundry from my to do list", "gold": "home", "clinc_intent": "todo_list_update"}
+{"id": "test-0196", "split": "test", "text": "tell me where my package is currently", "gold": "home", "clinc_intent": "order_status"}
+{"id": "test-0197", "split": "test", "text": "i need bananas on the list too", "gold": "home", "clinc_intent": "shopping_list_update"}
+{"id": "test-0198", "split": "test", "text": "who is the singer on the speaker now", "gold": "home", "clinc_intent": "what_song"}
+{"id": "test-0199", "split": "test", "text": "what kind of music on the speaker now", "gold": "home", "clinc_intent": "what_song"}
+{"id": "test-0200", "split": "test", "text": "any clue as to if taco bell takes reservations", "gold": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"id": "test-0201", "split": "test", "text": "is the friday's full after 4", "gold": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"id": "test-0202", "split": "test", "text": "do they serve good tacos at the buffet", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"id": "test-0203", "split": "test", "text": "indian cuisine suits me and i'd like a meal suggestion, please", "gold": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"id": "test-0204", "split": "test", "text": "how many calories are in hamburgers", "gold": "kitchen_and_dining", "clinc_intent": "calories"}
+{"id": "test-0205", "split": "test", "text": "i need a good meal idea from italy", "gold": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"id": "test-0206", "split": "test", "text": "how do you prepare omelet", "gold": "kitchen_and_dining", "clinc_intent": "recipe"}
+{"id": "test-0207", "split": "test", "text": "find the nutrition info for cheese fries for me", "gold": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"id": "test-0208", "split": "test", "text": "i need to confirm the reservation for frank at chili's", "gold": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"id": "test-0209", "split": "test", "text": "will bj's take reservations", "gold": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"id": "test-0210", "split": "test", "text": "please verify my reservation for john at bardenay", "gold": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"id": "test-0211", "split": "test", "text": "verify my reservation for smith and wollensky at 6:45", "gold": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"id": "test-0212", "split": "test", "text": "can i use lettuce instead of rice", "gold": "kitchen_and_dining", "clinc_intent": "ingredient_substitution"}
+{"id": "test-0213", "split": "test", "text": "please confirm my reservation at brio for theodore", "gold": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"id": "test-0214", "split": "test", "text": "i need to cancel my reservation after all, please", "gold": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"id": "test-0215", "split": "test", "text": "does village inn let you make reservations", "gold": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"id": "test-0216", "split": "test", "text": "is there a reservation for mark at mimis", "gold": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"id": "test-0217", "split": "test", "text": "how long does pizza take", "gold": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"id": "test-0218", "split": "test", "text": "when does the jerky expire", "gold": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"id": "test-0219", "split": "test", "text": "can you find any good places in cleveland that serve clams", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"id": "test-0220", "split": "test", "text": "any fantastic restaurants to get shrimp at in atlanta", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"id": "test-0221", "split": "test", "text": "within what time is is fine to eat cooked tilapia kept in the fridge", "gold": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"id": "test-0222", "split": "test", "text": "i need a list of good places to eat near me", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"id": "test-0223", "split": "test", "text": "do you know if i can make reservations at bj's", "gold": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"id": "test-0224", "split": "test", "text": "do you think they'll let me reserve a table at the olive garden", "gold": "kitchen_and_dining", "clinc_intent": "accept_reservations"}
+{"id": "test-0225", "split": "test", "text": "what are the nutrition facts for greek yogurt", "gold": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"id": "test-0226", "split": "test", "text": "how long will it take to cook a lasagna", "gold": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"id": "test-0227", "split": "test", "text": "what do i need to use to make lasagna", "gold": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"id": "test-0228", "split": "test", "text": "what are good thai dishes", "gold": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"id": "test-0229", "split": "test", "text": "how do i get started making homemade pizza dough", "gold": "kitchen_and_dining", "clinc_intent": "recipe"}
+{"id": "test-0230", "split": "test", "text": "reservations for two need to be made using michael's name for 7:00pm at olive garden", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"id": "test-0231", "split": "test", "text": "where can i go to eat", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"id": "test-0232", "split": "test", "text": "let's try and confirm my reservation for bubble bar under \"franklin", "gold": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"id": "test-0233", "split": "test", "text": "how long will i have to wait at cheesecake factory", "gold": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"id": "test-0234", "split": "test", "text": "tell me what to make for dinner", "gold": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"id": "test-0235", "split": "test", "text": "what's the average cooking time for cooking wings", "gold": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"id": "test-0236", "split": "test", "text": "how is gramercy tavern rated", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"id": "test-0237", "split": "test", "text": "can you find me a pork recipe", "gold": "kitchen_and_dining", "clinc_intent": "recipe"}
+{"id": "test-0238", "split": "test", "text": "how healthy is a cheeseburger", "gold": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"id": "test-0239", "split": "test", "text": "they sold out of tacos at the buffet", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"id": "test-0240", "split": "test", "text": "the intake of calories it it bad", "gold": "kitchen_and_dining", "clinc_intent": "calories"}
+{"id": "test-0241", "split": "test", "text": "can you find out the waiting times for mr joes pizza", "gold": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"id": "test-0242", "split": "test", "text": "show me some restaurants that have high reviews for eating out", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"id": "test-0243", "split": "test", "text": "how long can i keep milk in the fridge", "gold": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"id": "test-0244", "split": "test", "text": "what are the reviews like for l'auberge aubergine", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"id": "test-0245", "split": "test", "text": "what is expire of milk", "gold": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"id": "test-0246", "split": "test", "text": "how much is alorie intake", "gold": "kitchen_and_dining", "clinc_intent": "calories"}
+{"id": "test-0247", "split": "test", "text": "i need a table at gemma for nine at two", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"id": "test-0248", "split": "test", "text": "get a table for me at 7 for 3 people at olive garden", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"id": "test-0249", "split": "test", "text": "where should i eat", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_suggestion"}
+{"id": "test-0250", "split": "test", "text": "can you link up with my phone", "gold": "meta", "clinc_intent": "sync_device"}
+{"id": "test-0251", "split": "test", "text": "turn down the volume", "gold": "meta", "clinc_intent": "change_volume"}
+{"id": "test-0252", "split": "test", "text": "speak in dutch", "gold": "meta", "clinc_intent": "change_language"}
+{"id": "test-0253", "split": "test", "text": "um, i'm not sure", "gold": "meta", "clinc_intent": "maybe"}
+{"id": "test-0254", "split": "test", "text": "id like to change your name to max", "gold": "meta", "clinc_intent": "change_ai_name"}
+{"id": "test-0255", "split": "test", "text": "i can't hear you and need you to turn up the volume", "gold": "meta", "clinc_intent": "change_volume"}
+{"id": "test-0256", "split": "test", "text": "can i call you arnold instead", "gold": "meta", "clinc_intent": "change_ai_name"}
+{"id": "test-0257", "split": "test", "text": "talk fast", "gold": "meta", "clinc_intent": "change_speed"}
+{"id": "test-0258", "split": "test", "text": "would you mind repeating that", "gold": "meta", "clinc_intent": "repeat"}
+{"id": "test-0259", "split": "test", "text": "please repeat the last thing", "gold": "meta", "clinc_intent": "repeat"}
+{"id": "test-0260", "split": "test", "text": "volume set to 4", "gold": "meta", "clinc_intent": "change_volume"}
+{"id": "test-0261", "split": "test", "text": "not sure", "gold": "meta", "clinc_intent": "maybe"}
+{"id": "test-0262", "split": "test", "text": "i'm going to start calling you joe", "gold": "meta", "clinc_intent": "change_ai_name"}
+{"id": "test-0263", "split": "test", "text": "can you cancel that, please", "gold": "meta", "clinc_intent": "cancel"}
+{"id": "test-0264", "split": "test", "text": "turn down your speaker", "gold": "meta", "clinc_intent": "change_volume"}
+{"id": "test-0265", "split": "test", "text": "can you speak louder", "gold": "meta", "clinc_intent": "change_volume"}
+{"id": "test-0266", "split": "test", "text": "change to the woman voice", "gold": "meta", "clinc_intent": "change_accent"}
+{"id": "test-0267", "split": "test", "text": "so please reset your factory settings", "gold": "meta", "clinc_intent": "reset_settings"}
+{"id": "test-0268", "split": "test", "text": "that was a mistake, undo that", "gold": "meta", "clinc_intent": "cancel"}
+{"id": "test-0269", "split": "test", "text": "this process needs to stop", "gold": "meta", "clinc_intent": "cancel"}
+{"id": "test-0270", "split": "test", "text": "your new name is joe, okay", "gold": "meta", "clinc_intent": "change_ai_name"}
+{"id": "test-0271", "split": "test", "text": "unsync yourself from my device", "gold": "meta", "clinc_intent": "sync_device"}
+{"id": "test-0272", "split": "test", "text": "call me bob from now on", "gold": "meta", "clinc_intent": "change_user_name"}
+{"id": "test-0273", "split": "test", "text": "sorry i missed that", "gold": "meta", "clinc_intent": "repeat"}
+{"id": "test-0274", "split": "test", "text": "go to whisper mode until my morning alarm goes off", "gold": "meta", "clinc_intent": "whisper_mode"}
+{"id": "test-0275", "split": "test", "text": "sure", "gold": "meta", "clinc_intent": "yes"}
+{"id": "test-0276", "split": "test", "text": "change voice speed", "gold": "meta", "clinc_intent": "change_speed"}
+{"id": "test-0277", "split": "test", "text": "i'd like to start calling you jake", "gold": "meta", "clinc_intent": "change_ai_name"}
+{"id": "test-0278", "split": "test", "text": "undecided", "gold": "meta", "clinc_intent": "maybe"}
+{"id": "test-0279", "split": "test", "text": "might", "gold": "meta", "clinc_intent": "maybe"}
+{"id": "test-0280", "split": "test", "text": "please let's do it", "gold": "meta", "clinc_intent": "yes"}
+{"id": "test-0281", "split": "test", "text": "set 4 as the volume", "gold": "meta", "clinc_intent": "change_volume"}
+{"id": "test-0282", "split": "test", "text": "speak with a male british accent", "gold": "meta", "clinc_intent": "change_accent"}
+{"id": "test-0283", "split": "test", "text": "revert to the original configuration", "gold": "meta", "clinc_intent": "reset_settings"}
+{"id": "test-0284", "split": "test", "text": "i want you to call me sheldon", "gold": "meta", "clinc_intent": "change_user_name"}
+{"id": "test-0285", "split": "test", "text": "stop what you're doing", "gold": "meta", "clinc_intent": "cancel"}
+{"id": "test-0286", "split": "test", "text": "start whisper mode", "gold": "meta", "clinc_intent": "whisper_mode"}
+{"id": "test-0287", "split": "test", "text": "switch off whisper mode", "gold": "meta", "clinc_intent": "whisper_mode"}
+{"id": "test-0288", "split": "test", "text": "change my name please", "gold": "meta", "clinc_intent": "change_user_name"}
+{"id": "test-0289", "split": "test", "text": "yes, that is factual", "gold": "meta", "clinc_intent": "yes"}
+{"id": "test-0290", "split": "test", "text": "you call me what", "gold": "meta", "clinc_intent": "user_name"}
+{"id": "test-0291", "split": "test", "text": "prioritize to the settings you started with", "gold": "meta", "clinc_intent": "reset_settings"}
+{"id": "test-0292", "split": "test", "text": "i don't want you synced to my phone anymore", "gold": "meta", "clinc_intent": "sync_device"}
+{"id": "test-0293", "split": "test", "text": "now reset your factory settings", "gold": "meta", "clinc_intent": "reset_settings"}
+{"id": "test-0294", "split": "test", "text": "i would like to know the name you have for me", "gold": "meta", "clinc_intent": "user_name"}
+{"id": "test-0295", "split": "test", "text": "please call me bailey", "gold": "meta", "clinc_intent": "change_user_name"}
+{"id": "test-0296", "split": "test", "text": "yes, please", "gold": "meta", "clinc_intent": "yes"}
+{"id": "test-0297", "split": "test", "text": "come again", "gold": "meta", "clinc_intent": "repeat"}
+{"id": "test-0298", "split": "test", "text": "speak up", "gold": "meta", "clinc_intent": "change_volume"}
+{"id": "test-0299", "split": "test", "text": "i want to rename you joe", "gold": "meta", "clinc_intent": "change_ai_name"}
+{"id": "test-0300", "split": "test", "text": "thanks for trying", "gold": "small_talk", "clinc_intent": "thank_you"}
+{"id": "test-0301", "split": "test", "text": "how would you categorize the pets you have", "gold": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"id": "test-0302", "split": "test", "text": "i would like information on the meaning of life", "gold": "small_talk", "clinc_intent": "meaning_of_life"}
+{"id": "test-0303", "split": "test", "text": "give me a fun fact about kangaroo", "gold": "small_talk", "clinc_intent": "fun_fact"}
+{"id": "test-0304", "split": "test", "text": "thank you ai for everything you do", "gold": "small_talk", "clinc_intent": "thank_you"}
+{"id": "test-0305", "split": "test", "text": "tell me if you are a human or are a computer", "gold": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"id": "test-0306", "split": "test", "text": "where is your home town", "gold": "small_talk", "clinc_intent": "where_are_you_from"}
+{"id": "test-0307", "split": "test", "text": "would you call yourself a human or a computer", "gold": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"id": "test-0308", "split": "test", "text": "what is today's fun fact", "gold": "small_talk", "clinc_intent": "fun_fact"}
+{"id": "test-0309", "split": "test", "text": "name unusual facts about the circus", "gold": "small_talk", "clinc_intent": "fun_fact"}
+{"id": "test-0310", "split": "test", "text": "what is some trivia about the weather", "gold": "small_talk", "clinc_intent": "fun_fact"}
+{"id": "test-0311", "split": "test", "text": "what kinds of hobbies do you have", "gold": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"id": "test-0312", "split": "test", "text": "which company were you designed by", "gold": "small_talk", "clinc_intent": "who_made_you"}
+{"id": "test-0313", "split": "test", "text": "hi, how are you", "gold": "small_talk", "clinc_intent": "greeting"}
+{"id": "test-0314", "split": "test", "text": "what knowledge do you have on certain subjects", "gold": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"id": "test-0315", "split": "test", "text": "is your voice from a human or is it synthesized", "gold": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"id": "test-0316", "split": "test", "text": "what can i call you", "gold": "small_talk", "clinc_intent": "what_is_your_name"}
+{"id": "test-0317", "split": "test", "text": "thanks bye bye!", "gold": "small_talk", "clinc_intent": "goodbye"}
+{"id": "test-0318", "split": "test", "text": "give me examples of what to ask you", "gold": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"id": "test-0319", "split": "test", "text": "what company did this design", "gold": "small_talk", "clinc_intent": "who_made_you"}
+{"id": "test-0320", "split": "test", "text": "what kinds of pets do you own", "gold": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"id": "test-0321", "split": "test", "text": "tell me what some of your hobbies are", "gold": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"id": "test-0322", "split": "test", "text": "who assembled you", "gold": "small_talk", "clinc_intent": "who_made_you"}
+{"id": "test-0323", "split": "test", "text": "what things do you know how to do", "gold": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"id": "test-0324", "split": "test", "text": "would you let me know what the meaning is life is", "gold": "small_talk", "clinc_intent": "meaning_of_life"}
+{"id": "test-0325", "split": "test", "text": "i would like to know what type of things you can help me with", "gold": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"id": "test-0326", "split": "test", "text": "thank a bunch", "gold": "small_talk", "clinc_intent": "thank_you"}
+{"id": "test-0327", "split": "test", "text": "thanks for that response", "gold": "small_talk", "clinc_intent": "thank_you"}
+{"id": "test-0328", "split": "test", "text": "i need you to talk to me about your hobbies", "gold": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"id": "test-0329", "split": "test", "text": "i'd like to know how you are doing", "gold": "small_talk", "clinc_intent": "greeting"}
+{"id": "test-0330", "split": "test", "text": "what is the answer to life", "gold": "small_talk", "clinc_intent": "meaning_of_life"}
+{"id": "test-0331", "split": "test", "text": "it is good to see you", "gold": "small_talk", "clinc_intent": "greeting"}
+{"id": "test-0332", "split": "test", "text": "where were you processed", "gold": "small_talk", "clinc_intent": "where_are_you_from"}
+{"id": "test-0333", "split": "test", "text": "are you actually a person", "gold": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"id": "test-0334", "split": "test", "text": "do you mind if i ask how old you are", "gold": "small_talk", "clinc_intent": "how_old_are_you"}
+{"id": "test-0335", "split": "test", "text": "tell me a joke about the topic of mice", "gold": "small_talk", "clinc_intent": "tell_joke"}
+{"id": "test-0336", "split": "test", "text": "that will be all have a nice day!", "gold": "small_talk", "clinc_intent": "goodbye"}
+{"id": "test-0337", "split": "test", "text": "do you know any dad jokes", "gold": "small_talk", "clinc_intent": "tell_joke"}
+{"id": "test-0338", "split": "test", "text": "how should i address you", "gold": "small_talk", "clinc_intent": "what_is_your_name"}
+{"id": "test-0339", "split": "test", "text": "how many years have you been alive", "gold": "small_talk", "clinc_intent": "how_old_are_you"}
+{"id": "test-0340", "split": "test", "text": "what do you enjoy doing in your off time", "gold": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"id": "test-0341", "split": "test", "text": "can you tell me if your a bot", "gold": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"id": "test-0342", "split": "test", "text": "tell me something funny about horses", "gold": "small_talk", "clinc_intent": "tell_joke"}
+{"id": "test-0343", "split": "test", "text": "could you tell me how old you are", "gold": "small_talk", "clinc_intent": "how_old_are_you"}
+{"id": "test-0344", "split": "test", "text": "hey there", "gold": "small_talk", "clinc_intent": "greeting"}
+{"id": "test-0345", "split": "test", "text": "how are you doing", "gold": "small_talk", "clinc_intent": "greeting"}
+{"id": "test-0346", "split": "test", "text": "are you real", "gold": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"id": "test-0347", "split": "test", "text": "what's the answer to it all", "gold": "small_talk", "clinc_intent": "meaning_of_life"}
+{"id": "test-0348", "split": "test", "text": "i could use a laugh, got any jokes", "gold": "small_talk", "clinc_intent": "tell_joke"}
+{"id": "test-0349", "split": "test", "text": "what do you know about lifes meaning", "gold": "small_talk", "clinc_intent": "meaning_of_life"}
+{"id": "test-0350", "split": "test", "text": "is a socket converter necessary if i'm travelling to london", "gold": "travel", "clinc_intent": "plug_type"}
+{"id": "test-0351", "split": "test", "text": "is it safe to go to serbia", "gold": "travel", "clinc_intent": "travel_alert"}
+{"id": "test-0352", "split": "test", "text": "if i travel abroad, do i need vaccinations", "gold": "travel", "clinc_intent": "vaccines"}
+{"id": "test-0353", "split": "test", "text": "denver's timezone is a mystery, i wonder where its located", "gold": "travel", "clinc_intent": "timezone"}
+{"id": "test-0354", "split": "test", "text": "have there been any travel alerts for the us", "gold": "travel", "clinc_intent": "travel_alert"}
+{"id": "test-0355", "split": "test", "text": "i need a hotel between january 1st through 3rd in jacksonville near the stadium", "gold": "travel", "clinc_intent": "book_hotel"}
+{"id": "test-0356", "split": "test", "text": "i would like to know the timezone for britain", "gold": "travel", "clinc_intent": "timezone"}
+{"id": "test-0357", "split": "test", "text": "my luggage has been misplaced", "gold": "travel", "clinc_intent": "lost_luggage"}
+{"id": "test-0358", "split": "test", "text": "please give me some ideas of fun tourist activities to do while i am in paris", "gold": "travel", "clinc_intent": "travel_suggestion"}
+{"id": "test-0359", "split": "test", "text": "go ahead and find me a hotel with good reviews in phoenix", "gold": "travel", "clinc_intent": "book_hotel"}
+{"id": "test-0360", "split": "test", "text": "assure my bank i really am going to california", "gold": "travel", "clinc_intent": "travel_notification"}
+{"id": "test-0361", "split": "test", "text": "convert 200 us dollars to british pounds", "gold": "travel", "clinc_intent": "exchange_rate"}
+{"id": "test-0362", "split": "test", "text": "are the electric plugs the same over in that country", "gold": "travel", "clinc_intent": "plug_type"}
+{"id": "test-0363", "split": "test", "text": "will i require a plug converter when i visit kenya", "gold": "travel", "clinc_intent": "plug_type"}
+{"id": "test-0364", "split": "test", "text": "can i use electronic devices in mexico without a socket converter", "gold": "travel", "clinc_intent": "plug_type"}
+{"id": "test-0365", "split": "test", "text": "what is the timezone for new york", "gold": "travel", "clinc_intent": "timezone"}
+{"id": "test-0366", "split": "test", "text": "what's the status of my american airlines flight", "gold": "travel", "clinc_intent": "flight_status"}
+{"id": "test-0367", "split": "test", "text": "are there any travel advisories for the us", "gold": "travel", "clinc_intent": "travel_alert"}
+{"id": "test-0368", "split": "test", "text": "what is the carry-on policy for flights on southwest", "gold": "travel", "clinc_intent": "carry_on"}
+{"id": "test-0369", "split": "test", "text": "what steps should i take if my luggage has been lost", "gold": "travel", "clinc_intent": "lost_luggage"}
+{"id": "test-0370", "split": "test", "text": "unfortunately it would appear that my luggage is totally lost", "gold": "travel", "clinc_intent": "lost_luggage"}
+{"id": "test-0371", "split": "test", "text": "are more shots needed to travel to argentina", "gold": "travel", "clinc_intent": "vaccines"}
+{"id": "test-0372", "split": "test", "text": "are visas required to go to cuba", "gold": "travel", "clinc_intent": "international_visa"}
+{"id": "test-0373", "split": "test", "text": "has flight dl123 landed", "gold": "travel", "clinc_intent": "flight_status"}
+{"id": "test-0374", "split": "test", "text": "tell me some fun activities to do in oklahoma city", "gold": "travel", "clinc_intent": "travel_suggestion"}
+{"id": "test-0375", "split": "test", "text": "can you help me pick some fun things to do in london during my trip", "gold": "travel", "clinc_intent": "travel_suggestion"}
+{"id": "test-0376", "split": "test", "text": "which timezone is denver located", "gold": "travel", "clinc_intent": "timezone"}
+{"id": "test-0377", "split": "test", "text": "i need to rent a car for may 8th to may 25th in danville and i'd like a ford", "gold": "travel", "clinc_intent": "car_rental"}
+{"id": "test-0378", "split": "test", "text": "can you find me a reputable hotel in honolulu", "gold": "travel", "clinc_intent": "book_hotel"}
+{"id": "test-0379", "split": "test", "text": "what is the present exchange rate between usd and british pound", "gold": "travel", "clinc_intent": "exchange_rate"}
+{"id": "test-0380", "split": "test", "text": "where is my delta flight", "gold": "travel", "clinc_intent": "flight_status"}
+{"id": "test-0381", "split": "test", "text": "schedule a rental car starting monday the 5th thru friday the 9th at rent a car in town", "gold": "travel", "clinc_intent": "car_rental"}
+{"id": "test-0382", "split": "test", "text": "can i fly from atlanta to san francisco for less than 100 dollars", "gold": "travel", "clinc_intent": "book_flight"}
+{"id": "test-0383", "split": "test", "text": "i am a bit panicked because my luggage seems to have gone missing", "gold": "travel", "clinc_intent": "lost_luggage"}
+{"id": "test-0384", "split": "test", "text": "how many japanese yen are in a us dollar", "gold": "travel", "clinc_intent": "exchange_rate"}
+{"id": "test-0385", "split": "test", "text": "is travel to monterrey safe now", "gold": "travel", "clinc_intent": "travel_alert"}
+{"id": "test-0386", "split": "test", "text": "what are the size limits regarding-carry on bags", "gold": "travel", "clinc_intent": "carry_on"}
+{"id": "test-0387", "split": "test", "text": "is flight dl123 delayed", "gold": "travel", "clinc_intent": "flight_status"}
+{"id": "test-0388", "split": "test", "text": "find me a hotel with good reviews in phoenix", "gold": "travel", "clinc_intent": "book_hotel"}
+{"id": "test-0389", "split": "test", "text": "i need to know the the carry-on restrictions for american airlines", "gold": "travel", "clinc_intent": "carry_on"}
+{"id": "test-0390", "split": "test", "text": "i want to fly to atlanta for under 300 from pittsburgh", "gold": "travel", "clinc_intent": "book_flight"}
+{"id": "test-0391", "split": "test", "text": "id like a room in jacksonville near the stadium between january 1st to 3rd", "gold": "travel", "clinc_intent": "book_hotel"}
+{"id": "test-0392", "split": "test", "text": "what timezone would missouri be in", "gold": "travel", "clinc_intent": "timezone"}
+{"id": "test-0393", "split": "test", "text": "what's the spanish word for dog", "gold": "travel", "clinc_intent": "translate"}
+{"id": "test-0394", "split": "test", "text": "get me a hotel room big enough for 4 people from may 3 to may 5 in boston", "gold": "travel", "clinc_intent": "book_hotel"}
+{"id": "test-0395", "split": "test", "text": "it appears that my luggage has been lost", "gold": "travel", "clinc_intent": "lost_luggage"}
+{"id": "test-0396", "split": "test", "text": "will i need to get a plug converter when i visit guam", "gold": "travel", "clinc_intent": "plug_type"}
+{"id": "test-0397", "split": "test", "text": "if i want to travel to singapore do i need a visa", "gold": "travel", "clinc_intent": "international_visa"}
+{"id": "test-0398", "split": "test", "text": "is vaccination necessary for travel to asia", "gold": "travel", "clinc_intent": "vaccines"}
+{"id": "test-0399", "split": "test", "text": "tell me what the status is for my aa flight", "gold": "travel", "clinc_intent": "flight_status"}
+{"id": "test-0400", "split": "test", "text": "ai shake the dice in a cup, then throw dice on table", "gold": "utility", "clinc_intent": "roll_dice"}
+{"id": "test-0401", "split": "test", "text": "tell me the date, please", "gold": "utility", "clinc_intent": "date"}
+{"id": "test-0402", "split": "test", "text": "what is 25% of $54,788", "gold": "utility", "clinc_intent": "calculator"}
+{"id": "test-0403", "split": "test", "text": "what date will it be tomorrow", "gold": "utility", "clinc_intent": "date"}
+{"id": "test-0404", "split": "test", "text": "what is the correct spelling of the word comity, since i do not know", "gold": "utility", "clinc_intent": "spelling"}
+{"id": "test-0405", "split": "test", "text": "i need to call sal", "gold": "utility", "clinc_intent": "make_call"}
+{"id": "test-0406", "split": "test", "text": "what is 592 minus 124", "gold": "utility", "clinc_intent": "calculator"}
+{"id": "test-0407", "split": "test", "text": "dial up dominos pizza", "gold": "utility", "clinc_intent": "make_call"}
+{"id": "test-0408", "split": "test", "text": "text jeff and tell him to pay the bill", "gold": "utility", "clinc_intent": "text"}
+{"id": "test-0409", "split": "test", "text": "flip coin, heads!", "gold": "utility", "clinc_intent": "flip_coin"}
+{"id": "test-0410", "split": "test", "text": "i want a timer set for 10 minutes", "gold": "utility", "clinc_intent": "timer"}
+{"id": "test-0411", "split": "test", "text": "define discontent", "gold": "utility", "clinc_intent": "definition"}
+{"id": "test-0412", "split": "test", "text": "send a text that says hi to abby", "gold": "utility", "clinc_intent": "text"}
+{"id": "test-0413", "split": "test", "text": "show cody where i am", "gold": "utility", "clinc_intent": "share_location"}
+{"id": "test-0414", "split": "test", "text": "how do i ask the ai to help me with math problem", "gold": "utility", "clinc_intent": "calculator"}
+{"id": "test-0415", "split": "test", "text": "i need to call my friend", "gold": "utility", "clinc_intent": "make_call"}
+{"id": "test-0416", "split": "test", "text": "what kind of weather can i expect now", "gold": "utility", "clinc_intent": "weather"}
+{"id": "test-0417", "split": "test", "text": "inform me how many pounds are in 10 kilos", "gold": "utility", "clinc_intent": "measurement_conversion"}
+{"id": "test-0418", "split": "test", "text": "how is the weather", "gold": "utility", "clinc_intent": "weather"}
+{"id": "test-0419", "split": "test", "text": "correct spelling for aaron", "gold": "utility", "clinc_intent": "spelling"}
+{"id": "test-0420", "split": "test", "text": "show me what the weather is like", "gold": "utility", "clinc_intent": "weather"}
+{"id": "test-0421", "split": "test", "text": "spell aaron", "gold": "utility", "clinc_intent": "spelling"}
+{"id": "test-0422", "split": "test", "text": "i want to convert kilos to pounds", "gold": "utility", "clinc_intent": "measurement_conversion"}
+{"id": "test-0423", "split": "test", "text": "let ann and scott know where i am", "gold": "utility", "clinc_intent": "share_location"}
+{"id": "test-0424", "split": "test", "text": "can you roll a die for me", "gold": "utility", "clinc_intent": "roll_dice"}
+{"id": "test-0425", "split": "test", "text": "what does adulation mean", "gold": "utility", "clinc_intent": "definition"}
+{"id": "test-0426", "split": "test", "text": "what is the current time", "gold": "utility", "clinc_intent": "time"}
+{"id": "test-0427", "split": "test", "text": "set a timer for 10 minutes", "gold": "utility", "clinc_intent": "timer"}
+{"id": "test-0428", "split": "test", "text": "i heard some woman say she was going to yerd me, what's that mean", "gold": "utility", "clinc_intent": "definition"}
+{"id": "test-0429", "split": "test", "text": "i need to know how to spell \"miranda", "gold": "utility", "clinc_intent": "spelling"}
+{"id": "test-0430", "split": "test", "text": "what does yolo mean", "gold": "utility", "clinc_intent": "definition"}
+{"id": "test-0431", "split": "test", "text": "share my location with this person", "gold": "utility", "clinc_intent": "share_location"}
+{"id": "test-0432", "split": "test", "text": "could you tell me what the weather is in austin", "gold": "utility", "clinc_intent": "weather"}
+{"id": "test-0433", "split": "test", "text": "what does assiduous mean", "gold": "utility", "clinc_intent": "definition"}
+{"id": "test-0434", "split": "test", "text": "what would the date be 5 days from today", "gold": "utility", "clinc_intent": "date"}
+{"id": "test-0435", "split": "test", "text": "how many teaspoons is one tablespoon", "gold": "utility", "clinc_intent": "measurement_conversion"}
+{"id": "test-0436", "split": "test", "text": "what is 1000 plus 745", "gold": "utility", "clinc_intent": "calculator"}
+{"id": "test-0437", "split": "test", "text": "how many teaspoons will make one tablespoon", "gold": "utility", "clinc_intent": "measurement_conversion"}
+{"id": "test-0438", "split": "test", "text": "do you know how to spell, bourgeois", "gold": "utility", "clinc_intent": "spelling"}
+{"id": "test-0439", "split": "test", "text": "set a 4 minute timer", "gold": "utility", "clinc_intent": "timer"}
+{"id": "test-0440", "split": "test", "text": "tell ann and scott where i am", "gold": "utility", "clinc_intent": "share_location"}
+{"id": "test-0441", "split": "test", "text": "i'd like for this person to know my location", "gold": "utility", "clinc_intent": "share_location"}
+{"id": "test-0442", "split": "test", "text": "what does circuitous mean", "gold": "utility", "clinc_intent": "definition"}
+{"id": "test-0443", "split": "test", "text": "tell david my location", "gold": "utility", "clinc_intent": "share_location"}
+{"id": "test-0444", "split": "test", "text": "tell me the answer to 1000 divided by 40", "gold": "utility", "clinc_intent": "calculator"}
+{"id": "test-0445", "split": "test", "text": "what is the solution to sixty times thirty", "gold": "utility", "clinc_intent": "calculator"}
+{"id": "test-0446", "split": "test", "text": "set an alarm to wake me up at 5:30am", "gold": "utility", "clinc_intent": "alarm"}
+{"id": "test-0447", "split": "test", "text": "text courtney and inform her about the detour", "gold": "utility", "clinc_intent": "text"}
+{"id": "test-0448", "split": "test", "text": "could you send a text to bill saying no", "gold": "utility", "clinc_intent": "text"}
+{"id": "test-0449", "split": "test", "text": "do you know how to spell curiosity", "gold": "utility", "clinc_intent": "spelling"}
+{"id": "test-0450", "split": "test", "text": "let me know how to rollover my 401k", "gold": "work", "clinc_intent": "rollover_401k"}
+{"id": "test-0451", "split": "test", "text": "how much am i paid a year", "gold": "work", "clinc_intent": "income"}
+{"id": "test-0452", "split": "test", "text": "what is my remaining amount of pto days", "gold": "work", "clinc_intent": "pto_balance"}
+{"id": "test-0453", "split": "test", "text": "vacation request information", "gold": "work", "clinc_intent": "pto_request"}
+{"id": "test-0454", "split": "test", "text": "where can i get my w2 from", "gold": "work", "clinc_intent": "w2"}
+{"id": "test-0455", "split": "test", "text": "did the manager approve my vacation yet", "gold": "work", "clinc_intent": "pto_request_status"}
+{"id": "test-0456", "split": "test", "text": "tell me how to rollover my 401k", "gold": "work", "clinc_intent": "rollover_401k"}
+{"id": "test-0457", "split": "test", "text": "i need to schedule meeting room for monday at 2:30 pm, please", "gold": "work", "clinc_intent": "schedule_meeting"}
+{"id": "test-0458", "split": "test", "text": "do you know the price for my taxes in income", "gold": "work", "clinc_intent": "taxes"}
+{"id": "test-0459", "split": "test", "text": "help me get w-2 form", "gold": "work", "clinc_intent": "w2"}
+{"id": "test-0460", "split": "test", "text": "my meeting with alice is scheduled for when", "gold": "work", "clinc_intent": "meeting_schedule"}
+{"id": "test-0461", "split": "test", "text": "what is my health insurance", "gold": "work", "clinc_intent": "insurance"}
+{"id": "test-0462", "split": "test", "text": "it it possible to take pto from the 8th to the 11th", "gold": "work", "clinc_intent": "pto_request"}
+{"id": "test-0463", "split": "test", "text": "how much of my pto is gone", "gold": "work", "clinc_intent": "pto_used"}
+{"id": "test-0464", "split": "test", "text": "how long until my paycheck shows up", "gold": "work", "clinc_intent": "payday"}
+{"id": "test-0465", "split": "test", "text": "tell me if i have a meeting with liz today", "gold": "work", "clinc_intent": "meeting_schedule"}
+{"id": "test-0466", "split": "test", "text": "vacation request please", "gold": "work", "clinc_intent": "pto_request"}
+{"id": "test-0467", "split": "test", "text": "what was the date when i last go paid", "gold": "work", "clinc_intent": "payday"}
+{"id": "test-0468", "split": "test", "text": "when is my meeting with jim scheduled for", "gold": "work", "clinc_intent": "meeting_schedule"}
+{"id": "test-0469", "split": "test", "text": "how much do i get paid", "gold": "work", "clinc_intent": "income"}
+{"id": "test-0470", "split": "test", "text": "i want to switch to a new insurance plan", "gold": "work", "clinc_intent": "insurance_change"}
+{"id": "test-0471", "split": "test", "text": "i would like to know my vacation days balance", "gold": "work", "clinc_intent": "pto_balance"}
+{"id": "test-0472", "split": "test", "text": "check how many days off i've taken", "gold": "work", "clinc_intent": "pto_used"}
+{"id": "test-0473", "split": "test", "text": "any new info on my vacation", "gold": "work", "clinc_intent": "pto_request_status"}
+{"id": "test-0474", "split": "test", "text": "how much money am i making this year at work", "gold": "work", "clinc_intent": "income"}
+{"id": "test-0475", "split": "test", "text": "list meetings on calendar for today", "gold": "work", "clinc_intent": "meeting_schedule"}
+{"id": "test-0476", "split": "test", "text": "can i put in a pto request for december 3rd to december 10th", "gold": "work", "clinc_intent": "pto_request"}
+{"id": "test-0477", "split": "test", "text": "i really would like to get a new insurance plan", "gold": "work", "clinc_intent": "insurance_change"}
+{"id": "test-0478", "split": "test", "text": "i want to know what health plan i'm currently on", "gold": "work", "clinc_intent": "insurance"}
+{"id": "test-0479", "split": "test", "text": "i have used how much pto so far", "gold": "work", "clinc_intent": "pto_used"}
+{"id": "test-0480", "split": "test", "text": "what are my benefits with this insurance", "gold": "work", "clinc_intent": "insurance"}
+{"id": "test-0481", "split": "test", "text": "how would one make a vacation request", "gold": "work", "clinc_intent": "pto_request"}
+{"id": "test-0482", "split": "test", "text": "find out when my next upcoming payday will be", "gold": "work", "clinc_intent": "payday"}
+{"id": "test-0483", "split": "test", "text": "what do i do to set up a vacation", "gold": "work", "clinc_intent": "pto_request"}
+{"id": "test-0484", "split": "test", "text": "how long do i have to wait to get a day off", "gold": "work", "clinc_intent": "next_holiday"}
+{"id": "test-0485", "split": "test", "text": "can you tell me what health plan i am on", "gold": "work", "clinc_intent": "insurance"}
+{"id": "test-0486", "split": "test", "text": "tell me my current health plan", "gold": "work", "clinc_intent": "insurance"}
+{"id": "test-0487", "split": "test", "text": "was there any progress on my vacation request", "gold": "work", "clinc_intent": "pto_request_status"}
+{"id": "test-0488", "split": "test", "text": "what should i squirrel away to pay in taxes", "gold": "work", "clinc_intent": "taxes"}
+{"id": "test-0489", "split": "test", "text": "how do i roll over my 401k", "gold": "work", "clinc_intent": "rollover_401k"}
+{"id": "test-0490", "split": "test", "text": "set my paycheck to direct deposit to chase account", "gold": "work", "clinc_intent": "direct_deposit"}
+{"id": "test-0491", "split": "test", "text": "who do i contact about updating my insurance", "gold": "work", "clinc_intent": "insurance_change"}
+{"id": "test-0492", "split": "test", "text": "are there meetings scheduled for today", "gold": "work", "clinc_intent": "meeting_schedule"}
+{"id": "test-0493", "split": "test", "text": "how much pto days do i have remaining", "gold": "work", "clinc_intent": "pto_balance"}
+{"id": "test-0494", "split": "test", "text": "what is my income this year", "gold": "work", "clinc_intent": "income"}
+{"id": "test-0495", "split": "test", "text": "i pay how much of taxes with my income", "gold": "work", "clinc_intent": "taxes"}
+{"id": "test-0496", "split": "test", "text": "please tell me the exact number of days i have still for vacation", "gold": "work", "clinc_intent": "pto_balance"}
+{"id": "test-0497", "split": "test", "text": "give me a summary of today's meetings", "gold": "work", "clinc_intent": "meeting_schedule"}
+{"id": "test-0498", "split": "test", "text": "is it ok if i use some of my pto on may 24th to may 29th", "gold": "work", "clinc_intent": "pto_request"}
+{"id": "test-0499", "split": "test", "text": "what are my health insurance benefits", "gold": "work", "clinc_intent": "insurance"}
+{"id": "test-0500", "split": "test", "text": "mickey mouse is a huge part of disney", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0501", "split": "test", "text": "what's the best career search website", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0502", "split": "test", "text": "look up website on container gardening", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0503", "split": "test", "text": "where can i find cheap rental skis nearby", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0504", "split": "test", "text": "can you fill in my credit card number on the screen", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0505", "split": "test", "text": "tell me how i can file a pleading in circuit court", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0506", "split": "test", "text": "what kinds of cereal are low sugar", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0507", "split": "test", "text": "what casino game has the best odds", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0508", "split": "test", "text": "what's the blue book value of my car", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0509", "split": "test", "text": "how fast am i going", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0510", "split": "test", "text": "show me how to contact a paranormal spirit", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0511", "split": "test", "text": "find available letter writing classes at the local community college", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0512", "split": "test", "text": "find out when green book was created", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0513", "split": "test", "text": "what's the more secure bank vault", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0514", "split": "test", "text": "what to use to design my business cards", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0515", "split": "test", "text": "does dhl deliver to my address", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0516", "split": "test", "text": "what are the scores of other teams in this division", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0517", "split": "test", "text": "tell me how to get rid of a spirit that's haunting me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0518", "split": "test", "text": "email my boss, tell him i wont be in today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0519", "split": "test", "text": "can you explain a good risk strategy to me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0520", "split": "test", "text": "help me find a new position as a programmer", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0521", "split": "test", "text": "what is albert einstein famous for", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0522", "split": "test", "text": "where can i submit my architecture plans", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0523", "split": "test", "text": "how many polar bears are still alive in the arctic", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0524", "split": "test", "text": "what's the chemical composition of a fart", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0525", "split": "test", "text": "where does jelly come from", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0526", "split": "test", "text": "see if you can purchase a spacesuit online", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0527", "split": "test", "text": "what person is the heaviest ever recorded", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0528", "split": "test", "text": "what is the main cause of becoming homeless", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0529", "split": "test", "text": "show me how many community centers are located within 5 miles of my location", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0530", "split": "test", "text": "how do i add someone to my account", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0531", "split": "test", "text": "what is the breath to compression ratio for cpr", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0532", "split": "test", "text": "who has the longest hair ever", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0533", "split": "test", "text": "tell me where i can get the cheapest tennis balls on the internet", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0534", "split": "test", "text": "does the nsa listen to me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0535", "split": "test", "text": "tell me where to go to get my son enrolled in public kindergarten", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0536", "split": "test", "text": "can you tell me how to get gum out of my rug", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0537", "split": "test", "text": "give me a list of the top 5 issues people have in this country", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0538", "split": "test", "text": "how many parks are within 20 miles of me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0539", "split": "test", "text": "create a pamphlet on albert einsteins childhood", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0540", "split": "test", "text": "can you tell me about that tornado that just tore up alabama", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0541", "split": "test", "text": "does disney world close when it storms", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0542", "split": "test", "text": "what is my current signal strength", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0543", "split": "test", "text": "what channel is cw on", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0544", "split": "test", "text": "look up the email address of the local police", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0545", "split": "test", "text": "can you find the answer to number 26 in this algebra two textbook", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0546", "split": "test", "text": "what is the most rented movie this week", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0547", "split": "test", "text": "how much does it cost to use the parking garage downtown", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0548", "split": "test", "text": "how do you start an essay", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0549", "split": "test", "text": "when was my lawn last mowed", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0550", "split": "test", "text": "why did we elect this woman who made amazon leave and take its jobs with it", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0551", "split": "test", "text": "how do i best deal with the airport", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0552", "split": "test", "text": "does iron maiden have any new releases", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0553", "split": "test", "text": "is there more than one occult that a person can join", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0554", "split": "test", "text": "tell me what the best shampoo is for someone with dry scalp", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0555", "split": "test", "text": "can you look up grocery coupons for me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0556", "split": "test", "text": "what does it mean to join the occult", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0557", "split": "test", "text": "what is a good laptop for gaming", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0558", "split": "test", "text": "when will cameron release the sequel to avatar", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0559", "split": "test", "text": "how many kilowatts have i used this month", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0560", "split": "test", "text": "how many people die each year while skydiving", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0561", "split": "test", "text": "did the stock market finish up for the day", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0562", "split": "test", "text": "tell me a list of my local papers", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0563", "split": "test", "text": "have you seen the remote", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0564", "split": "test", "text": "look up pitcher stats on jake rooney", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0565", "split": "test", "text": "generate a list of the past 10 judge executives", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0566", "split": "test", "text": "i'd like to find some curtains that look good in this room", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0567", "split": "test", "text": "where is the closest driving range", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0568", "split": "test", "text": "has there ever been total world peace, where no nations in the world are at war", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0569", "split": "test", "text": "what is the distance between the goal posts in football", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0570", "split": "test", "text": "could you create a new avatar for me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0571", "split": "test", "text": "are your step-parent's parents considered your grandparents", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0572", "split": "test", "text": "tell me what pokemon is", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0573", "split": "test", "text": "make a list of decor i would need to have a titanic themed birthday party", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0574", "split": "test", "text": "what's the newspaper today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0575", "split": "test", "text": "is the polar vortex of 2019 apart of global warming", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0576", "split": "test", "text": "if i'm locked in a bank vault what's the best way to get out", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0577", "split": "test", "text": "can you dim the brightness of my screen", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0578", "split": "test", "text": "give me the number of a traffic attorney near here", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0579", "split": "test", "text": "according to my fitness tracker, how many push ups have i done today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0580", "split": "test", "text": "how much weight should i lift to get buff", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0581", "split": "test", "text": "what's the best way to drown a witch", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0582", "split": "test", "text": "how do i get rid of sore throat at home", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0583", "split": "test", "text": "find out where one can get involved in discussing local election issues", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0584", "split": "test", "text": "when is the best time of year for pruning", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0585", "split": "test", "text": "what was the point of the crusades", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0586", "split": "test", "text": "what are the last 4 digits of my credit card number", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0587", "split": "test", "text": "when will george rr martin publish the next game of thrones book", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0588", "split": "test", "text": "when does game of thrones return on hbo", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0589", "split": "test", "text": "scan my photos and tell me which hair style is most suiting for my face", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0590", "split": "test", "text": "tell me what the hot topics are that are trending on google", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0591", "split": "test", "text": "what do i put on my feet", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0592", "split": "test", "text": "find out what gentlemen are wearing to weddings these days", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0593", "split": "test", "text": "who teaches english near me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0594", "split": "test", "text": "request a refund on the car wax i bought yesterday", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0595", "split": "test", "text": "what is a good home remedy for a rash", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0596", "split": "test", "text": "tell me the price of bananas at whole foods this week", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0597", "split": "test", "text": "tell me what the longest tributary is in venezuela", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0598", "split": "test", "text": "can i get a sear's appliance repairman", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0599", "split": "test", "text": "explain how small talk helps bind groups together", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0600", "split": "test", "text": "put on an educational program about buddhism", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0601", "split": "test", "text": "how old is the oldest person that is in the guiness book of world records", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0602", "split": "test", "text": "look up a good broker for mutual funds", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0603", "split": "test", "text": "whats the best rated lipstick", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0604", "split": "test", "text": "is michonne wrong for not working with the kingdom to put on the fair", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0605", "split": "test", "text": "sign me up for the slack employment forum", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0606", "split": "test", "text": "how long does it take to call an ambulance", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0607", "split": "test", "text": "what other countries speak the english language", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0608", "split": "test", "text": "which element on the periodic table is k", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0609", "split": "test", "text": "who is the best local real estate agent", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0610", "split": "test", "text": "i would like to know how long a charge is suppose to last on my phone", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0611", "split": "test", "text": "please alert me when my iphone battery falls below 30%", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0612", "split": "test", "text": "when does tiger woods play next", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0613", "split": "test", "text": "are indians nowadays reminiscent of a decade ago", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0614", "split": "test", "text": "tell me who aphrodite is", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0615", "split": "test", "text": "what is the most popular movie currently in theaters", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0616", "split": "test", "text": "is insomnia curable", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0617", "split": "test", "text": "detail a list of possible job openings in the miami public school system", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0618", "split": "test", "text": "how can i use make up to cover a cut on my cheek", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0619", "split": "test", "text": "why did a bunch of christians go off murdering muslims in the middle ages", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0620", "split": "test", "text": "tell me a summary of reviews that oakley frogskins get on amazon", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0621", "split": "test", "text": "should i do a complete stop at red lights", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0622", "split": "test", "text": "find articles that can help me advance my position in my work field", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0623", "split": "test", "text": "what time is a star is born showing", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0624", "split": "test", "text": "what are the top rated local lawyers", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0625", "split": "test", "text": "show me the top 10 quotes by mark twain", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0626", "split": "test", "text": "can you give me the gps location of harvey", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0627", "split": "test", "text": "how do i set the time on my tag heuer", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0628", "split": "test", "text": "can you really get arrested for yelling fire in a crowded theater", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0629", "split": "test", "text": "what marvel movie did mark ruffalo first appear in", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0630", "split": "test", "text": "please list my real estate for sale", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0631", "split": "test", "text": "order the new book titled \"ghost work\"", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0632", "split": "test", "text": "what amendment guarantees the freedom of speech to americans", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0633", "split": "test", "text": "what's the cost of a good pegboard", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0634", "split": "test", "text": "can you book me an appointment at a car wash", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0635", "split": "test", "text": "i have a rash, what can i use for it", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0636", "split": "test", "text": "who played ronald weasly", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0637", "split": "test", "text": "what is the lifespan of a border collie", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0638", "split": "test", "text": "who is the start of the movie almost famous", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0639", "split": "test", "text": "is anything being newscasted about the threat of famine in chadu", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0640", "split": "test", "text": "when should you mow your grass after it's rained", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0641", "split": "test", "text": "do we actually have a soul", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0642", "split": "test", "text": "what's the roi doing arbitrage with ebay", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0643", "split": "test", "text": "can you enable subtitles", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0644", "split": "test", "text": "how do i get stains out of the carpet", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0645", "split": "test", "text": "i need to update my address", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0646", "split": "test", "text": "what's the best price on a gray xl ll bean men's parka", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0647", "split": "test", "text": "is beer legal in this state", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0648", "split": "test", "text": "read the phone number for mom in my phone contacts", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0649", "split": "test", "text": "can a polar bear live in alabama", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0650", "split": "test", "text": "can you tell me the best time to visit downtown when driving", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0651", "split": "test", "text": "how can i add my signature to the proposed bill legalizing prostitution", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0652", "split": "test", "text": "are there any apartments for rent nearby", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0653", "split": "test", "text": "find my wallet", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0654", "split": "test", "text": "check to see if i still have allergy medication", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0655", "split": "test", "text": "how many hits have i done today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0656", "split": "test", "text": "how much is my car worth used", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0657", "split": "test", "text": "what is the best reviewed laptop available on the market", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0658", "split": "test", "text": "what brush can i use to wash my car that won't scratch it", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0659", "split": "test", "text": "what's the latest vc funded company", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0660", "split": "test", "text": "can you recommend some fiction books", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0661", "split": "test", "text": "can you check my voicemail", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0662", "split": "test", "text": "watch the stories on instagram", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0663", "split": "test", "text": "explain how to reduce my debt burden", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0664", "split": "test", "text": "how would you rate the airport i am traveling to", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0665", "split": "test", "text": "how many people have insomnia", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0666", "split": "test", "text": "what are the top rated universities within my state", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0667", "split": "test", "text": "when should i remove my snow tires", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0668", "split": "test", "text": "how much sugar was in my urine this morning", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0669", "split": "test", "text": "where will the next olympics be hosted", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0670", "split": "test", "text": "what should i take for a cold", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0671", "split": "test", "text": "what's the highest rated social services non-profit", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0672", "split": "test", "text": "how do i make my android phone more secure", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0673", "split": "test", "text": "what did the mesopotamians call the creator of the universe", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0674", "split": "test", "text": "describe to me how i can learn to make small talk", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0675", "split": "test", "text": "what are the hours for disney world", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0676", "split": "test", "text": "how much memory do i have left on this phone", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0677", "split": "test", "text": "what was hercules the god of", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0678", "split": "test", "text": "how many people live in vermillion", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0679", "split": "test", "text": "clear my search history", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0680", "split": "test", "text": "has there been anything breaking this afternoon", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0681", "split": "test", "text": "check current prime mortgage rate", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0682", "split": "test", "text": "please spell check my resume", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0683", "split": "test", "text": "how many elements are on the periodic table", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0684", "split": "test", "text": "should i run every day", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0685", "split": "test", "text": "which movie is it that someone says perfectly balanced as all things should be", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0686", "split": "test", "text": "review my resume for spelling errors", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0687", "split": "test", "text": "what are the best jeans in my size", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0688", "split": "test", "text": "where can i buy new shingles", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0689", "split": "test", "text": "what kind of foods are border collies allergic to", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0690", "split": "test", "text": "when does the stock market update", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0691", "split": "test", "text": "is there any news if my parents survived the crash", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0692", "split": "test", "text": "can i use direct deposit for my tax refund", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0693", "split": "test", "text": "find me examples of post modern art", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0694", "split": "test", "text": "ignore call", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0695", "split": "test", "text": "when will microsoft drop support for windows 7", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0696", "split": "test", "text": "i have too many credit cards, is there any way you can help me organize them", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0697", "split": "test", "text": "what zelda games are available on the switch", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0698", "split": "test", "text": "look up the current auto loan rate at chase bank", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0699", "split": "test", "text": "who were the superbowl 23 champions", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0700", "split": "test", "text": "what shows are on tonight", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0701", "split": "test", "text": "what brand was the last advertisement for", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0702", "split": "test", "text": "send me live feed of the pre-game prediction show on my phone", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0703", "split": "test", "text": "can you retrieve client d's file please", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0704", "split": "test", "text": "display history of sparta", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0705", "split": "test", "text": "take a ride on the ferris wheel", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0706", "split": "test", "text": "find out how to deodorize a car", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0707", "split": "test", "text": "has the school my kids go to been in the news for any reason", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0708", "split": "test", "text": "how do you get a safe deposit box", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0709", "split": "test", "text": "deny incoming phone call", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0710", "split": "test", "text": "how much of a refund will i get this year", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0711", "split": "test", "text": "check the nanny cam and send the feed to my phone", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0712", "split": "test", "text": "what are the current prices for mushrooms", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0713", "split": "test", "text": "i would like for you to start a biography on me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0714", "split": "test", "text": "what is the deadline to register at university of georgia", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0715", "split": "test", "text": "can i set up mobile deposits", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0716", "split": "test", "text": "how do you fix a leaking sink", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0717", "split": "test", "text": "make a list of what materials have been used for spacesuits", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0718", "split": "test", "text": "give me my wallet location", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0719", "split": "test", "text": "how do they filter pollutants out of bottled water", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0720", "split": "test", "text": "what big news happened over the weekend", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0721", "split": "test", "text": "research how many deaths has resulted from skydiving", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0722", "split": "test", "text": "what causes dyslexia", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0723", "split": "test", "text": "how unhealthy is stress", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0724", "split": "test", "text": "show me all biographies on teddy kennedy", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0725", "split": "test", "text": "where is te lawrence", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0726", "split": "test", "text": "what are some good games for my android phone", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0727", "split": "test", "text": "how much ram does my computer have", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0728", "split": "test", "text": "how many people suffer from mental illness", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0729", "split": "test", "text": "what movies are playing at my local cinemax", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0730", "split": "test", "text": "how do you repel a bear when you're out on a hike", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0731", "split": "test", "text": "find out what type of wax is needed for a late model ford sedan", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0732", "split": "test", "text": "how much money would my house sell for", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0733", "split": "test", "text": "can you order some ointment for me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0734", "split": "test", "text": "what should i take for nausea", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0735", "split": "test", "text": "how many steps have i taken today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0736", "split": "test", "text": "are there any sales on liquor", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0737", "split": "test", "text": "when will the daffodils bloom this year", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0738", "split": "test", "text": "what are the best personal finance practices", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0739", "split": "test", "text": "give me information on the oscars", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0740", "split": "test", "text": "i need to find a black suit under $100", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0741", "split": "test", "text": "what is the best product for removing soap scum", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0742", "split": "test", "text": "what are the symptoms of cancer", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0743", "split": "test", "text": "give me a list of grocery stores that sell japanese sweet potatoes", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0744", "split": "test", "text": "can you look at when the next iphone is due out", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0745", "split": "test", "text": "give me a list of the biographies written by nyu professors after 2001", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0746", "split": "test", "text": "restart my newspaper delivery for monday", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0747", "split": "test", "text": "how can i make my living room appear to be bigger than it is", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0748", "split": "test", "text": "what's a good blouse to wear with pink shoes", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0749", "split": "test", "text": "how long would it take you to die of thirst in the sahara desert", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0750", "split": "test", "text": "do the romans still use the colosseum for anything today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0751", "split": "test", "text": "make a chart of the different types of whales", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0752", "split": "test", "text": "what is appropriate to spend on a bouquet of flowers for mother's day", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0753", "split": "test", "text": "can you put the car in fuel efficient mode", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0754", "split": "test", "text": "is the earth flat", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0755", "split": "test", "text": "what did trump do todayu", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0756", "split": "test", "text": "what bands are touring in my city this week", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0757", "split": "test", "text": "is there an alternate bus stop close to my home i can use", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0758", "split": "test", "text": "what do you do if your cat eats an octopus", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0759", "split": "test", "text": "how can i improve my golf swing", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0760", "split": "test", "text": "how to remove a stripped bolt", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0761", "split": "test", "text": "who was the first person to discover cells", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0762", "split": "test", "text": "give me an energy usage breakdown for march", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0763", "split": "test", "text": "how much has the dow changed today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0764", "split": "test", "text": "look on amazon for the price of a nitendo switch", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0765", "split": "test", "text": "give me the weather forecast for today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0766", "split": "test", "text": "how do i change the windshield wipers", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0767", "split": "test", "text": "how do i get red wine out of a couch cushion", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0768", "split": "test", "text": "is it ok to feed dogs people food", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0769", "split": "test", "text": "i need to find work, help me connect to a local business through linkedin", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0770", "split": "test", "text": "how do i use my microwaves defrost", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0771", "split": "test", "text": "why would the water be turned off", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0772", "split": "test", "text": "do you know where the remote is", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0773", "split": "test", "text": "what kind of traits do vampires have", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0774", "split": "test", "text": "how many keys does a xylophone have", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0775", "split": "test", "text": "find me a graphic tutorial on writing longhand", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0776", "split": "test", "text": "find articles about the protests in parisi", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0777", "split": "test", "text": "cancel my subscription to scientific american", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0778", "split": "test", "text": "find out how long a cold should last before i call a doctor", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0779", "split": "test", "text": "can you tell me who sells dixie paper plates", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0780", "split": "test", "text": "how long should an essay be", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0781", "split": "test", "text": "is there a vaccine for ebola", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0782", "split": "test", "text": "search all movies created by disney in the 1980's", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0783", "split": "test", "text": "how long does it take for grass seed to grow on my lawn", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0784", "split": "test", "text": "how do i get perfect alignment with the curb", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0785", "split": "test", "text": "please tell me the status of the government shutdown", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0786", "split": "test", "text": "who is jane goodall", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0787", "split": "test", "text": "tell me how to refinish a wooden desk", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0788", "split": "test", "text": "tell me what my local park's policy is on letting dogs off of leashes", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0789", "split": "test", "text": "give me a list of tax attorneys that practice in my city", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0790", "split": "test", "text": "does my carrier have coverage in europe", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0791", "split": "test", "text": "can you tell me what credit cards i have open", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0792", "split": "test", "text": "find instructions on how to play taboo", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0793", "split": "test", "text": "can you tell me how to clean a fish tank", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0794", "split": "test", "text": "what time did i get the last text message i received", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0795", "split": "test", "text": "which medicine to relieve my cough", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0796", "split": "test", "text": "look up the most requested famous person for quotes", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0797", "split": "test", "text": "find a credit mentoring service number for me please", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0798", "split": "test", "text": "what size space suit should you get based on your girth", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0799", "split": "test", "text": "what should i do if i saw a cockroach in my house", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0800", "split": "test", "text": "tell me who makes the best dvd's for movie storage", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0801", "split": "test", "text": "why did negan return to his jail cell", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0802", "split": "test", "text": "can you look up how i shoot a time lapse video on my iphone camera or is it even possible", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0803", "split": "test", "text": "what is happening in politicsu", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0804", "split": "test", "text": "what is phosphorus on the periodic table", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0805", "split": "test", "text": "can you tell me the score of the heat game", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0806", "split": "test", "text": "where does jiu jitsu originate", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0807", "split": "test", "text": "what is the highest belt in karate", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0808", "split": "test", "text": "what's a good way to organize my tools in my garage", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0809", "split": "test", "text": "find schematics for ikea desk assembly", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0810", "split": "test", "text": "can you add a bag to my reservation", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0811", "split": "test", "text": "what coupons do i have for restaurants", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0812", "split": "test", "text": "what's my current electric bill", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0813", "split": "test", "text": "show me all listings on amazon for leather belts for men", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0814", "split": "test", "text": "what should you do if your laundry machine is making a high pitched whine", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0815", "split": "test", "text": "why can you have the square root of a negative number", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0816", "split": "test", "text": "when can i get a business card printed locally", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0817", "split": "test", "text": "tell me about that kind of cameras", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0818", "split": "test", "text": "aquire the soundtracks from the movie if i stay and add them to my ipod", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0819", "split": "test", "text": "how long do i have to wait to get my refund", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0820", "split": "test", "text": "look up articles on car washing at home", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0821", "split": "test", "text": "what are cars like mine selling for online", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0822", "split": "test", "text": "search information on how to apply foundation", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0823", "split": "test", "text": "which stocks have lost the least today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0824", "split": "test", "text": "inform me of what microbes are", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0825", "split": "test", "text": "what did my best friend do in the kitchen while we were gone", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0826", "split": "test", "text": "can you tell me the purpose of a safe deposit box", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0827", "split": "test", "text": "who invented custardo", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0828", "split": "test", "text": "put into words what you want", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0829", "split": "test", "text": "what is the cashback rate for my credit card", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0830", "split": "test", "text": "give me information about the element carbon and its reactions with hydrogen", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0831", "split": "test", "text": "look up articles on the green dry cleaning industry", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0832", "split": "test", "text": "wash windshield", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0833", "split": "test", "text": "what store has the best deals going on right now", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0834", "split": "test", "text": "show me the best times to book flights for traveling to another country", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0835", "split": "test", "text": "what time do i have to go to work today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0836", "split": "test", "text": "how much does it cost to get two jackets dry cleaned", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0837", "split": "test", "text": "i need to find a new babysitter", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0838", "split": "test", "text": "look up prices for parking at the airport over the weekend", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0839", "split": "test", "text": "compile a list of historical events from the boston marathon", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0840", "split": "test", "text": "print out the photos i took today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0841", "split": "test", "text": "report outage to my electric provider", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0842", "split": "test", "text": "what are the new player rankings for the nhl", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0843", "split": "test", "text": "can you look at what average reviews say about the new windows phone on amazon for me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0844", "split": "test", "text": "please clean the car windows", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0845", "split": "test", "text": "i need you to order a new pair of eyeglasses for me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0846", "split": "test", "text": "what's the extended zipcode for my address", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0847", "split": "test", "text": "send me videos of how to do a smoky eye", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0848", "split": "test", "text": "how does my current htc phone compare to other android phones", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0849", "split": "test", "text": "tell me how to perform cpr", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0850", "split": "test", "text": "how to paint walls", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0851", "split": "test", "text": "rent the tuxedo the day before", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0852", "split": "test", "text": "where's my buddy steve right this second", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0853", "split": "test", "text": "please uninstall this intrusive social media app", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0854", "split": "test", "text": "where can i list my vehicle for sell", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0855", "split": "test", "text": "what should i wear to hike", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0856", "split": "test", "text": "how much has microsoft's stock changed over the last year", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0857", "split": "test", "text": "pull up the classifieds and read the career section to me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0858", "split": "test", "text": "what's the way for delta to cancel a flight", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0859", "split": "test", "text": "what is the population of south africa", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0860", "split": "test", "text": "how can i repair a broken watch", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0861", "split": "test", "text": "erase all voicemails in my inbox please", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0862", "split": "test", "text": "i need you to check the resistance of a coil wrapped 6 times with an id of 25mm", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0863", "split": "test", "text": "find a couple's therapist who can help me and my wife", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0864", "split": "test", "text": "who wrote green book", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0865", "split": "test", "text": "has the market been up or down since the beginning of this year", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0866", "split": "test", "text": "what's a good stretch to do to limber up", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0867", "split": "test", "text": "can i summon a demon using just an ouija board", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0868", "split": "test", "text": "are there any school closures today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0869", "split": "test", "text": "create several photos of me with different hair styles", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0870", "split": "test", "text": "how many greek mythology characters are there", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0871", "split": "test", "text": "how to take care of the sick", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0872", "split": "test", "text": "who has the best record in the nba", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0873", "split": "test", "text": "show me a tabulation of reviews for lcd tv's on amazon", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0874", "split": "test", "text": "what time does my ex-boss leave the office", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0875", "split": "test", "text": "send me a motivational quote everyday for the next week", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0876", "split": "test", "text": "watch the fbi", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0877", "split": "test", "text": "explain to me the process of evaporation", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0878", "split": "test", "text": "what are some natural remedies to help ease stress", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0879", "split": "test", "text": "what bills is congress talking about passing or blocking today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0880", "split": "test", "text": "why is the sky blue", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0881", "split": "test", "text": "can you detect where i placed my wallet", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0882", "split": "test", "text": "can you tell me what happened to han solo in episode 4", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0883", "split": "test", "text": "what's the best hand to have in texas hold em", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0884", "split": "test", "text": "what's out at the theaters right now", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0885", "split": "test", "text": "look for a position similar to mine that is open around my area", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0886", "split": "test", "text": "remind me of the address for my workplace please", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0887", "split": "test", "text": "how to plan for weddings", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0888", "split": "test", "text": "what articles are written at the cnn site about the women's march", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0889", "split": "test", "text": "pick out an excerise outfit for me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0890", "split": "test", "text": "tell me about the candidates running for local office in my area", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0891", "split": "test", "text": "show video of hair styling tips", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0892", "split": "test", "text": "find the names of all the rain forests located in south america", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0893", "split": "test", "text": "what is money used for", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0894", "split": "test", "text": "show me laptops for sale that are under $2,000", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0895", "split": "test", "text": "find out how many latin scholars there are at the university of chicago", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0896", "split": "test", "text": "are polar bears on the endangered species list", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0897", "split": "test", "text": "where should i go if i hammered a nail through my foot", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0898", "split": "test", "text": "what happens if you're skydiving and your parachute doesn't open", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0899", "split": "test", "text": "which stocks gained the most today", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0900", "split": "test", "text": "read my friend's text message", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0901", "split": "test", "text": "renew gym membership", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0902", "split": "test", "text": "go on the ferris wheel", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0903", "split": "test", "text": "what are some things i can do on the way to work", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0904", "split": "test", "text": "how many ppm of particulate is in my local water", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0905", "split": "test", "text": "did a man really die trying to be loved by a horse", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0906", "split": "test", "text": "is gambling legal in my state", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0907", "split": "test", "text": "how many homeless people are there", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0908", "split": "test", "text": "how much does a nintendo switch cost", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0909", "split": "test", "text": "what is the best way for dealing with the airport", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0910", "split": "test", "text": "how is ford's stock doing", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0911", "split": "test", "text": "why is my dog vomiting after eating", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0912", "split": "test", "text": "what do i wear on my feet when it rains", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0913", "split": "test", "text": "where can i get the flu shot", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0914", "split": "test", "text": "how many voicemail messages do i have", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0915", "split": "test", "text": "what's a good way of backing out of a parking spot", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0916", "split": "test", "text": "am i too old to be a sugar babyo", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0917", "split": "test", "text": "what teams are playing right now", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0918", "split": "test", "text": "which airports do southwest service around the greater new york city area", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0919", "split": "test", "text": "what makes pi so mathematically important", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0920", "split": "test", "text": "how many months do i left in my hbo subscription", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0921", "split": "test", "text": "search up someone who plays in a movie", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0922", "split": "test", "text": "where's the best place to hike in the rockies", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0923", "split": "test", "text": "how do i turn up the resolution that i am taking pictures in on my camera phone", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0924", "split": "test", "text": "what's the best way to build a skyscraper", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0925", "split": "test", "text": "google the price of skydiving in florida", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0926", "split": "test", "text": "get me articles on earthquake preparedness", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0927", "split": "test", "text": "can i deposit a check", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0928", "split": "test", "text": "how many calories does doing 20 situps burn", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0929", "split": "test", "text": "what is harry's real name", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0930", "split": "test", "text": "what's the best style shoe to wear to the prom", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0931", "split": "test", "text": "see if there are any employment agencies hiring managers right now", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0932", "split": "test", "text": "can you tell me what the best places are to look for a job online", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0933", "split": "test", "text": "what does water taste like", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0934", "split": "test", "text": "i would like to upgrade to full coverage for my car", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0935", "split": "test", "text": "tell me the steps as to how to begin a career as a journalist", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0936", "split": "test", "text": "i need for you to look up some of the major gods in mythology", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0937", "split": "test", "text": "what movies are available", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0938", "split": "test", "text": "find engineering programs to apply to", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0939", "split": "test", "text": "how do i deal with angry, painful red bumps", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0940", "split": "test", "text": "can you delete my saved credit card", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0941", "split": "test", "text": "fold my hand", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0942", "split": "test", "text": "what's the most practiced form of mma in the world", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0943", "split": "test", "text": "send information on flood clean up to my phone", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0944", "split": "test", "text": "when's the next mardi gras going to be", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0945", "split": "test", "text": "how do i install new cabinets", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0946", "split": "test", "text": "what is the golden ratio's number", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0947", "split": "test", "text": "look up daily dog kennels in my area", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0948", "split": "test", "text": "can you colorize a black and white photo", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0949", "split": "test", "text": "how much should i tip on this bill", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0950", "split": "test", "text": "how many prime numbers are there between 0 and 100", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0951", "split": "test", "text": "how do i change my windshield wipers", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0952", "split": "test", "text": "how can i get help for my mental health", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0953", "split": "test", "text": "does bill gates still have any material participation in the running of microsoft", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0954", "split": "test", "text": "what are the requirements of a lab technician", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0955", "split": "test", "text": "tell me amazon's choice for a set of 4 dinner plates", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0956", "split": "test", "text": "create a 500 word letter expressing love", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0957", "split": "test", "text": "how safe is the herpes vaccine they give women", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0958", "split": "test", "text": "how many pokemon have i caught in my pokemon go app", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0959", "split": "test", "text": "give me a recommendation for a local landscaper", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0960", "split": "test", "text": "what's the safest pet to be around toddlers", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0961", "split": "test", "text": "what is that crunchy stuff on creme bruleo", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0962", "split": "test", "text": "are all the street lamps working on my street", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0963", "split": "test", "text": "get me articles and pics of different types of household bugs for this area", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0964", "split": "test", "text": "sell three calls of of nvda", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0965", "split": "test", "text": "do employers have to honor freedom of speech", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0966", "split": "test", "text": "i need to add a person to my bank account", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0967", "split": "test", "text": "how much does gun ammunition cost", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0968", "split": "test", "text": "how much data does my phone have left this month", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0969", "split": "test", "text": "when was the term \"zombie\" first used", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0970", "split": "test", "text": "can you find \"were the millers\" on hulu", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0971", "split": "test", "text": "show me the new york times most popular book list for this week", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0972", "split": "test", "text": "fill out the paperwork for tonys new daycare center", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0973", "split": "test", "text": "please print out copies of my resume", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0974", "split": "test", "text": "what kind of camera should i buy", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0975", "split": "test", "text": "how many push-ups do i need to do to get ripped", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0976", "split": "test", "text": "find out where parking is close to the stadium", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0977", "split": "test", "text": "can you group my photos by location", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0978", "split": "test", "text": "can you tell me whether the knicks will play the lakers this week", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0979", "split": "test", "text": "what is the time signature for the castlevania song bloody tears", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0980", "split": "test", "text": "what are some good methods of relieving stress", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0981", "split": "test", "text": "what films are in the running for best song at this year's oscars", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0982", "split": "test", "text": "please activate a wireless hotspot so i can use the internet", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0983", "split": "test", "text": "how many people are jobless in america", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0984", "split": "test", "text": "look up some christmas songs for me", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0985", "split": "test", "text": "what was the original name of jesus in egyptian myth", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0986", "split": "test", "text": "when do i have to get the mmr", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0987", "split": "test", "text": "make an ad to sell my real estate", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0988", "split": "test", "text": "fun gift ideas to give to grandparents", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0989", "split": "test", "text": "how much time is left on my laundry", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0990", "split": "test", "text": "how do you get red wine out of the carpet", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0991", "split": "test", "text": "how do you unclog a toilet", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0992", "split": "test", "text": "find out who is the representative of my district", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0993", "split": "test", "text": "i'd like to hire a wedding planner and need help finding one", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0994", "split": "test", "text": "what is my checking account number", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0995", "split": "test", "text": "i need to hire a grass treatment specialist", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0996", "split": "test", "text": "look up the top 3 selling post modern artists in the united states", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0997", "split": "test", "text": "are the schools closed", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0998", "split": "test", "text": "what is one standard deviation", "gold": "none", "clinc_intent": "oos"}
+{"id": "test-0999", "split": "test", "text": "can you really time your compressions to queen's \"another one bites the dust\"", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0000", "split": "val", "text": "where can i find a page showing my how to change my oil", "gold": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"id": "val-0001", "split": "val", "text": "how many miles will i get for one gallon on this car", "gold": "auto_and_commute", "clinc_intent": "mpg"}
+{"id": "val-0002", "split": "val", "text": "can you find me an uber and have it here at 7pm", "gold": "auto_and_commute", "clinc_intent": "uber"}
+{"id": "val-0003", "split": "val", "text": "when would it be wise for me to swap out my tires", "gold": "auto_and_commute", "clinc_intent": "tire_change"}
+{"id": "val-0004", "split": "val", "text": "is there any way to change the date of my oil change", "gold": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"id": "val-0005", "split": "val", "text": "help me schedule maintenance for my car", "gold": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"id": "val-0006", "split": "val", "text": "can i make an appointment to get my tires checked", "gold": "auto_and_commute", "clinc_intent": "schedule_maintenance"}
+{"id": "val-0007", "split": "val", "text": "where is the closest red lobster to my location right now, which is 5th avenue", "gold": "auto_and_commute", "clinc_intent": "directions"}
+{"id": "val-0008", "split": "val", "text": "when do i need to change my motor oil", "gold": "auto_and_commute", "clinc_intent": "oil_change_when"}
+{"id": "val-0009", "split": "val", "text": "tell me what to enter into my gps for my current location", "gold": "auto_and_commute", "clinc_intent": "current_location"}
+{"id": "val-0010", "split": "val", "text": "what kind of miles per gallon do i get while driving through a city", "gold": "auto_and_commute", "clinc_intent": "mpg"}
+{"id": "val-0011", "split": "val", "text": "could you inform me of when i last got my car checked", "gold": "auto_and_commute", "clinc_intent": "last_maintenance"}
+{"id": "val-0012", "split": "val", "text": "what is the air pressure of my car tires", "gold": "auto_and_commute", "clinc_intent": "tire_pressure"}
+{"id": "val-0013", "split": "val", "text": "when should i change the tires", "gold": "auto_and_commute", "clinc_intent": "tire_change"}
+{"id": "val-0014", "split": "val", "text": "do i have enough fuel to get to buffalo", "gold": "auto_and_commute", "clinc_intent": "gas"}
+{"id": "val-0015", "split": "val", "text": "show me instructions on how to jump start my car", "gold": "auto_and_commute", "clinc_intent": "jump_start"}
+{"id": "val-0016", "split": "val", "text": "how can i change car oil", "gold": "auto_and_commute", "clinc_intent": "oil_change_how"}
+{"id": "val-0017", "split": "val", "text": "tell me when i should change me oil", "gold": "auto_and_commute", "clinc_intent": "oil_change_when"}
+{"id": "val-0018", "split": "val", "text": "what location is this", "gold": "auto_and_commute", "clinc_intent": "current_location"}
+{"id": "val-0019", "split": "val", "text": "how long would it take to get to mcdonald's in houston", "gold": "auto_and_commute", "clinc_intent": "distance"}
+{"id": "val-0020", "split": "val", "text": "whats the minimum payment on my electric bill", "gold": "banking", "clinc_intent": "min_payment"}
+{"id": "val-0021", "split": "val", "text": "take one hundred and fifty bucks from my wells fargo checking account and put it in my wells fargo savings account", "gold": "banking", "clinc_intent": "transfer"}
+{"id": "val-0022", "split": "val", "text": "what routing number does chase use", "gold": "banking", "clinc_intent": "routing"}
+{"id": "val-0023", "split": "val", "text": "contact the bank about fraud activity on my card", "gold": "banking", "clinc_intent": "report_fraud"}
+{"id": "val-0024", "split": "val", "text": "could you tell me my bill's minimum payment", "gold": "banking", "clinc_intent": "min_payment"}
+{"id": "val-0025", "split": "val", "text": "i need to update the pin number of my aaa visa", "gold": "banking", "clinc_intent": "pin_change"}
+{"id": "val-0026", "split": "val", "text": "what's the minimum payment on my bill", "gold": "banking", "clinc_intent": "min_payment"}
+{"id": "val-0027", "split": "val", "text": "so tell me the pin number", "gold": "banking", "clinc_intent": "pin_change"}
+{"id": "val-0028", "split": "val", "text": "what day is my telephone bill due", "gold": "banking", "clinc_intent": "bill_due"}
+{"id": "val-0029", "split": "val", "text": "is there a due date on the bill", "gold": "banking", "clinc_intent": "bill_due"}
+{"id": "val-0030", "split": "val", "text": "submit full payment to chase for my visa bill", "gold": "banking", "clinc_intent": "pay_bill"}
+{"id": "val-0031", "split": "val", "text": "did i spend too much dough on donuts last week", "gold": "banking", "clinc_intent": "spending_history"}
+{"id": "val-0032", "split": "val", "text": "what's the amount due on my vet and vehicle registration bills", "gold": "banking", "clinc_intent": "bill_balance"}
+{"id": "val-0033", "split": "val", "text": "please let me review all items on my mastercard from this billing period", "gold": "banking", "clinc_intent": "transactions"}
+{"id": "val-0034", "split": "val", "text": "i want a block placed on my college fund account immediately", "gold": "banking", "clinc_intent": "freeze_account"}
+{"id": "val-0035", "split": "val", "text": "i want the pin on my wells fargo account to be changed", "gold": "banking", "clinc_intent": "pin_change"}
+{"id": "val-0036", "split": "val", "text": "i want to report fraudulent activity on my discover card", "gold": "banking", "clinc_intent": "report_fraud"}
+{"id": "val-0037", "split": "val", "text": "what is walker bank paying me in interest on my account", "gold": "banking", "clinc_intent": "interest_rate"}
+{"id": "val-0038", "split": "val", "text": "i'd like to change the pin number on my visa account", "gold": "banking", "clinc_intent": "pin_change"}
+{"id": "val-0039", "split": "val", "text": "what would be the least i could pay on this bill", "gold": "banking", "clinc_intent": "min_payment"}
+{"id": "val-0040", "split": "val", "text": "what is my amazon card's rewards balance", "gold": "credit_cards", "clinc_intent": "rewards_balance"}
+{"id": "val-0041", "split": "val", "text": "is there a way to increase the limit of my credit to 5000 dollars", "gold": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"id": "val-0042", "split": "val", "text": "i need the information on how to report a lost card", "gold": "credit_cards", "clinc_intent": "report_lost_card"}
+{"id": "val-0043", "split": "val", "text": "tell me the expiration date on my visa credit card please", "gold": "credit_cards", "clinc_intent": "expiration_date"}
+{"id": "val-0044", "split": "val", "text": "i'd like to increase my credit limit", "gold": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"id": "val-0045", "split": "val", "text": "i need to know my credit's limit", "gold": "credit_cards", "clinc_intent": "credit_limit"}
+{"id": "val-0046", "split": "val", "text": "was there a problem with my card yesterday", "gold": "credit_cards", "clinc_intent": "card_declined"}
+{"id": "val-0047", "split": "val", "text": "can i apply for a paypal master card", "gold": "credit_cards", "clinc_intent": "new_card"}
+{"id": "val-0048", "split": "val", "text": "my card is impaired and i can't use it", "gold": "credit_cards", "clinc_intent": "damaged_card"}
+{"id": "val-0049", "split": "val", "text": "what will help my credit score", "gold": "credit_cards", "clinc_intent": "improve_credit_score"}
+{"id": "val-0050", "split": "val", "text": "can i increase my credit limit", "gold": "credit_cards", "clinc_intent": "credit_limit_change"}
+{"id": "val-0051", "split": "val", "text": "please let me know if my discover card application has been approved", "gold": "credit_cards", "clinc_intent": "application_status"}
+{"id": "val-0052", "split": "val", "text": "has my credit card application been approved yet", "gold": "credit_cards", "clinc_intent": "application_status"}
+{"id": "val-0053", "split": "val", "text": "i need a new credit card, show me suggestions", "gold": "credit_cards", "clinc_intent": "new_card"}
+{"id": "val-0054", "split": "val", "text": "how high is my spending limit on my wells fargo card", "gold": "credit_cards", "clinc_intent": "credit_limit"}
+{"id": "val-0055", "split": "val", "text": "i broke my card scraping snow off the windshield", "gold": "credit_cards", "clinc_intent": "damaged_card"}
+{"id": "val-0056", "split": "val", "text": "what can i buy with credit card points", "gold": "credit_cards", "clinc_intent": "redeem_rewards"}
+{"id": "val-0057", "split": "val", "text": "spirit mastercard card was taken", "gold": "credit_cards", "clinc_intent": "report_lost_card"}
+{"id": "val-0058", "split": "val", "text": "i need to apply for a new credit card that will match my needs", "gold": "credit_cards", "clinc_intent": "new_card"}
+{"id": "val-0059", "split": "val", "text": "my card was rejected at the zoo, could you tell me why", "gold": "credit_cards", "clinc_intent": "card_declined"}
+{"id": "val-0060", "split": "val", "text": "add what i listen to to my car ride playlist", "gold": "home", "clinc_intent": "update_playlist"}
+{"id": "val-0061", "split": "val", "text": "i just put steaks on the grill remind me to check them at the right time", "gold": "home", "clinc_intent": "reminder_update"}
+{"id": "val-0062", "split": "val", "text": "i'm out of kleenex so will you put that on my shopping list", "gold": "home", "clinc_intent": "shopping_list_update"}
+{"id": "val-0063", "split": "val", "text": "please add what i listen to to my lolla playlist", "gold": "home", "clinc_intent": "update_playlist"}
+{"id": "val-0064", "split": "val", "text": "was the order delivered", "gold": "home", "clinc_intent": "order_status"}
+{"id": "val-0065", "split": "val", "text": "can you put the currently playing track on my zen playlist", "gold": "home", "clinc_intent": "update_playlist"}
+{"id": "val-0066", "split": "val", "text": "please play the song that goes like america the beautiful", "gold": "home", "clinc_intent": "play_music"}
+{"id": "val-0067", "split": "val", "text": "i want to buy an iphone7", "gold": "home", "clinc_intent": "order"}
+{"id": "val-0068", "split": "val", "text": "what do i need to do", "gold": "home", "clinc_intent": "todo_list"}
+{"id": "val-0069", "split": "val", "text": "did i put elbow noodles on the shopping list", "gold": "home", "clinc_intent": "shopping_list"}
+{"id": "val-0070", "split": "val", "text": "have my goods been delivered yet", "gold": "home", "clinc_intent": "order_status"}
+{"id": "val-0071", "split": "val", "text": "i need this song title", "gold": "home", "clinc_intent": "what_song"}
+{"id": "val-0072", "split": "val", "text": "would you be willing to add bread to my shopping list if i haven't already", "gold": "home", "clinc_intent": "shopping_list_update"}
+{"id": "val-0073", "split": "val", "text": "what is that song called", "gold": "home", "clinc_intent": "what_song"}
+{"id": "val-0074", "split": "val", "text": "did my order get delivered", "gold": "home", "clinc_intent": "order_status"}
+{"id": "val-0075", "split": "val", "text": "put on bended knee on my reflection playlist", "gold": "home", "clinc_intent": "update_playlist"}
+{"id": "val-0076", "split": "val", "text": "everything needs ordered off my list", "gold": "home", "clinc_intent": "order"}
+{"id": "val-0077", "split": "val", "text": "repeat my to do list", "gold": "home", "clinc_intent": "todo_list"}
+{"id": "val-0078", "split": "val", "text": "can i hear the song that starts out doo doo doo", "gold": "home", "clinc_intent": "play_music"}
+{"id": "val-0079", "split": "val", "text": "please play the song that goes like this: jingle bells jingle bells jingle all the way", "gold": "home", "clinc_intent": "play_music"}
+{"id": "val-0080", "split": "val", "text": "what would you say is the best meal to have for dinner", "gold": "kitchen_and_dining", "clinc_intent": "meal_suggestion"}
+{"id": "val-0081", "split": "val", "text": "what ingredients do i need for shrimp scampi", "gold": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"id": "val-0082", "split": "val", "text": "how many calories are in a ghirardelli sea salt caramel candy", "gold": "kitchen_and_dining", "clinc_intent": "calories"}
+{"id": "val-0083", "split": "val", "text": "please call gusto handcrafted pasta & pizza and ask them about the status of my reservation for 6:30 pm", "gold": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"id": "val-0084", "split": "val", "text": "under the name zebee book a reservation at the xenophobe for 3", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"id": "val-0085", "split": "val", "text": "please confirm my reservation for dinner at gusto handcrafted pasta & pizza at 6:30 pm", "gold": "kitchen_and_dining", "clinc_intent": "confirm_reservation"}
+{"id": "val-0086", "split": "val", "text": "please cancel my reservation at red lobster for 6", "gold": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"id": "val-0087", "split": "val", "text": "make me a reservation for 5 people at village tavern for the calloways", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_reservation"}
+{"id": "val-0088", "split": "val", "text": "i'll use what ingredients for lasagna", "gold": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"id": "val-0089", "split": "val", "text": "is raw carrot healthy to eat", "gold": "kitchen_and_dining", "clinc_intent": "nutrition_info"}
+{"id": "val-0090", "split": "val", "text": "what ingredients do i need to make raisin bread", "gold": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"id": "val-0091", "split": "val", "text": "carla doesn't want her olive garden reservation anymore", "gold": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"id": "val-0092", "split": "val", "text": "is there a wait time at bjs right now", "gold": "kitchen_and_dining", "clinc_intent": "how_busy"}
+{"id": "val-0093", "split": "val", "text": "i need to know if boston restaurant has favorable reviews", "gold": "kitchen_and_dining", "clinc_intent": "restaurant_reviews"}
+{"id": "val-0094", "split": "val", "text": "after 3 days in the fridge is rice safe to eat", "gold": "kitchen_and_dining", "clinc_intent": "food_last"}
+{"id": "val-0095", "split": "val", "text": "for pasta primavera, what ingredients will i use", "gold": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"id": "val-0096", "split": "val", "text": "i don't have butter can i use oil", "gold": "kitchen_and_dining", "clinc_intent": "ingredient_substitution"}
+{"id": "val-0097", "split": "val", "text": "what time should i leave this in the oven", "gold": "kitchen_and_dining", "clinc_intent": "cook_time"}
+{"id": "val-0098", "split": "val", "text": "hey siri, please cancel my reservation at the loft for 5", "gold": "kitchen_and_dining", "clinc_intent": "cancel_reservation"}
+{"id": "val-0099", "split": "val", "text": "whare the ingredients for the stir fry", "gold": "kitchen_and_dining", "clinc_intent": "ingredients_list"}
+{"id": "val-0100", "split": "val", "text": "do you know what my name is", "gold": "meta", "clinc_intent": "user_name"}
+{"id": "val-0101", "split": "val", "text": "stop it", "gold": "meta", "clinc_intent": "cancel"}
+{"id": "val-0102", "split": "val", "text": "i do not know the answer to that", "gold": "meta", "clinc_intent": "maybe"}
+{"id": "val-0103", "split": "val", "text": "hell nah", "gold": "meta", "clinc_intent": "no"}
+{"id": "val-0104", "split": "val", "text": "my name is jason", "gold": "meta", "clinc_intent": "change_user_name"}
+{"id": "val-0105", "split": "val", "text": "ill pass", "gold": "meta", "clinc_intent": "no"}
+{"id": "val-0106", "split": "val", "text": "pair with phone", "gold": "meta", "clinc_intent": "sync_device"}
+{"id": "val-0107", "split": "val", "text": "i did not hear what you said", "gold": "meta", "clinc_intent": "repeat"}
+{"id": "val-0108", "split": "val", "text": "you shall address me as nick", "gold": "meta", "clinc_intent": "change_user_name"}
+{"id": "val-0109", "split": "val", "text": "change your language setting to spanish", "gold": "meta", "clinc_intent": "change_language"}
+{"id": "val-0110", "split": "val", "text": "you are correct", "gold": "meta", "clinc_intent": "yes"}
+{"id": "val-0111", "split": "val", "text": "what did you just ask", "gold": "meta", "clinc_intent": "repeat"}
+{"id": "val-0112", "split": "val", "text": "can you please change you accent to the male british one", "gold": "meta", "clinc_intent": "change_accent"}
+{"id": "val-0113", "split": "val", "text": "i want your volume lowered", "gold": "meta", "clinc_intent": "change_volume"}
+{"id": "val-0114", "split": "val", "text": "i don't have an answer for that", "gold": "meta", "clinc_intent": "maybe"}
+{"id": "val-0115", "split": "val", "text": "change your accent now", "gold": "meta", "clinc_intent": "change_accent"}
+{"id": "val-0116", "split": "val", "text": "i just don't know", "gold": "meta", "clinc_intent": "maybe"}
+{"id": "val-0117", "split": "val", "text": "can you repeat that question", "gold": "meta", "clinc_intent": "repeat"}
+{"id": "val-0118", "split": "val", "text": "could you speed up your speech", "gold": "meta", "clinc_intent": "change_speed"}
+{"id": "val-0119", "split": "val", "text": "don't talk anymore", "gold": "meta", "clinc_intent": "cancel"}
+{"id": "val-0120", "split": "val", "text": "what country are you from", "gold": "small_talk", "clinc_intent": "where_are_you_from"}
+{"id": "val-0121", "split": "val", "text": "do you own a cat or do you own a dog", "gold": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"id": "val-0122", "split": "val", "text": "heyo", "gold": "small_talk", "clinc_intent": "greeting"}
+{"id": "val-0123", "split": "val", "text": "do you consider yourself an artificial intelligence being", "gold": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"id": "val-0124", "split": "val", "text": "what kind of questions can you answer", "gold": "small_talk", "clinc_intent": "what_can_i_ask_you"}
+{"id": "val-0125", "split": "val", "text": "do you have any dogs or cats", "gold": "small_talk", "clinc_intent": "do_you_have_pets"}
+{"id": "val-0126", "split": "val", "text": "hi, ai", "gold": "small_talk", "clinc_intent": "greeting"}
+{"id": "val-0127", "split": "val", "text": "give me your best joke", "gold": "small_talk", "clinc_intent": "tell_joke"}
+{"id": "val-0128", "split": "val", "text": "would you say you are a bot", "gold": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"id": "val-0129", "split": "val", "text": "tell me all about the meaning of life", "gold": "small_talk", "clinc_intent": "meaning_of_life"}
+{"id": "val-0130", "split": "val", "text": "are you 16 years old", "gold": "small_talk", "clinc_intent": "how_old_are_you"}
+{"id": "val-0131", "split": "val", "text": "do you have any ideas on the meaning of life", "gold": "small_talk", "clinc_intent": "meaning_of_life"}
+{"id": "val-0132", "split": "val", "text": "i appreciate you doing that", "gold": "small_talk", "clinc_intent": "thank_you"}
+{"id": "val-0133", "split": "val", "text": "who formed thou", "gold": "small_talk", "clinc_intent": "who_made_you"}
+{"id": "val-0134", "split": "val", "text": "thanks for helping me out today", "gold": "small_talk", "clinc_intent": "thank_you"}
+{"id": "val-0135", "split": "val", "text": "you could tell me if you were real", "gold": "small_talk", "clinc_intent": "are_you_a_bot"}
+{"id": "val-0136", "split": "val", "text": "what do you like to do in your free time", "gold": "small_talk", "clinc_intent": "what_are_your_hobbies"}
+{"id": "val-0137", "split": "val", "text": "how is it going my friend", "gold": "small_talk", "clinc_intent": "greeting"}
+{"id": "val-0138", "split": "val", "text": "it was lovely to speak with you", "gold": "small_talk", "clinc_intent": "goodbye"}
+{"id": "val-0139", "split": "val", "text": "special thanks to you", "gold": "small_talk", "clinc_intent": "thank_you"}
+{"id": "val-0140", "split": "val", "text": "which time zone is germany is in", "gold": "travel", "clinc_intent": "timezone"}
+{"id": "val-0141", "split": "val", "text": "help me find a car to rent", "gold": "travel", "clinc_intent": "car_rental"}
+{"id": "val-0142", "split": "val", "text": "my back needs to be notified that i will be in american from april to may", "gold": "travel", "clinc_intent": "travel_notification"}
+{"id": "val-0143", "split": "val", "text": "i need to reserve a large room or suite for 2 couples for august 15th through august 18th in seattle", "gold": "travel", "clinc_intent": "book_hotel"}
+{"id": "val-0144", "split": "val", "text": "look up the exchange rate between dollars and euros", "gold": "travel", "clinc_intent": "exchange_rate"}
+{"id": "val-0145", "split": "val", "text": "how do you say good bye in french", "gold": "travel", "clinc_intent": "translate"}
+{"id": "val-0146", "split": "val", "text": "what can i get for 10 usd in cad", "gold": "travel", "clinc_intent": "exchange_rate"}
+{"id": "val-0147", "split": "val", "text": "i really must rent a car out of sky harbor airport from the 3rd to the 5th of february", "gold": "travel", "clinc_intent": "car_rental"}
+{"id": "val-0148", "split": "val", "text": "in what timezone is atlanta located", "gold": "travel", "clinc_intent": "timezone"}
+{"id": "val-0149", "split": "val", "text": "should i get shots if i'm going to go to thailand", "gold": "travel", "clinc_intent": "vaccines"}
+{"id": "val-0150", "split": "val", "text": "can you reserve a hotel for myself a hotel in afghanistan at the zoo for the 10th to the 15th", "gold": "travel", "clinc_intent": "book_hotel"}
+{"id": "val-0151", "split": "val", "text": "for under 700 i need a flight from denver international to new york international on the 3rd", "gold": "travel", "clinc_intent": "book_flight"}
+{"id": "val-0152", "split": "val", "text": "do i need an international visa to get into italy", "gold": "travel", "clinc_intent": "international_visa"}
+{"id": "val-0153", "split": "val", "text": "how much is usd vs cad", "gold": "travel", "clinc_intent": "exchange_rate"}
+{"id": "val-0154", "split": "val", "text": "at what time should i be boarding my flight", "gold": "travel", "clinc_intent": "flight_status"}
+{"id": "val-0155", "split": "val", "text": "when is my flight going to arrive", "gold": "travel", "clinc_intent": "flight_status"}
+{"id": "val-0156", "split": "val", "text": "do i have to get shots to enter cuba", "gold": "travel", "clinc_intent": "vaccines"}
+{"id": "val-0157", "split": "val", "text": "what are the time zones of russia", "gold": "travel", "clinc_intent": "timezone"}
+{"id": "val-0158", "split": "val", "text": "my bank needs to know that i will be traveling to spain soon", "gold": "travel", "clinc_intent": "travel_notification"}
+{"id": "val-0159", "split": "val", "text": "i think my luggage is stolen", "gold": "travel", "clinc_intent": "lost_luggage"}
+{"id": "val-0160", "split": "val", "text": "what's today's high and low", "gold": "utility", "clinc_intent": "weather"}
+{"id": "val-0161", "split": "val", "text": "please define erection for me", "gold": "utility", "clinc_intent": "definition"}
+{"id": "val-0162", "split": "val", "text": "tell me how to spell doctor", "gold": "utility", "clinc_intent": "spelling"}
+{"id": "val-0163", "split": "val", "text": "complete a roll on a 4 sided dice", "gold": "utility", "clinc_intent": "roll_dice"}
+{"id": "val-0164", "split": "val", "text": "i want to call mark", "gold": "utility", "clinc_intent": "make_call"}
+{"id": "val-0165", "split": "val", "text": "set my alarm for eight tomorrow, please", "gold": "utility", "clinc_intent": "alarm"}
+{"id": "val-0166", "split": "val", "text": "help me set a timer please", "gold": "utility", "clinc_intent": "timer"}
+{"id": "val-0167", "split": "val", "text": "please make the timer for cooking for for 2 hours", "gold": "utility", "clinc_intent": "timer"}
+{"id": "val-0168", "split": "val", "text": "what is the weather outside", "gold": "utility", "clinc_intent": "weather"}
+{"id": "val-0169", "split": "val", "text": "i need to know what time it is", "gold": "utility", "clinc_intent": "time"}
+{"id": "val-0170", "split": "val", "text": "i need you to create a timer", "gold": "utility", "clinc_intent": "timer"}
+{"id": "val-0171", "split": "val", "text": "let lisa know where i am now", "gold": "utility", "clinc_intent": "share_location"}
+{"id": "val-0172", "split": "val", "text": "roll a 6 sided dice", "gold": "utility", "clinc_intent": "roll_dice"}
+{"id": "val-0173", "split": "val", "text": "can you tell me the square root of pi", "gold": "utility", "clinc_intent": "calculator"}
+{"id": "val-0174", "split": "val", "text": "define monetary for me please", "gold": "utility", "clinc_intent": "definition"}
+{"id": "val-0175", "split": "val", "text": "please flip the coin over ai", "gold": "utility", "clinc_intent": "flip_coin"}
+{"id": "val-0176", "split": "val", "text": "what time is it in france", "gold": "utility", "clinc_intent": "time"}
+{"id": "val-0177", "split": "val", "text": "what time is in over there in pacific standard time", "gold": "utility", "clinc_intent": "time"}
+{"id": "val-0178", "split": "val", "text": "where would my phone be", "gold": "utility", "clinc_intent": "find_phone"}
+{"id": "val-0179", "split": "val", "text": "what is seventeen plus three", "gold": "utility", "clinc_intent": "calculator"}
+{"id": "val-0180", "split": "val", "text": "i am enrolled in what insurance plan", "gold": "work", "clinc_intent": "insurance"}
+{"id": "val-0181", "split": "val", "text": "401k rollover help", "gold": "work", "clinc_intent": "rollover_401k"}
+{"id": "val-0182", "split": "val", "text": "how do i set up direct deposit for my bank of america account", "gold": "work", "clinc_intent": "direct_deposit"}
+{"id": "val-0183", "split": "val", "text": "who do i contact for a w2 form", "gold": "work", "clinc_intent": "w2"}
+{"id": "val-0184", "split": "val", "text": "rolling over my 401k help", "gold": "work", "clinc_intent": "rollover_401k"}
+{"id": "val-0185", "split": "val", "text": "how do i set up a meeting", "gold": "work", "clinc_intent": "schedule_meeting"}
+{"id": "val-0186", "split": "val", "text": "what is the amount of pto have i use", "gold": "work", "clinc_intent": "pto_used"}
+{"id": "val-0187", "split": "val", "text": "let me know how many vacation have i utilized", "gold": "work", "clinc_intent": "pto_used"}
+{"id": "val-0188", "split": "val", "text": "what and when is the next holiday", "gold": "work", "clinc_intent": "next_holiday"}
+{"id": "val-0189", "split": "val", "text": "was is my salary", "gold": "work", "clinc_intent": "income"}
+{"id": "val-0190", "split": "val", "text": "tell me how to make a vacation request", "gold": "work", "clinc_intent": "pto_request"}
+{"id": "val-0191", "split": "val", "text": "check if my vacation time has been approved", "gold": "work", "clinc_intent": "pto_request_status"}
+{"id": "val-0192", "split": "val", "text": "how many meetings do i have today", "gold": "work", "clinc_intent": "meeting_schedule"}
+{"id": "val-0193", "split": "val", "text": "could you tell me how many pto days do i have left", "gold": "work", "clinc_intent": "pto_balance"}
+{"id": "val-0194", "split": "val", "text": "what are my tax costs", "gold": "work", "clinc_intent": "taxes"}
+{"id": "val-0195", "split": "val", "text": "will my 401k carryover or not", "gold": "work", "clinc_intent": "rollover_401k"}
+{"id": "val-0196", "split": "val", "text": "what is the total day off have i taken", "gold": "work", "clinc_intent": "pto_used"}
+{"id": "val-0197", "split": "val", "text": "i think dan scheduled a meeting today with me, can you double check please", "gold": "work", "clinc_intent": "meeting_schedule"}
+{"id": "val-0198", "split": "val", "text": "when is the next payday", "gold": "work", "clinc_intent": "payday"}
+{"id": "val-0199", "split": "val", "text": "when did i get my check last", "gold": "work", "clinc_intent": "payday"}
+{"id": "val-0200", "split": "val", "text": "set a warning for when my bank account starts running low", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0201", "split": "val", "text": "a show on broadway", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0202", "split": "val", "text": "who has the best record in the nfl", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0203", "split": "val", "text": "how do i find the area of a circle", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0204", "split": "val", "text": "how many onions do i have on hand", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0205", "split": "val", "text": "what is the name of the 13th president", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0206", "split": "val", "text": "show me recent activity in my backyard", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0207", "split": "val", "text": "how long will it take me to pay off my card if i pay an extra $50 a month over the minimum", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0208", "split": "val", "text": "does our bank have free notary", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0209", "split": "val", "text": "what were the top stories this week", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0210", "split": "val", "text": "can i mix antifreeze with water", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0211", "split": "val", "text": "are any earning reports due", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0212", "split": "val", "text": "show me the channel guide", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0213", "split": "val", "text": "is the pnc bank open", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0214", "split": "val", "text": "where does the power steering fluid go", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0215", "split": "val", "text": "when was the last time the president visited floridau", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0216", "split": "val", "text": "how can i keep my windshield from fogging up in winter", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0217", "split": "val", "text": "how do i compute the median of a set of numbers", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0218", "split": "val", "text": "what is happening with brexit right nowu", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0219", "split": "val", "text": "are there any new companies to look out for", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0220", "split": "val", "text": "can you tell me how to compute price per ounce", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0221", "split": "val", "text": "how to unclog a drain", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0222", "split": "val", "text": "am kind of busy now", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0223", "split": "val", "text": "what new reality shows are there for 2019", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0224", "split": "val", "text": "what is the purpose or benefit of a cash advance", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0225", "split": "val", "text": "how can i root an android phone", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0226", "split": "val", "text": "is android better than iphone", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0227", "split": "val", "text": "are androids expensive", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0228", "split": "val", "text": "how long does it take to become an architect", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0229", "split": "val", "text": "who are some famous living architects", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0230", "split": "val", "text": "find out for me as to why people get autism", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0231", "split": "val", "text": "is autism a genetic disease", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0232", "split": "val", "text": "is flu contagious", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0233", "split": "val", "text": "is it true that nicotine is harder to kick than heroin", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0234", "split": "val", "text": "please inform me on bad habits and overcoming them", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0235", "split": "val", "text": "are bad habits closely related with addictions", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0236", "split": "val", "text": "does hypnosis work to break bad habits", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0237", "split": "val", "text": "king of acid", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0238", "split": "val", "text": "suo2", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0239", "split": "val", "text": "what university in the united states offers the best biomedical engineering program", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0240", "split": "val", "text": "what's the definition of nuclear engineering", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0241", "split": "val", "text": "when was electrical engineering created", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0242", "split": "val", "text": "what is naval engineering", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0243", "split": "val", "text": "is it possible to survive in a black hole", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0244", "split": "val", "text": "where do black holes come from", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0245", "split": "val", "text": "what are black holes", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0246", "split": "val", "text": "what was the final vote count in the brexit referendum", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0247", "split": "val", "text": "can you tell me the latest georgia news", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0248", "split": "val", "text": "is the brexit finalized yet", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0249", "split": "val", "text": "the birds fly with there wings", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0250", "split": "val", "text": "how the birds fly", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0251", "split": "val", "text": "where does cannabis originate from", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0252", "split": "val", "text": "how are my cannabis stocks doing", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0253", "split": "val", "text": "is marijuana addictive", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0254", "split": "val", "text": "should i hit or stay at 17 in blackjack", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0255", "split": "val", "text": "what game has the best odds at a casino", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0256", "split": "val", "text": "what's the best opening gambit for a game of chess", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0257", "split": "val", "text": "what side in chess has the general advantage", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0258", "split": "val", "text": "how do i get better at go", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0259", "split": "val", "text": "how high does my sat score need to be to get into harvard", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0260", "split": "val", "text": "what'll an education at boulder state college run", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0261", "split": "val", "text": "what's the average gpa to get into yale", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0262", "split": "val", "text": "what act score is considered good", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0263", "split": "val", "text": "what cryptocurrency gained the most in 2018", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0264", "split": "val", "text": "what's the best crypto to buy in 2019", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0265", "split": "val", "text": "how is crypto legal", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0266", "split": "val", "text": "are there any cybersecurity jobs available in pittsburgh", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0267", "split": "val", "text": "how many firewalls should i have and what type", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0268", "split": "val", "text": "how can i breach a network", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0269", "split": "val", "text": "how does cybersecurity work", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0270", "split": "val", "text": "how many countries in the world are democracies", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0271", "split": "val", "text": "is the united states a democracy", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0272", "split": "val", "text": "which nations are not democratic", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0273", "split": "val", "text": "how does a democracy work", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0274", "split": "val", "text": "please get me my wheelchair", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0275", "split": "val", "text": "what's the best dog food to feed my puppy", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0276", "split": "val", "text": "how do you know when your dog is ill", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0277", "split": "val", "text": "what dog breed sold the most in 2018", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0278", "split": "val", "text": "how much food should i feed my cat", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0279", "split": "val", "text": "what does it mean if i dream of falling off a building", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0280", "split": "val", "text": "is it bad to not remember your dreams", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0281", "split": "val", "text": "why do we dream", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0282", "split": "val", "text": "do ducks eat meat, vegetables, or both", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0283", "split": "val", "text": "what is the friendliest breed", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0284", "split": "val", "text": "what do geese eat", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0285", "split": "val", "text": "do ducks sleep", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0286", "split": "val", "text": "are over the ear headphones better than in ear headphones", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0287", "split": "val", "text": "what brand of earphones is the best reviewed of 2019", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0288", "split": "val", "text": "are white and brown eggs any different", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0289", "split": "val", "text": "where do eggs come from", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0290", "split": "val", "text": "how can i easily replace a string on my guitar", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0291", "split": "val", "text": "how do you learn how to play electric violin", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0292", "split": "val", "text": "can you give me the standard tuning notes", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0293", "split": "val", "text": "what is the cheapest electric guitar", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0294", "split": "val", "text": "you want to know about current time now", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0295", "split": "val", "text": "what does it mean to have equality", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0296", "split": "val", "text": "what site publishes the most fake news", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0297", "split": "val", "text": "can you tell me some fake news", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0298", "split": "val", "text": "is cnn really fake news", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0299", "split": "val", "text": "why is there fake news", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0300", "split": "val", "text": "how much is an overdraft fee for bank", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0301", "split": "val", "text": "why are exponents preformed before multiplication in the order of operations", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0302", "split": "val", "text": "what size wipers does this car take", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0303", "split": "val", "text": "where is the dipstick", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0304", "split": "val", "text": "how much is 1 share of aapl", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0305", "split": "val", "text": "how is glue made", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0306", "split": "val", "text": "any headlines from my area", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0307", "split": "val", "text": "what is the largest state in the us", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0308", "split": "val", "text": "what is the current market trend", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0309", "split": "val", "text": "what is the most popular airline", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0310", "split": "val", "text": "what is the formula for the circumference of a circle", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0311", "split": "val", "text": "what are some ways to reduce spending", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0312", "split": "val", "text": "what time does the louvre open", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0313", "split": "val", "text": "are there any local stations covering the moral march in raleigh in februaryu", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0314", "split": "val", "text": "how many planets have we discovered", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0315", "split": "val", "text": "how do i change my billing address", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0316", "split": "val", "text": "how do i open an online line of credit", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0317", "split": "val", "text": "how do i remove a coffee blemish", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0318", "split": "val", "text": "how expensive is an apple share", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0319", "split": "val", "text": "where can i find the cruise control on my kia sportage 2010", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0320", "split": "val", "text": "how many sides are in a hexagon", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0321", "split": "val", "text": "how fast does an airplane travel", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0322", "split": "val", "text": "is it worth investing in target", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0323", "split": "val", "text": "i need to speak to customer service regarding my flight", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0324", "split": "val", "text": "how long do wire transfers take", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0325", "split": "val", "text": "what are some deals on amazon", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0326", "split": "val", "text": "what city is the super bowl", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0327", "split": "val", "text": "what trees change color in autumn", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0328", "split": "val", "text": "do people prefer summer over fall", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0329", "split": "val", "text": "how long is winter", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0330", "split": "val", "text": "what were some of ben franklin's notable accomplishments", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0331", "split": "val", "text": "where was john denver born", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0332", "split": "val", "text": "where did abraham lincoln live", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0333", "split": "val", "text": "when was kobe bryant born", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0334", "split": "val", "text": "who's toledo's starting point guard for the next game", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0335", "split": "val", "text": "how many players are on the chicago bulls", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0336", "split": "val", "text": "who is the coach of the chicago bulls", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0337", "split": "val", "text": "when do the utah jazz play next", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0338", "split": "val", "text": "what other nations were involved in the chinese trade war", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0339", "split": "val", "text": "what years has korea been at war", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0340", "split": "val", "text": "when was the theory of evolution first considered", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0341", "split": "val", "text": "who formulated the theory of relativity", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0342", "split": "val", "text": "what stage of evolution am i", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0343", "split": "val", "text": "what other personality type is most compatible with infjs", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0344", "split": "val", "text": "what does my personality mean", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0345", "split": "val", "text": "what's the most dominant scale in bluegrass", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0346", "split": "val", "text": "what year was saxaphone first played", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0347", "split": "val", "text": "which piano is best for classical", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0348", "split": "val", "text": "is k-12 education required outside of the united states", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0349", "split": "val", "text": "what are the benefits of completing college", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0350", "split": "val", "text": "are you able to answer algebra equations", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0351", "split": "val", "text": "can you help me study for a history exam", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0352", "split": "val", "text": "how many points per game is lebron james averaging this season", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0353", "split": "val", "text": "what team does eli mannign play for", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0354", "split": "val", "text": "get me dwight howard shooting average", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0355", "split": "val", "text": "can you list me tiger wood's stats", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0356", "split": "val", "text": "what's the runtime of all the lord of the rings movies combined", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0357", "split": "val", "text": "which character is the most famous from titanic", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0358", "split": "val", "text": "how many oscars did star wars films win", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0359", "split": "val", "text": "what year was shawshank redemption released", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0360", "split": "val", "text": "which marvel character has appeared in the most movies", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0361", "split": "val", "text": "when's the next movie starring thor set to come out", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0362", "split": "val", "text": "who was the first capcom character", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0363", "split": "val", "text": "are any justice league movies coming out", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0364", "split": "val", "text": "can you tell me something about the nfl", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0365", "split": "val", "text": "please explain the catch rule to me", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0366", "split": "val", "text": "is there overtime in college football", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0367", "split": "val", "text": "when did the mls start", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0368", "split": "val", "text": "what's the best price on super smash bros ultimate right now", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0369", "split": "val", "text": "what is the highest earning game on atari", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0370", "split": "val", "text": "when is the next nintendo direct", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0371", "split": "val", "text": "when was nintendo created", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0372", "split": "val", "text": "please find the capital of pakistan and its population", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0373", "split": "val", "text": "how many people live in taiwan", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0374", "split": "val", "text": "what are some of picasso's most famous works", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0375", "split": "val", "text": "what are van gogh's best pieces", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0376", "split": "val", "text": "where can i see art", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0377", "split": "val", "text": "when did camus die", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0378", "split": "val", "text": "how much money does radiohead earn a year", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0379", "split": "val", "text": "who is radiohead", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0380", "split": "val", "text": "what's the biggest saas marketing company in the united states", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0381", "split": "val", "text": "how do i start my own marketing firm", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0382", "split": "val", "text": "how can i get involved in restaurant marketing", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0383", "split": "val", "text": "what is saas marketing", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0384", "split": "val", "text": "what do you call someone who was born in segovia", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0385", "split": "val", "text": "what is rhineland", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0386", "split": "val", "text": "who is the scariest character in start trek", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0387", "split": "val", "text": "who is the current captain of this ship", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0388", "split": "val", "text": "what year was star trek released", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0389", "split": "val", "text": "when was toyota created", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0390", "split": "val", "text": "who are some notable alumni of ucsd", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0391", "split": "val", "text": "what is the next football game", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0392", "split": "val", "text": "how many students attend ucsb", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0393", "split": "val", "text": "when do classes start", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0394", "split": "val", "text": "how can i become an aerospace engineer", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0395", "split": "val", "text": "what percentage of species display cold blooded traits", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0396", "split": "val", "text": "what does it mean to be an alpha male", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0397", "split": "val", "text": "what animals have alpha males", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0398", "split": "val", "text": "why do males want to be alpha", "gold": "none", "clinc_intent": "oos"}
+{"id": "val-0399", "split": "val", "text": "what's the average battery life of an android phone", "gold": "none", "clinc_intent": "oos"}

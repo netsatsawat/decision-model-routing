@@ -1,0 +1,3 @@
+# Only the embed router needs a package outside the standard library. This is the version our
+# runs used (2026-12-05). make check and analyze.py need nothing from this file.
+numpy==2.5.5
