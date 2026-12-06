@@ -21,9 +21,15 @@ option from a list you give it and returns a probability for each option. OpenAI
 as the [Decisions API](https://developers.openai.com/api/docs/guides/decisions). It runs
 gpt-6-luna, the same model as 3 of our 4 triage agents. For routing, the options are the
 agents plus one more: none. So we wanted to know whether a decision model routes as well as
-a triage LLM, and whether it says none when no agent fits.
+a triage agent, and whether it says none when no agent fits.
 
-![Two ways to route one request. A triage LLM calls 1 of 10 transfer tools, or calls none. A decision model picks 1 of 10 agents or none.](docs/figures/route-arch.png)
+![The same request routed 2 ways. No agent can handle "what casino game has the best odds". The triage agent calls transfer_to_travel, so the travel agent gets it. The decision model gives none a probability of 0.98 and picks none.](docs/figures/route-arch.png)
+
+The figure shows request `test-0507` from [data/items.jsonl](data/items.jsonl). The triage
+agent in the figure is `llm_luna` from the table below. Every router saw each request
+twice. The figure shows the first time. The second time, `llm_luna` called
+`transfer_to_small_talk` and the decision model gave the same probabilities. All 4 calls are
+in [data/raw/2026-12-05-190643-test-s3.jsonl](data/raw/2026-12-05-190643-test-s3.jsonl).
 
 ## How the test works
 
@@ -97,7 +103,7 @@ up from 0.1%. The decision model, on the same gpt-6-luna, said none 82.7% of the
 
 The embedding lookup with a cut-off said none as often as the decision model (82.4%, p = 1.0)
 but found the right agent less often (91.2%, p = 0.003). It also needs labeled examples, 1,500
-here, while the decision model and the triage LLMs need only the 10 agent descriptions.
+here, while the decision model and the triage agents need only the 10 agent descriptions.
 
 The decision model's median wait was 0.29 s, against 0.59 s for Luna and 0.77 s for Sol,
 measured from our client. It read about 713 input tokens per pick, against about 1,036 for
