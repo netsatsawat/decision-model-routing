@@ -53,3 +53,51 @@ counted call didn't pay for opening the connection. analyze.py leaves those line
 | `effort` | LLMs only: the reasoning effort sent with the call |
 | `max_output_tokens` | the output limit. Every line records it, but run.py sent it only to the LLMs |
 | `python`, `os` | the Python version and system that ran run.py |
+
+# The banking test's data
+
+The second test routes a bank's customer-service requests (design and reasons:
+[docs/banking-design.md](../docs/banking-design.md)).
+
+## The requests
+
+The texts come from BANKING77 ([Casanueva et al., 2020](https://aclanthology.org/2020.nlp4convai-1.5/)),
+the `banking_data/train.csv` and `test.csv` files in
+[PolyAI-LDN/task-specific-datasets](https://github.com/PolyAI-LDN/task-specific-datasets),
+last changed in commit [9d08145](https://github.com/PolyAI-LDN/task-specific-datasets/commit/9d081458ff52e53cf7e848f414e6e9344e4e6696).
+BANKING77 uses the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. We
+copied both files unchanged into [banking77/](banking77/).
+
+Which 50 intents our 8 agents cover, and which 27 are held out, follows BANKING77-OOS
+([Zhang et al., 2022](https://arxiv.org/abs/2106.04564)). That release has no license, so
+we copied none of its files. The intent names are written out in
+[prepare_banking.py](../prepare_banking.py). Off-topic requests are CLINC150 out-of-scope
+test requests that the first test did not use, from [clinc/](clinc/). These 250 texts stay
+under CC BY 3.0.
+
+prepare_banking.py draws the sets with a fixed seed (20261206):
+
+| file | what it holds |
+|---|---|
+| `banking/items.jsonl` | 1,409 requests. `test`: 500 that fit an agent (10 per covered intent, from test.csv), 351 on-topic requests that fit none (13 per held-out intent, from test.csv) and 150 off-topic. `val`: 200 that fit (4 per covered intent, from train.csv), 108 on-topic that fit none (4 per held-out intent) and 100 off-topic. Fields: `id`, `split`, `text`, `gold` (the agent, or `none`), `kind` (`fit`, `ontopic` or `offtopic`), `intent` (the BANKING77 intent, or `oos`), `flagged` (a held-out intent an agent could arguably take) and `high_stakes` |
+| `banking/examples.jsonl` | 500 labeled examples for the embedding router: 10 per covered intent, from train.csv. Fields: `text`, `agent` and `intent`. No test or validation request is among them |
+
+6 texts appear in both train.csv and test.csv. They stay out of validation and the examples.
+
+## The raw calls
+
+`banking/raw/` holds every call of the banking run, in the same format as the first test's
+(see the table above), with 5 more fields. `dm_api_scope` rows also carry `probs`: the 8
+agents' probabilities from the second question, which has no none option.
+
+| field | what it holds |
+|---|---|
+| `suite` | `banking` |
+| `confidence` | `dm_api` and `dm_api_scope`: the Decisions API's confidence field for the pick |
+| `p_in_scope` | `dm_api_scope` only: the probability of yes on "does one of these agents handle the request?" Below 0.5, run.py's router says none |
+| `agent_pick` | `dm_api_scope` only: the agent picked by the second question, or `null` when the API refused it |
+| `pick_answer` | `dm_api_scope` only: `choice`, or `refusal` when the API refused the second question. A refusal there counts only when the first answer was yes |
+
+With numpy 2.0.2 on macOS, the embedding router's matrix product prints "divide by zero",
+"overflow" and "invalid value" warnings. They are false alarms from Apple's math library:
+the scores match a float64 recompute to within 0.0000001.

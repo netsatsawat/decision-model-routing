@@ -50,5 +50,17 @@ class CallTests(unittest.TestCase):
         sleep.assert_called_once_with(0.25)
 
 
+class SuiteTests(unittest.TestCase):
+    def test_the_scope_router_runs_only_on_banking(self):
+        with self.assertRaises(ValueError):
+            run.build("dm_api_scope", "k", "clinc")
+        self.assertIsInstance(run.build("dm_api_scope", "k", "banking"), routers.DecisionsScopeRouter)
+
+    def test_banking_items_load_from_their_own_folder(self):
+        test = run.load_items("test", "banking")
+        self.assertEqual(len(test), 1001)
+        self.assertTrue(all(it["id"].startswith("b-test-") for it in test))
+
+
 if __name__ == "__main__":
     unittest.main()

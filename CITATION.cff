@@ -5,11 +5,12 @@ authors:
   - family-names: Natakarnkitkul
     given-names: Satsawat
 type: software
-version: 1.0.0
-date-released: 2026-12-06
+version: 1.1.0
+date-released: 2026-12-07
 license:
   - MIT
   - CC-BY-3.0
+  - CC-BY-4.0
 repository-code: "https://github.com/netsatsawat/decision-model-routing"
 references:
   - type: conference-paper
@@ -41,3 +42,20 @@ references:
     collection-title: "Proceedings of EMNLP-IJCNLP 2019"
     doi: "10.18653/v1/D19-1131"
     url: "https://aclanthology.org/D19-1131/"
+  - type: conference-paper
+    title: "Efficient Intent Detection with Dual Sentence Encoders"
+    authors:
+      - family-names: Casanueva
+        given-names: Iñigo
+      - family-names: Temčinas
+        given-names: Tadas
+      - family-names: Gerz
+        given-names: Daniela
+      - family-names: Henderson
+        given-names: Matthew
+      - family-names: Vulić
+        given-names: Ivan
+    year: 2020
+    collection-title: "Proceedings of the 2nd Workshop on Natural Language Processing for Conversational AI"
+    doi: "10.18653/v1/2020.nlp4convai-1.5"
+    url: "https://aclanthology.org/2020.nlp4convai-1.5/"
