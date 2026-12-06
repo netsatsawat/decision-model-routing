@@ -103,6 +103,16 @@ class Arm:
         return [c for i in ids for c in self.by_item.get(i, [])]
 
 
+def prob(call: dict) -> float:
+    """The probability of a decision model's pick. For dm_api, the probability of the
+    chosen option. For dm_api_scope (banking), the chance of yes times the probability of
+    the agent it picked, or the chance of no when the answer is none."""
+    if "p_in_scope" in call:
+        p = call["p_in_scope"]
+        return 1 - p if call["choice"] == NONE else p * call["probs"].get(call["choice"], 0.0)
+    return call["probs"].get(call["choice"], 0.0)
+
+
 def pick(call: dict, cut: float | None = None, kind: str = "dm") -> str:
     """The router's answer, with an optional cut-off. For a decision model below the cut-off
     the answer is "unsure". For the embedding router below the cut-off it is none."""
@@ -110,7 +120,7 @@ def pick(call: dict, cut: float | None = None, kind: str = "dm") -> str:
         return call["choice"]
     if kind == "embed":
         return call["choice"] if call["scores"][call["choice"]] >= cut else NONE
-    return call["choice"] if call["probs"].get(call["choice"], 0.0) >= cut else "unsure"
+    return call["choice"] if prob(call) >= cut else "unsure"
 
 
 def rates(arm_calls: dict, items: dict, ids: list, answer) -> dict:
@@ -170,7 +180,7 @@ def fit_cut(arm: Arm, items: dict, kind: str) -> dict:
     if kind == "dm":
         grid = [g / 100 for g in range(0, 101)]
         for t in grid:
-            acc = [c for c in calls if c["probs"].get(c["choice"], 0.0) >= t]
+            acc = [c for c in calls if prob(c) >= t]
             if len(acc) < 50:
                 break
             right = sum(c["choice"] == items[c["item"]]["gold"] for c in acc) / len(acc)
@@ -210,7 +220,7 @@ def cascade(dm: Arm, fb: Arm, cut: float) -> dict:
         f = fb_by.get((c["item"], c["pass"]))
         if f is None:
             continue
-        sure = c["probs"].get(c["choice"], 0.0) >= cut
+        sure = prob(c) >= cut
         out[c["item"]].append({
             "item": c["item"], "pass": c["pass"],
             "choice": c["choice"] if sure else f["choice"], "escalated": not sure,

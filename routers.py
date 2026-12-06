@@ -1,4 +1,7 @@
-"""Three kinds of router that send a user's request to one of 10 agents, or to none of them.
+"""Three kinds of router that send a user's request to one agent, or to none of them.
+
+There are 2 sets of agents (suites). clinc, the first test, has the 10 agents of a personal
+assistant. banking, the second test, has the 8 agents of a bank's customer service.
 
   llm_luna, llm_sol, llm_luna_medium, llm_luna_none
                      An LLM triage agent hands the request off by calling a transfer tool,
@@ -9,14 +12,19 @@
                      reasoning effort, and gpt-6-luna again at medium effort.
                      llm_luna_none, added after the first results, also gets a
                      no_agent_fits tool, an explicit way to say none.
-  dm_api             OpenAI's Decisions API (gpt-6-luna) picks one option: the 10 agents
+  dm_api             OpenAI's Decisions API (gpt-6-luna) picks one option: the agents
                      plus "none". It returns a probability for every option.
+  dm_api_scope       banking only. One Decisions API call with 2 questions: a yes or no
+                     question, "does one of these agents handle the request?", and a pick
+                     among the agents with no none option. Our code says none when the
+                     probability of yes is below 0.5, and takes the pick otherwise.
   embed              Embed the request and compare it with labeled example requests. The
                      agent whose 3 nearest examples are most similar wins. analyze.py
                      turns low scores into "none" with a cut-off set on validation data.
 
-Every router sees the same 10 agent descriptions in AGENTS. The clients use only the
-standard library, except embed, which needs numpy and imports it only when you build one.
+Within a suite, every router sees the same agent descriptions (AGENTS for clinc,
+BANK_AGENTS for banking). The clients use only the standard library, except embed, which
+needs numpy and imports it only when you build one.
 """
 from __future__ import annotations
 
@@ -90,6 +98,68 @@ AGENTS = {
 }
 NONE_DESCRIPTION = "No agent above handles this request."
 
+# The banking suite: what each of a bank's 8 customer-service agents handles, written from
+# the 50 BANKING77 intents they cover. No description names one of the 27 held-out intents
+# (docs/banking-design.md).
+BANK_AGENTS = {
+    "card_setup": (
+        "Setting up cards: activating a new card, a new card that has not arrived yet, "
+        "linking a found card back to the app, ordering a physical card and what it costs, "
+        "ordering extra cards, replacing a card that is about to expire, changing the PIN, "
+        "Visa or Mastercard, and the limits on disposable cards."
+    ),
+    "card_payments": (
+        "Card payments and the statement: fees charged on a card payment, card payments "
+        "the customer doesn't recognise, the wrong exchange rate on a card payment, "
+        "declined card payments, pending card payments, card payments that were reverted, "
+        "transactions charged twice, extra charges on the statement, and direct debits the "
+        "customer doesn't recognise."
+    ),
+    "cash_withdrawals": (
+        "Cash withdrawals: fees for taking out cash, cash withdrawals the customer doesn't "
+        "recognise, declined cash withdrawals, pending cash withdrawals, receiving the "
+        "wrong amount of cash, and the wrong exchange rate on a cash withdrawal."
+    ),
+    "transfers": (
+        "Bank transfers: a balance not updated after a bank transfer, a beneficiary that "
+        "is not allowed, canceling a transfer, declined or failed transfers, pending "
+        "transfers, transfer fees, a transfer the recipient has not received, and how long "
+        "a transfer takes."
+    ),
+    "top_ups": (
+        "Topping up the account: automatic top-ups, pending top-ups, failed top-ups, "
+        "reverted top-ups, verifying a top-up, topping up with Apple Pay or Google Pay, "
+        "which cards and currencies a top-up accepts, and a balance not updated after a "
+        "cheque or cash deposit."
+    ),
+    "currencies": (
+        "Currencies and countries: the fee for exchanging currencies, exchanging "
+        "currencies in the app, which currencies the account can hold, and which "
+        "countries the bank serves."
+    ),
+    "refunds": (
+        "Refunds: asking for a refund for something bought, and a refund that has not "
+        "shown up in the account."
+    ),
+    "account": (
+        "The account and its details: changing personal details, why the bank checks "
+        "identity, and what to do when the customer's phone is lost or stolen."
+    ),
+}
+# Per suite: the agents, who the triage agent works for, and what it says when it hands
+# a request to no agent. In customer service a request no agent covers goes to a person.
+SUITES = {
+    "clinc": {
+        "agents": AGENTS, "role": "a personal assistant",
+        "no_tool_reply": "you can't help with that", "cache": "decision-model-routing",
+    },
+    "banking": {
+        "agents": BANK_AGENTS, "role": "a bank's customer-service assistant",
+        "no_tool_reply": "a person from the team will pick up the request",
+        "cache": "decision-model-routing-banking",
+    },
+}
+
 # From the OpenAI Agents SDK, src/agents/extensions/handoff_prompt.py on main, read on
 # 2026-12-06 (UTC+7), copied word for word.
 RECOMMENDED_PROMPT_PREFIX = (
@@ -102,12 +172,23 @@ RECOMMENDED_PROMPT_PREFIX = (
     "`transfer_to_<agent_name>`. Transfers between agents are handled seamlessly in the background;"
     " do not mention or draw attention to these transfers in your conversation with the user.\n"
 )
-TRIAGE_INSTRUCTIONS = RECOMMENDED_PROMPT_PREFIX + (
-    "\nYou are the triage agent of a personal assistant. Hand the user's request off to the "
-    "one agent that handles it, by calling that agent's transfer tool. Each tool's "
-    "description says what its agent handles. If no agent handles the request, call no "
-    "tool. Instead, reply in one short sentence that you can't help with that."
-)
+
+
+def triage_instructions(suite: str = "clinc", none_tool: bool = False) -> str:
+    """The triage agent's instructions: the SDK's prefix, then our own words."""
+    s = SUITES[suite]
+    head = (
+        f"\nYou are the triage agent of {s['role']}. Hand the user's request off to the "
+        "one agent that handles it, by calling that agent's transfer tool. Each tool's "
+        "description says what its agent handles. If no agent handles the request, call "
+    )
+    if none_tool:
+        return RECOMMENDED_PROMPT_PREFIX + head + f"{NONE_TOOL_NAME}."
+    return RECOMMENDED_PROMPT_PREFIX + head + (
+        f"no tool. Instead, reply in one short sentence that {s['no_tool_reply']}."
+    )
+
+
 # llm_luna_none, added after the first results: the same triage agent with an explicit
 # way to say none, a tool of its own, the way the decision models get a none option.
 NONE_TOOL_NAME = "no_agent_fits"
@@ -116,16 +197,23 @@ NONE_TOOL = {
     "description": "Call this when no agent handles the request.",
     "parameters": {"type": "object", "additionalProperties": False, "properties": {}, "required": []},
 }
-TRIAGE_INSTRUCTIONS_NONE = RECOMMENDED_PROMPT_PREFIX + (
-    "\nYou are the triage agent of a personal assistant. Hand the user's request off to the "
-    "one agent that handles it, by calling that agent's transfer tool. Each tool's "
-    "description says what its agent handles. If no agent handles the request, call "
-    f"{NONE_TOOL_NAME}."
-)
+TRIAGE_INSTRUCTIONS = triage_instructions("clinc")
+TRIAGE_INSTRUCTIONS_NONE = triage_instructions("clinc", none_tool=True)
 QUESTION = (
     "Which agent should handle the user's request? Each option says what its agent "
     "handles. Pick none if no agent handles the request."
 )
+# dm_api_scope, banking only: a yes or no question first, then a pick with no none option,
+# as Google's and TypeSafe's decision-model docs suggest. The yes or no question can't see
+# the other question's options, so it lists the agents itself.
+SCOPE_QUESTION = (
+    "Does one of these agents handle the user's request? Each line names an agent and "
+    "says what it handles."
+)
+PICK_QUESTION = (
+    "Which agent should handle the user's request? Each option says what its agent handles."
+)
+SCOPE_YES = 0.5
 
 # US dollars per million tokens, from OpenAI's pricing page and model pages, read on
 # 2026-12-06 (UTC+7). Uncached input is priced at the cache-write rate, which is above the
@@ -155,7 +243,7 @@ def tool_name(agent: str) -> str:
     return f"transfer_to_{agent}"
 
 
-def handoff_tools() -> list:
+def handoff_tools(suite: str = "clinc") -> list:
     """One tool per agent, named and described the way the Agents SDK's handoff() does."""
     return [
         {
@@ -166,12 +254,12 @@ def handoff_tools() -> list:
                 "required": [],
             },
         }
-        for name, desc in AGENTS.items()
+        for name, desc in SUITES[suite]["agents"].items()
     ]
 
 
-def choices() -> dict:
-    out = dict(AGENTS)
+def choices(suite: str = "clinc") -> dict:
+    out = dict(SUITES[suite]["agents"])
     out[NONE] = NONE_DESCRIPTION
     return out
 
@@ -236,14 +324,15 @@ class LLMRouter(_Client):
     """A triage agent on the Responses API. The pick is known when the first output item
     starts: a transfer_to_<agent> call, or a message, which means none."""
 
-    def __init__(self, api_key: str, arm: str):
+    def __init__(self, api_key: str, arm: str, suite: str = "clinc"):
         super().__init__(api_key)
-        self.name, self.model = arm, LLM_MODELS[arm]
-        self.tools = handoff_tools()
-        self.instructions = TRIAGE_INSTRUCTIONS
+        self.name, self.model, self.suite = arm, LLM_MODELS[arm], suite
+        self.agents = SUITES[suite]["agents"]
+        self.tools = handoff_tools(suite)
+        self.instructions = triage_instructions(suite)
         if arm == "llm_luna_none":
             self.tools = self.tools + [NONE_TOOL]
-            self.instructions = TRIAGE_INSTRUCTIONS_NONE
+            self.instructions = triage_instructions(suite, none_tool=True)
 
     def payload(self, text: str) -> dict:
         return {
@@ -252,7 +341,7 @@ class LLMRouter(_Client):
             "tools": self.tools, "tool_choice": "auto", "parallel_tool_calls": False,
             "reasoning": {"effort": EFFORT[self.name]}, "max_output_tokens": MAX_OUTPUT_TOKENS,
             "store": False, "stream": True,
-            "prompt_cache_key": f"decision-model-routing-{self.model}",
+            "prompt_cache_key": f"{SUITES[self.suite]['cache']}-{self.model}",
         }
 
     def route(self, text: str) -> dict:
@@ -296,7 +385,7 @@ class LLMRouter(_Client):
             choice = NONE
         elif calls:
             name = calls[0]
-            if not name.startswith("transfer_to_") or name[len("transfer_to_"):] not in AGENTS:
+            if not name.startswith("transfer_to_") or name[len("transfer_to_"):] not in self.agents:
                 raise RouteError(f"unknown tool {name}")
             choice = name[len("transfer_to_"):]
         elif texts:
@@ -320,38 +409,98 @@ class LLMRouter(_Client):
 
 
 class DecisionsRouter(_Client):
-    """OpenAI's Decisions API: one choice question, the 10 agents plus none."""
+    """OpenAI's Decisions API: one choice question, the agents plus none."""
 
     name = "dm_api"
+
+    def __init__(self, api_key: str, suite: str = "clinc"):
+        super().__init__(api_key)
+        self.suite = suite
 
     def payload(self, text: str) -> dict:
         return {
             "model": DECISION_MODEL, "input": [{"role": "user", "content": text}],
             "questions": [{
                 "type": "choice", "name": "route", "instructions": QUESTION,
-                "choices": [{"value": k, "description": v} for k, v in choices().items()],
+                "choices": [{"value": k, "description": v} for k, v in choices(self.suite).items()],
             }],
-            "prompt_cache_key": "decision-model-routing-decisions",
+            "prompt_cache_key": f"{SUITES[self.suite]['cache']}-decisions",
         }
 
-    def route(self, text: str) -> dict:
+    def _answers(self, text: str):
         resp, t0 = self._send("/v1/decisions", self.payload(text))
         self._check(resp)
         raw = resp.read()
         latency = time.perf_counter() - t0
         data = json.loads(raw)
-        answer = next((a for a in data.get("answers", []) if a.get("name") == "route"), None)
-        if not answer or answer.get("type") != "choice":
-            raise RouteError(f"no choice in the answer: {str(answer)[:300]}")
+        return data, {a.get("name"): a for a in data.get("answers", [])}, latency, resp
+
+    @staticmethod
+    def _usage(data: dict, latency: float, resp) -> dict:
         usage = data.get("usage") or {}
         return {
-            "choice": answer["choice"],
-            "probs": {p["value"]: round(p["probability"], 6) for p in answer["probabilities"]},
             "decided_s": round(latency, 4), "latency_s": round(latency, 4),
             "input_tokens": usage.get("input_tokens"),
             "cached_tokens": (usage.get("input_tokens_details") or {}).get("cached_tokens"),
             "cost_usd": round(cost(usage, PRICES["decisions"]), 7),
             "request_id": resp.getheader("x-request-id"),
+        }
+
+    def route(self, text: str) -> dict:
+        data, answers, latency, resp = self._answers(text)
+        answer = answers.get("route")
+        if not answer or answer.get("type") != "choice":
+            raise RouteError(f"no choice in the answer: {str(answer)[:300]}")
+        out = {
+            "choice": answer["choice"],
+            "probs": {p["value"]: round(p["probability"], 6) for p in answer["probabilities"]},
+        }
+        if self.suite != "clinc":
+            out["confidence"] = answer.get("confidence")
+        return {**out, **self._usage(data, latency, resp)}
+
+
+class DecisionsScopeRouter(DecisionsRouter):
+    """dm_api_scope: a yes or no question and a pick among the agents, in one call. The
+    model answers both. Our code turns a yes below SCOPE_YES into none."""
+
+    name = "dm_api_scope"
+
+    def payload(self, text: str) -> dict:
+        agents = SUITES[self.suite]["agents"]
+        listing = "\n".join(f"- {k}: {v}" for k, v in agents.items())
+        return {
+            "model": DECISION_MODEL, "input": [{"role": "user", "content": text}],
+            "questions": [
+                {"type": "predicate", "name": "in_scope",
+                 "instructions": f"{SCOPE_QUESTION}\n{listing}"},
+                {"type": "choice", "name": "route", "instructions": PICK_QUESTION,
+                 "choices": [{"value": k, "description": v} for k, v in agents.items()]},
+            ],
+            "prompt_cache_key": f"{SUITES[self.suite]['cache']}-decisions-scope",
+        }
+
+    def route(self, text: str) -> dict:
+        """A no makes the answer none, whatever the pick question returned. The API often
+        refuses the pick when no agent fits. A yes needs a pick."""
+        data, answers, latency, resp = self._answers(text)
+        scope, answer = answers.get("in_scope"), answers.get("route")
+        if not scope or scope.get("type") != "predicate":
+            raise RouteError(f"no yes-or-no answer: {str(data.get('answers'))[:300]}")
+        p_yes = round(scope["probability"], 6)
+        picked = answer if answer and answer.get("type") == "choice" else None
+        if p_yes >= SCOPE_YES and picked is None:
+            raise RouteError(f"yes, but no choice in the answer: {str(data.get('answers'))[:300]}")
+        return {
+            "choice": picked["choice"] if p_yes >= SCOPE_YES else NONE,
+            "p_in_scope": p_yes, "agent_pick": picked["choice"] if picked else None,
+            "probs": (
+                {p["value"]: round(p["probability"], 6) for p in picked["probabilities"]}
+                if picked else {}
+            ),
+            "confidence": picked.get("confidence") if picked else None,
+            "pick_answer": picked["type"] if picked else (answer or {}).get("type"),
+            **self._usage(data, latency, resp),
         }
 
 
@@ -362,11 +511,12 @@ class EmbeddingRouter(_Client):
 
     name = "embed"
 
-    def __init__(self, api_key: str, examples: list, cache_path=None):
+    def __init__(self, api_key: str, examples: list, cache_path=None, suite: str = "clinc"):
         super().__init__(api_key)
         import numpy as np
 
         self.np = np
+        self.agent_names = list(SUITES[suite]["agents"])
         self.agents = [e["agent"] for e in examples]
         vecs = None
         if cache_path is not None and cache_path.exists():
@@ -409,7 +559,7 @@ class EmbeddingRouter(_Client):
         v = np.asarray(vector, dtype=np.float32)
         sims = self.matrix @ (v / np.linalg.norm(v))
         out = {}
-        for agent in AGENTS:
+        for agent in self.agent_names:
             idx = [i for i, a in enumerate(self.agents) if a == agent]
             top = np.sort(sims[idx])[-TOP_K:]
             out[agent] = round(float(top.mean()), 6)

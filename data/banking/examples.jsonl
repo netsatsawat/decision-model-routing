@@ -1,0 +1,500 @@
+{"text": "My refund isn't showing up on my statement.", "agent": "refunds", "intent": "Refund_not_showing_up"}
+{"text": "How do I find the refund on my statement?", "agent": "refunds", "intent": "Refund_not_showing_up"}
+{"text": "Where is my refund? it appears to be missing.", "agent": "refunds", "intent": "Refund_not_showing_up"}
+{"text": "I can not find my refund.", "agent": "refunds", "intent": "Refund_not_showing_up"}
+{"text": "The refund isn't appearing in my account", "agent": "refunds", "intent": "Refund_not_showing_up"}
+{"text": "I'm due a refund and it is not on my statement.", "agent": "refunds", "intent": "Refund_not_showing_up"}
+{"text": "I returned an item but don't see it on my account?", "agent": "refunds", "intent": "Refund_not_showing_up"}
+{"text": "It's been more than a week since I had a return charged to my card, why hasn't it showed up?", "agent": "refunds", "intent": "Refund_not_showing_up"}
+{"text": "who should i contact if my refund doesn't go through?", "agent": "refunds", "intent": "Refund_not_showing_up"}
+{"text": "I need my refund", "agent": "refunds", "intent": "Refund_not_showing_up"}
+{"text": "How do I activate my card to start using it?", "agent": "card_setup", "intent": "activate_my_card"}
+{"text": "How do I activate my new card", "agent": "card_setup", "intent": "activate_my_card"}
+{"text": "I just received my card and I'd like to activate it.", "agent": "card_setup", "intent": "activate_my_card"}
+{"text": "What do I have to do to activate my card?", "agent": "card_setup", "intent": "activate_my_card"}
+{"text": "I just got my new card.  How can I activate it?", "agent": "card_setup", "intent": "activate_my_card"}
+{"text": "Can I get some help activating my new card?", "agent": "card_setup", "intent": "activate_my_card"}
+{"text": "i cant seem to activate card", "agent": "card_setup", "intent": "activate_my_card"}
+{"text": "I need my card to be activated right now.", "agent": "card_setup", "intent": "activate_my_card"}
+{"text": "can you assist me in activating my card?", "agent": "card_setup", "intent": "activate_my_card"}
+{"text": "I want to start using my card.", "agent": "card_setup", "intent": "activate_my_card"}
+{"text": "Can I top-up via Apple Pay?", "agent": "top_ups", "intent": "apple_pay_or_google_pay"}
+{"text": "Help me please, My Apple Pay American Express top up does not work.", "agent": "top_ups", "intent": "apple_pay_or_google_pay"}
+{"text": "I got my American Express in Apple Pay, why is top up not working correctly?", "agent": "top_ups", "intent": "apple_pay_or_google_pay"}
+{"text": "What should I do to top up using my Apple Watch?", "agent": "top_ups", "intent": "apple_pay_or_google_pay"}
+{"text": "Is top-up possible with Apple Pay?", "agent": "top_ups", "intent": "apple_pay_or_google_pay"}
+{"text": "Why can't I get my top up to work in Apple Pay?", "agent": "top_ups", "intent": "apple_pay_or_google_pay"}
+{"text": "How can I set up Google Pay on my device?", "agent": "top_ups", "intent": "apple_pay_or_google_pay"}
+{"text": "I can't get google pay to work right.", "agent": "top_ups", "intent": "apple_pay_or_google_pay"}
+{"text": "Can I use American express with apple pay? Why does it make my top up not work?", "agent": "top_ups", "intent": "apple_pay_or_google_pay"}
+{"text": "I am having a slight problem with my American express in apple play, can you help me fix the problem with top up?", "agent": "top_ups", "intent": "apple_pay_or_google_pay"}
+{"text": "Is there a limit on auto top-up?", "agent": "top_ups", "intent": "automatic_top_up"}
+{"text": "Can I schedule future top ups?", "agent": "top_ups", "intent": "automatic_top_up"}
+{"text": "When I travel, can it automatically add money in certain intervals?", "agent": "top_ups", "intent": "automatic_top_up"}
+{"text": "How can I setup automatic top-up?", "agent": "top_ups", "intent": "automatic_top_up"}
+{"text": "Can i set up an auto top-up?", "agent": "top_ups", "intent": "automatic_top_up"}
+{"text": "If my funds are running low, will the app top up automatically?", "agent": "top_ups", "intent": "automatic_top_up"}
+{"text": "Is auto top up available?", "agent": "top_ups", "intent": "automatic_top_up"}
+{"text": "Where do I find the auto top up option?", "agent": "top_ups", "intent": "automatic_top_up"}
+{"text": "Is it possible to top-up automatically?", "agent": "top_ups", "intent": "automatic_top_up"}
+{"text": "Is there a way to set up an auto top-up?", "agent": "top_ups", "intent": "automatic_top_up"}
+{"text": "My transfer into my account isn't showing up.", "agent": "transfers", "intent": "balance_not_updated_after_bank_transfer"}
+{"text": "Hi. About two hours ago I made a transfer from my bank which is in the UK, but I don't see it yet! Would you check what's going on with it, please?", "agent": "transfers", "intent": "balance_not_updated_after_bank_transfer"}
+{"text": "When will my transfer come through?", "agent": "transfers", "intent": "balance_not_updated_after_bank_transfer"}
+{"text": "When will the money from my bank transfer be available?", "agent": "transfers", "intent": "balance_not_updated_after_bank_transfer"}
+{"text": "When will my transfer process?", "agent": "transfers", "intent": "balance_not_updated_after_bank_transfer"}
+{"text": "For you, how long do transfers normally take from a UK account? I completed one just now but nothing appears. I just need to be sure everything is okay.", "agent": "transfers", "intent": "balance_not_updated_after_bank_transfer"}
+{"text": "I had transferred some money but the balance hasn't changed.", "agent": "transfers", "intent": "balance_not_updated_after_bank_transfer"}
+{"text": "Hello I made a bank account transfer from the UK. The transfer was a couple hours ago, nothing has shown up yet.  Can you check to see if everything okay. Please.", "agent": "transfers", "intent": "balance_not_updated_after_bank_transfer"}
+{"text": "I completed a transfer that isn't showing up on my account.", "agent": "transfers", "intent": "balance_not_updated_after_bank_transfer"}
+{"text": "I just transferred some money into my account and do not see it updated yet, can you assist?", "agent": "transfers", "intent": "balance_not_updated_after_bank_transfer"}
+{"text": "The cheque I sent to you to have deposited a couple days ago has not cleared in my account yet. What is the issue?", "agent": "top_ups", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"text": "After my checque or cash deposit, my balance didn't update.", "agent": "top_ups", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"text": "I put some cash into my account but it's not displaying that on my balance.", "agent": "top_ups", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"text": "My cheque is slow to cash", "agent": "top_ups", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"text": "Help! I'm missing money, I deposited a cheque but its not showing on my balance.", "agent": "top_ups", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"text": "I deposited a cheque and its been days and I still haven't received the cash!!", "agent": "top_ups", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"text": "I have cash deposit to my account but it is experiencing a problem", "agent": "top_ups", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"text": "Where is the cash deposit I made?", "agent": "top_ups", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"text": "I can't figure out why I haven't gotten my cash, when I already put the check in the bank.", "agent": "top_ups", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"text": "I did a cash deposit to my account but it doesn't show up", "agent": "top_ups", "intent": "balance_not_updated_after_cheque_or_cash_deposit"}
+{"text": "I got a message that my transfer is not possible.  What is happening?  I need this to go through please.", "agent": "transfers", "intent": "beneficiary_not_allowed"}
+{"text": "i tried to do a transfer to an account but it didn't work", "agent": "transfers", "intent": "beneficiary_not_allowed"}
+{"text": "I have to transfer money over to my mother, and I have tried numerous times and all that keeps happening is error messages.", "agent": "transfers", "intent": "beneficiary_not_allowed"}
+{"text": "Why cant I send money to a beneficiary?", "agent": "transfers", "intent": "beneficiary_not_allowed"}
+{"text": "My beneficiary is unable to transact", "agent": "transfers", "intent": "beneficiary_not_allowed"}
+{"text": "Why can't you allow my beneficiary?", "agent": "transfers", "intent": "beneficiary_not_allowed"}
+{"text": "Payment did not process", "agent": "transfers", "intent": "beneficiary_not_allowed"}
+{"text": "I could not transfer funds to a beneficiary; is there a problem with your software?", "agent": "transfers", "intent": "beneficiary_not_allowed"}
+{"text": "Hi, I am interested buying crypto currency but unable to purchase it through the application. I do want to do the exchange, Could you please let me know what is the problem?", "agent": "transfers", "intent": "beneficiary_not_allowed"}
+{"text": "My account did not allow the transfer.", "agent": "transfers", "intent": "beneficiary_not_allowed"}
+{"text": "Please help!  The app won't let me cancel a money transfer.  I accidently sent money to an account that wasn't mine.  I need this cancelled immediately.", "agent": "transfers", "intent": "cancel_transfer"}
+{"text": "Help me cancel a transaction.", "agent": "transfers", "intent": "cancel_transfer"}
+{"text": "Can you help me to quickly cancel a transaction I accidentally did to the wrong account?", "agent": "transfers", "intent": "cancel_transfer"}
+{"text": "Can I cancel a transfer I made", "agent": "transfers", "intent": "cancel_transfer"}
+{"text": "I've just made a money transfer to the wrong account, I need to stop the money from being moved as it may be going to someone I don't know.  Please can you help?", "agent": "transfers", "intent": "cancel_transfer"}
+{"text": "The wrong account was used during a transaction.", "agent": "transfers", "intent": "cancel_transfer"}
+{"text": "How do i cancel a charge?", "agent": "transfers", "intent": "cancel_transfer"}
+{"text": "What do I have to do to cancel a transfer?", "agent": "transfers", "intent": "cancel_transfer"}
+{"text": "My transaction from earlier needs to be reversed.", "agent": "transfers", "intent": "cancel_transfer"}
+{"text": "Please cancel my most recent transfer, it was a mistake. This is an emergency. It needs to be canceled before it goes through.", "agent": "transfers", "intent": "cancel_transfer"}
+{"text": "How do I get a new card sent to China?", "agent": "card_setup", "intent": "card_about_to_expire"}
+{"text": "How do I order a new card if my current one is about to expire?", "agent": "card_setup", "intent": "card_about_to_expire"}
+{"text": "My card is due to expire soon.", "agent": "card_setup", "intent": "card_about_to_expire"}
+{"text": "Where can I have a new bank card sent to China?", "agent": "card_setup", "intent": "card_about_to_expire"}
+{"text": "When will I get a new card when I order it, and how much will it cost.", "agent": "card_setup", "intent": "card_about_to_expire"}
+{"text": "What do I do when I get close to the expiration date of my card?", "agent": "card_setup", "intent": "card_about_to_expire"}
+{"text": "Help me order a new card that's going to be expired soon.", "agent": "card_setup", "intent": "card_about_to_expire"}
+{"text": "Soon my card will expire, how do I get a new one?", "agent": "card_setup", "intent": "card_about_to_expire"}
+{"text": "Are new cards available from China?", "agent": "card_setup", "intent": "card_about_to_expire"}
+{"text": "Is ordering a new card from China available?", "agent": "card_setup", "intent": "card_about_to_expire"}
+{"text": "I would like to track the card you sent to me.", "agent": "card_setup", "intent": "card_arrival"}
+{"text": "How do I track the card you sent me?", "agent": "card_setup", "intent": "card_arrival"}
+{"text": "why have i not got my new card?", "agent": "card_setup", "intent": "card_arrival"}
+{"text": "Why haven't I gotten my new card?", "agent": "card_setup", "intent": "card_arrival"}
+{"text": "What can I do to track the card you sent me?", "agent": "card_setup", "intent": "card_arrival"}
+{"text": "Why hasn't my card arrived yet?", "agent": "card_setup", "intent": "card_arrival"}
+{"text": "Will I have to wait much longer for my new card to arrive?", "agent": "card_setup", "intent": "card_arrival"}
+{"text": "why hasnt my card come in yet?", "agent": "card_setup", "intent": "card_arrival"}
+{"text": "Is there a way to track my card?", "agent": "card_setup", "intent": "card_arrival"}
+{"text": "I need to find out where the card is that I ordered.", "agent": "card_setup", "intent": "card_arrival"}
+{"text": "Can I add a card back to the app?", "agent": "card_setup", "intent": "card_linking"}
+{"text": "Can I put my found card back into the app on my phone?", "agent": "card_setup", "intent": "card_linking"}
+{"text": "I received my card. How do I link it to the app?", "agent": "card_setup", "intent": "card_linking"}
+{"text": "I was able to find my card. How to I go about putting it into my app?", "agent": "card_setup", "intent": "card_linking"}
+{"text": "What do I need to do to link my new card for my account?", "agent": "card_setup", "intent": "card_linking"}
+{"text": "I received my card, how do I get it to show in the app?", "agent": "card_setup", "intent": "card_linking"}
+{"text": "I found my card, how can I use it again?", "agent": "card_setup", "intent": "card_linking"}
+{"text": "How do I get my card on the app?", "agent": "card_setup", "intent": "card_linking"}
+{"text": "How do I link a new card in the app?", "agent": "card_setup", "intent": "card_linking"}
+{"text": "Can I add a card that I just found (again) to the app?", "agent": "card_setup", "intent": "card_linking"}
+{"text": "I am getting charged fees on some payments.  Please help me understand, where are these fees disclosed?", "agent": "card_payments", "intent": "card_payment_fee_charged"}
+{"text": "I have been charged a fee that I didn't know about. Why have you charged me extra for card payments?", "agent": "card_payments", "intent": "card_payment_fee_charged"}
+{"text": "What is this extra fee that I got when I used my card to pay?", "agent": "card_payments", "intent": "card_payment_fee_charged"}
+{"text": "I paid with my card and ended up being charged a fee.", "agent": "card_payments", "intent": "card_payment_fee_charged"}
+{"text": "Why have I been charged a fee for card payment?", "agent": "card_payments", "intent": "card_payment_fee_charged"}
+{"text": "Why did I get charged a fee for my card payment?", "agent": "card_payments", "intent": "card_payment_fee_charged"}
+{"text": "There was an extra fee when I paid with my card, why was i charged this extra fee?", "agent": "card_payments", "intent": "card_payment_fee_charged"}
+{"text": "Why am I charged an extra fee on my card?", "agent": "card_payments", "intent": "card_payment_fee_charged"}
+{"text": "Is it normal to be charged an extra fee when paying with my card?", "agent": "card_payments", "intent": "card_payment_fee_charged"}
+{"text": "How was I charged extra when I used my card to pay?", "agent": "card_payments", "intent": "card_payment_fee_charged"}
+{"text": "I'm not sure where this charge came from.", "agent": "card_payments", "intent": "card_payment_not_recognised"}
+{"text": "There seems to be a couple of payments listed in the app I know weren't made by me. Is there a possibility someone has access to my card? Can you find out what's going on?", "agent": "card_payments", "intent": "card_payment_not_recognised"}
+{"text": "I checked the app and there is a payment that I don't recognize.", "agent": "card_payments", "intent": "card_payment_not_recognised"}
+{"text": "I have a confusing payment appear on my statement and I don't recognise it!", "agent": "card_payments", "intent": "card_payment_not_recognised"}
+{"text": "I swear that there are 2 payments on the app that I didn't make.  Could my card me stolen?  Please advise what I should do.", "agent": "card_payments", "intent": "card_payment_not_recognised"}
+{"text": "where is my unknown payment from?", "agent": "card_payments", "intent": "card_payment_not_recognised"}
+{"text": "There is payment showing that I didn't do.", "agent": "card_payments", "intent": "card_payment_not_recognised"}
+{"text": "I have a card payment that I don't recognize. What should I do?", "agent": "card_payments", "intent": "card_payment_not_recognised"}
+{"text": "Hello, I noticed there is a payment from my card to a business that I am not familiar with. I definitely did not make this payment.", "agent": "card_payments", "intent": "card_payment_not_recognised"}
+{"text": "There is an unauthorized payment in my statement.", "agent": "card_payments", "intent": "card_payment_not_recognised"}
+{"text": "When I was traveling abroad, the exchange rate was applied wrong.", "agent": "card_payments", "intent": "card_payment_wrong_exchange_rate"}
+{"text": "I bought something abroad and the exchange rate applied is wrong", "agent": "card_payments", "intent": "card_payment_wrong_exchange_rate"}
+{"text": "I bought something while traveling, and the exchange rate was wrong.", "agent": "card_payments", "intent": "card_payment_wrong_exchange_rate"}
+{"text": "The exchange rate is incorrect for my payment.", "agent": "card_payments", "intent": "card_payment_wrong_exchange_rate"}
+{"text": "I purchased something abroad, and the exchange rate that was applied was wrong.", "agent": "card_payments", "intent": "card_payment_wrong_exchange_rate"}
+{"text": "Why is the exchange rate on my card payment different than I expected?", "agent": "card_payments", "intent": "card_payment_wrong_exchange_rate"}
+{"text": "Why was the wrong rate applied when I bought something in a different currency?", "agent": "card_payments", "intent": "card_payment_wrong_exchange_rate"}
+{"text": "They used the wrong rate when I made a purchase with foreign currency.", "agent": "card_payments", "intent": "card_payment_wrong_exchange_rate"}
+{"text": "My card payment had the wrong exchange rate", "agent": "card_payments", "intent": "card_payment_wrong_exchange_rate"}
+{"text": "I don't think the charges made when I had currency exchanged are right.", "agent": "card_payments", "intent": "card_payment_wrong_exchange_rate"}
+{"text": "Why am I being charged for ATM cash withdrawals? The only reason I use it is because it's been free! Now you expect me to pay for them, and how much is that going to cost me?", "agent": "cash_withdrawals", "intent": "cash_withdrawal_charge"}
+{"text": "Why am I being charged for getting cash?", "agent": "cash_withdrawals", "intent": "cash_withdrawal_charge"}
+{"text": "Why was there a fee on my cash withdrawal?", "agent": "cash_withdrawals", "intent": "cash_withdrawal_charge"}
+{"text": "Hello, I have noticed a problem on my recent withdrawal at the banks atm machine.  I made a transaction and upon receiving my funds from the machine, a fee was assessed to my withdrawal.  Are these types of transactions free of charge?", "agent": "cash_withdrawals", "intent": "cash_withdrawal_charge"}
+{"text": "Can you tell me why I was charged extra when I withdrew money?", "agent": "cash_withdrawals", "intent": "cash_withdrawal_charge"}
+{"text": "I was charged a fee for withdrawing cash.", "agent": "cash_withdrawals", "intent": "cash_withdrawal_charge"}
+{"text": "I got charged fees for withdrawing cash!", "agent": "cash_withdrawals", "intent": "cash_withdrawal_charge"}
+{"text": "Is the fee with my cash withdrawal a mistake?", "agent": "cash_withdrawals", "intent": "cash_withdrawal_charge"}
+{"text": "Today I noticed a charge for an ATM withdrawal on my account. Can you please fix this? It's supposed to be no charge.", "agent": "cash_withdrawals", "intent": "cash_withdrawal_charge"}
+{"text": "I used my card to get cash then I was charged a fee that I shouldn't have been charged.", "agent": "cash_withdrawals", "intent": "cash_withdrawal_charge"}
+{"text": "Somebody made a withdrawal from my account for 500. I have my card so how can this be? Does somebody have a duplicate card or something? Help please.", "agent": "cash_withdrawals", "intent": "cash_withdrawal_not_recognised"}
+{"text": "Money was taken out without my consent,", "agent": "cash_withdrawals", "intent": "cash_withdrawal_not_recognised"}
+{"text": "There is a cash withdrawal on my statement that I don't recognize", "agent": "cash_withdrawals", "intent": "cash_withdrawal_not_recognised"}
+{"text": "My identity has been stolen. I still have my physical card but there are charges I didn't make on my account. How do I cancel this card or dispute the charges?", "agent": "cash_withdrawals", "intent": "cash_withdrawal_not_recognised"}
+{"text": "I hope you can help me. My account has been compromised from a different town that I haven't been to. Can you please place a hold on my account until I can make it to the bank?", "agent": "cash_withdrawals", "intent": "cash_withdrawal_not_recognised"}
+{"text": "I was trying to use my card and it was declined, when I tried to find out what happened I found cash withdraw for $500 that I didn't do.  Can you please help figure this out?", "agent": "cash_withdrawals", "intent": "cash_withdrawal_not_recognised"}
+{"text": "What do I do when a charge has been made that I did not make?", "agent": "cash_withdrawals", "intent": "cash_withdrawal_not_recognised"}
+{"text": "There's an unauthorized cash withdraw", "agent": "cash_withdrawals", "intent": "cash_withdrawal_not_recognised"}
+{"text": "Someone has a copy of my card. I have my card with me, but someone just made a 500\u00a3 cash withdrawal. Help me.", "agent": "cash_withdrawals", "intent": "cash_withdrawal_not_recognised"}
+{"text": "Some cash I didn't get shows in my app", "agent": "cash_withdrawals", "intent": "cash_withdrawal_not_recognised"}
+{"text": "How do I change my card PIN?", "agent": "card_setup", "intent": "change_pin"}
+{"text": "Can I change my card PIN?", "agent": "card_setup", "intent": "change_pin"}
+{"text": "I need to change my card PIN.", "agent": "card_setup", "intent": "change_pin"}
+{"text": "I want to change my PIN - do I need to be in a bank?", "agent": "card_setup", "intent": "change_pin"}
+{"text": "I think my pin has been compromised, what do I do?", "agent": "card_setup", "intent": "change_pin"}
+{"text": "Is there a location where I can change my PIN?", "agent": "card_setup", "intent": "change_pin"}
+{"text": "How can I reset my PIN?", "agent": "card_setup", "intent": "change_pin"}
+{"text": "Can I change my PIN at any ATM?", "agent": "card_setup", "intent": "change_pin"}
+{"text": "I am on vacation in Spain and think someone saw my pin when\u2026 Can I change it at a local ATM?", "agent": "card_setup", "intent": "change_pin"}
+{"text": "Please let me know how to change my PIN?", "agent": "card_setup", "intent": "change_pin"}
+{"text": "Can I get a card even though I live in the US", "agent": "currencies", "intent": "country_support"}
+{"text": "What are the countries you have offices in?", "agent": "currencies", "intent": "country_support"}
+{"text": "Any chance of getting the card outside the UK?", "agent": "currencies", "intent": "country_support"}
+{"text": "Can someone in the US have a card?", "agent": "currencies", "intent": "country_support"}
+{"text": "I live in the UK. Can I get a card?", "agent": "currencies", "intent": "country_support"}
+{"text": "Do you offer cards for those in other countries?", "agent": "currencies", "intent": "country_support"}
+{"text": "Is it possible for a person who lives in the US to get a card?", "agent": "currencies", "intent": "country_support"}
+{"text": "What countries are you supporting?", "agent": "currencies", "intent": "country_support"}
+{"text": "Are cards issued to people living in the US?", "agent": "currencies", "intent": "country_support"}
+{"text": "What countries can I use the card in?", "agent": "currencies", "intent": "country_support"}
+{"text": "You have declined my  payment.", "agent": "card_payments", "intent": "declined_card_payment"}
+{"text": "Why wasn't my card payment accepted?", "agent": "card_payments", "intent": "declined_card_payment"}
+{"text": "I could not use my card in a store.", "agent": "card_payments", "intent": "declined_card_payment"}
+{"text": "I tried to make a purchase in the store but my card was declined.", "agent": "card_payments", "intent": "declined_card_payment"}
+{"text": "my payment was rejected", "agent": "card_payments", "intent": "declined_card_payment"}
+{"text": "May monthly payment to Apple has been declined but I don't know why, they are going to re-try the payment and it must go through, can you tell me what is going on please?", "agent": "card_payments", "intent": "declined_card_payment"}
+{"text": "I was just shopping and my payment was declined in a store!  It was very embarrassing, what is going on and when will it be fixed?", "agent": "card_payments", "intent": "declined_card_payment"}
+{"text": "I tried to used my card in a shop and the transaction was declined.", "agent": "card_payments", "intent": "declined_card_payment"}
+{"text": "Explain why my card payment wouldn't go through.", "agent": "card_payments", "intent": "declined_card_payment"}
+{"text": "Why has my payment been declined? I paid by card.", "agent": "card_payments", "intent": "declined_card_payment"}
+{"text": "I'm trying to take money from my account but its not letting me. Help!", "agent": "cash_withdrawals", "intent": "declined_cash_withdrawal"}
+{"text": "I was declined when I tried to take out cash!", "agent": "cash_withdrawals", "intent": "declined_cash_withdrawal"}
+{"text": "Why are my withdrawals suddenly being declined?", "agent": "cash_withdrawals", "intent": "declined_cash_withdrawal"}
+{"text": "Why did the ATM cancel my transaction", "agent": "cash_withdrawals", "intent": "declined_cash_withdrawal"}
+{"text": "Every ATM I visit is rejecting my card and I don't know why. There should be money on it. Can you check it to see if something is wrong or if I'm doing something wrong?", "agent": "cash_withdrawals", "intent": "declined_cash_withdrawal"}
+{"text": "ATM withdrawal not working.", "agent": "cash_withdrawals", "intent": "declined_cash_withdrawal"}
+{"text": "Is there a reason why my card was declined when I attempted to withdraw money?", "agent": "cash_withdrawals", "intent": "declined_cash_withdrawal"}
+{"text": "My card wont work at an ATM", "agent": "cash_withdrawals", "intent": "declined_cash_withdrawal"}
+{"text": "I tried to get cash but it was declined!", "agent": "cash_withdrawals", "intent": "declined_cash_withdrawal"}
+{"text": "The ATM keeps declining my Transaction . I tried two different ATMs already Would you please check if everything is okay with my account?", "agent": "cash_withdrawals", "intent": "declined_cash_withdrawal"}
+{"text": "I'm trying to move money from my account to elsewhere, but it's giving me an error message.", "agent": "transfers", "intent": "declined_transfer"}
+{"text": "Why do you keep declining my transfers? it's always been working really well so far but when I tried to buy something just now the card got declined, I tried couple of times already  but same thing is happening.", "agent": "transfers", "intent": "declined_transfer"}
+{"text": "I have a transfer that was declined.", "agent": "transfers", "intent": "declined_transfer"}
+{"text": "I tried to buy something online yesterday and got a message saying declined. I tried again today and got the same message. What's the problem?", "agent": "transfers", "intent": "declined_transfer"}
+{"text": "Hello, my transfers are getting failed continuously, in spite of the fact that all the recipient details are correct. Please advise.", "agent": "transfers", "intent": "declined_transfer"}
+{"text": "I have been trying to make a transfer and it won't go through. I have checked all the receipts and its all correct but still won't let me do it.", "agent": "transfers", "intent": "declined_transfer"}
+{"text": "I get a \"decline\" message when doing a transfer", "agent": "transfers", "intent": "declined_transfer"}
+{"text": "I tried to buy something online yesterday and was told declined. I got the same error today after trying again. What is the problem?", "agent": "transfers", "intent": "declined_transfer"}
+{"text": "What does the decline message mean", "agent": "transfers", "intent": "declined_transfer"}
+{"text": "I need to make a transfer but it keeps getting declined I need Help!", "agent": "transfers", "intent": "declined_transfer"}
+{"text": "There is a direct debit set up that I didn't create.", "agent": "card_payments", "intent": "direct_debit_payment_not_recognised"}
+{"text": "There is a direct debit charge on my account that I don't recognize.", "agent": "card_payments", "intent": "direct_debit_payment_not_recognised"}
+{"text": "There is a payment I don't recognise!", "agent": "card_payments", "intent": "direct_debit_payment_not_recognised"}
+{"text": "I don't know where a direct debit payment came from", "agent": "card_payments", "intent": "direct_debit_payment_not_recognised"}
+{"text": "I found a direct debit I would like to dispute", "agent": "card_payments", "intent": "direct_debit_payment_not_recognised"}
+{"text": "How do I dispute a direct debit on my account?", "agent": "card_payments", "intent": "direct_debit_payment_not_recognised"}
+{"text": "The app shows Direct Debit payments that I didn't make", "agent": "card_payments", "intent": "direct_debit_payment_not_recognised"}
+{"text": "My accounts been charged a payment for something I didn't make.", "agent": "card_payments", "intent": "direct_debit_payment_not_recognised"}
+{"text": "I know this very late, but I just went through my statements from the last couple months and there's one quite large-ish payment that I definitely haven't made. Is it still possible to dispute it?", "agent": "card_payments", "intent": "direct_debit_payment_not_recognised"}
+{"text": "I don't know what this Direct Debit payment is.", "agent": "card_payments", "intent": "direct_debit_payment_not_recognised"}
+{"text": "how many transactions can go on a disposable card?", "agent": "card_setup", "intent": "disposable_card_limits"}
+{"text": "What can I and can't do with the disposable cards?", "agent": "card_setup", "intent": "disposable_card_limits"}
+{"text": "What is the most amount of disposable cards allowable?", "agent": "card_setup", "intent": "disposable_card_limits"}
+{"text": "What are the disposable card limits?", "agent": "card_setup", "intent": "disposable_card_limits"}
+{"text": "Is there a limit on making disposable cards?", "agent": "card_setup", "intent": "disposable_card_limits"}
+{"text": "What are the rules for using disposable virtual cards?", "agent": "card_setup", "intent": "disposable_card_limits"}
+{"text": "What is the maximum transactions I can use on a disposable card?", "agent": "card_setup", "intent": "disposable_card_limits"}
+{"text": "Why can't I use a disposable card?", "agent": "card_setup", "intent": "disposable_card_limits"}
+{"text": "On my disposable card, is there a transaction limit?", "agent": "card_setup", "intent": "disposable_card_limits"}
+{"text": "What is the max amount of disposable cards I'm allowed.", "agent": "card_setup", "intent": "disposable_card_limits"}
+{"text": "How do I input a new address?", "agent": "account", "intent": "edit_personal_details"}
+{"text": "Is there a way to modify my details?", "agent": "account", "intent": "edit_personal_details"}
+{"text": "I would like to change my name after marriage.", "agent": "account", "intent": "edit_personal_details"}
+{"text": "I moved to a new city and need to change my address", "agent": "account", "intent": "edit_personal_details"}
+{"text": "I got a new address and need to change my information.", "agent": "account", "intent": "edit_personal_details"}
+{"text": "I would like to edit my personal information .", "agent": "account", "intent": "edit_personal_details"}
+{"text": "My details need to be changed, how can I do so?", "agent": "account", "intent": "edit_personal_details"}
+{"text": "Talk me through modifying my details.", "agent": "account", "intent": "edit_personal_details"}
+{"text": "Can you walk me through how I can edit some of my personal information?", "agent": "account", "intent": "edit_personal_details"}
+{"text": "How do I modify my details?", "agent": "account", "intent": "edit_personal_details"}
+{"text": "Do I get any sort of discount on volume for a lot fo currency exchanges?", "agent": "currencies", "intent": "exchange_charge"}
+{"text": "I need to exchange foreign currency will i be charged?", "agent": "currencies", "intent": "exchange_charge"}
+{"text": "What's the fee for exchange of foreign currencies?", "agent": "currencies", "intent": "exchange_charge"}
+{"text": "What is the charge for exchanging currency?", "agent": "currencies", "intent": "exchange_charge"}
+{"text": "What kind of costs are involved for exchanging currency?", "agent": "currencies", "intent": "exchange_charge"}
+{"text": "What are the charges if I exchange foreign currency?", "agent": "currencies", "intent": "exchange_charge"}
+{"text": "I've been to several different countries, can I exchange the cash with a discount for a large transaction?", "agent": "currencies", "intent": "exchange_charge"}
+{"text": "How high is the exchange fee?", "agent": "currencies", "intent": "exchange_charge"}
+{"text": "Will I be charged an extra fee if I need to exchange currency?", "agent": "currencies", "intent": "exchange_charge"}
+{"text": "Does it cost extra to exchange foreign currencies?", "agent": "currencies", "intent": "exchange_charge"}
+{"text": "How can I exchange AUD for GBP?", "agent": "currencies", "intent": "exchange_via_app"}
+{"text": "I am from X but am traveling to Y - how do I get currency for Y?", "agent": "currencies", "intent": "exchange_via_app"}
+{"text": "With this app, will I be able to exchange currency?", "agent": "currencies", "intent": "exchange_via_app"}
+{"text": "Is it possible to exchange currencies using the app?", "agent": "currencies", "intent": "exchange_via_app"}
+{"text": "How to I switch my money for the money used in another country?", "agent": "currencies", "intent": "exchange_via_app"}
+{"text": "Is this app capable of exchanging currencies?", "agent": "currencies", "intent": "exchange_via_app"}
+{"text": "I am trying to exchange AUD for GBP, how do I do that?", "agent": "currencies", "intent": "exchange_via_app"}
+{"text": "Instead of GBP, how do I exchange for AUD?", "agent": "currencies", "intent": "exchange_via_app"}
+{"text": "What different currencies can I get?", "agent": "currencies", "intent": "exchange_via_app"}
+{"text": "What steps do I need to take to exchange currencies?", "agent": "currencies", "intent": "exchange_via_app"}
+{"text": "I see a charge of 1L I do not recognize on my statement", "agent": "card_payments", "intent": "extra_charge_on_statement"}
+{"text": "My statement is showing an extra \u00a31 charge and I am unsure why. Is there an explanation for this?", "agent": "card_payments", "intent": "extra_charge_on_statement"}
+{"text": "Can you tell me why I was charged $1 for a transaction?", "agent": "card_payments", "intent": "extra_charge_on_statement"}
+{"text": "Why has another fee been placed on my statement?", "agent": "card_payments", "intent": "extra_charge_on_statement"}
+{"text": "Have have a small charge on my account from someone I purchased with but I'm not sure what it relates to.", "agent": "card_payments", "intent": "extra_charge_on_statement"}
+{"text": "what was the $1 fee i got", "agent": "card_payments", "intent": "extra_charge_on_statement"}
+{"text": "What is this random charge of one pound doing on my account?", "agent": "card_payments", "intent": "extra_charge_on_statement"}
+{"text": "I still have not received an answer as to why I was charged $1.00 in a transaction?", "agent": "card_payments", "intent": "extra_charge_on_statement"}
+{"text": "There is some odd 1\u00a3 charge that appears as pending on my statement. What's that about? Pretty sure I haven't purchased anything for a pound there.", "agent": "card_payments", "intent": "extra_charge_on_statement"}
+{"text": "Why is there a pending hold on one pound on my statement?", "agent": "card_payments", "intent": "extra_charge_on_statement"}
+{"text": "I tried to do a transfer and it hasn't worked!", "agent": "transfers", "intent": "failed_transfer"}
+{"text": "Why does it say my transfer failed?", "agent": "transfers", "intent": "failed_transfer"}
+{"text": "I couldnt transfer money from my account.", "agent": "transfers", "intent": "failed_transfer"}
+{"text": "Why can't my transfer complete?", "agent": "transfers", "intent": "failed_transfer"}
+{"text": "I'm getting an error when trying to make a payment. I want to purchase a flat but my mortgage payment needs to go through. Can you help me?", "agent": "transfers", "intent": "failed_transfer"}
+{"text": "Transfer has failed.", "agent": "transfers", "intent": "failed_transfer"}
+{"text": "What are the reasons that my mortgage payment won't go through? I'm getting an error and don't know how to correct to get this transfer to go through.", "agent": "transfers", "intent": "failed_transfer"}
+{"text": "My transfer failed", "agent": "transfers", "intent": "failed_transfer"}
+{"text": "The transfer keeps failing , I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, Would you please check the issue?", "agent": "transfers", "intent": "failed_transfer"}
+{"text": "What could possibly be the cause of my failed transfer?", "agent": "transfers", "intent": "failed_transfer"}
+{"text": "Do you hold money and if so, what currencies do you accept?", "agent": "currencies", "intent": "fiat_currency_support"}
+{"text": "Do you deal with EUR?", "agent": "currencies", "intent": "fiat_currency_support"}
+{"text": "Which fiat currencies are supported for holding and exchanging?", "agent": "currencies", "intent": "fiat_currency_support"}
+{"text": "Are all fiat currencies supported?", "agent": "currencies", "intent": "fiat_currency_support"}
+{"text": "Can my account have different types of currency in it.", "agent": "currencies", "intent": "fiat_currency_support"}
+{"text": "Are you okay with exchanges to EUR?", "agent": "currencies", "intent": "fiat_currency_support"}
+{"text": "Do you have a problem with EUR exchanges?", "agent": "currencies", "intent": "fiat_currency_support"}
+{"text": "What kind of money can I hold?", "agent": "currencies", "intent": "fiat_currency_support"}
+{"text": "Do you support fiat currencies?", "agent": "currencies", "intent": "fiat_currency_support"}
+{"text": "What country's money can I hold currency in?", "agent": "currencies", "intent": "fiat_currency_support"}
+{"text": "Can my daughter also have a card issued in her name, but linked to my account?", "agent": "card_setup", "intent": "getting_spare_card"}
+{"text": "I am interested in giving a second card to my daughter, how can I make this happen?", "agent": "card_setup", "intent": "getting_spare_card"}
+{"text": "I'd like to have extra cards. Will I have to pay for that?", "agent": "card_setup", "intent": "getting_spare_card"}
+{"text": "Is there a fee for sending additional cards?", "agent": "card_setup", "intent": "getting_spare_card"}
+{"text": "How much does it cost for additional cards?", "agent": "card_setup", "intent": "getting_spare_card"}
+{"text": "Will it cost me to get a second card?", "agent": "card_setup", "intent": "getting_spare_card"}
+{"text": "I have left my card at my parents house. Can you send me a spare one please to use in the meantime?", "agent": "card_setup", "intent": "getting_spare_card"}
+{"text": "I'd like to order another card", "agent": "card_setup", "intent": "getting_spare_card"}
+{"text": "Will I be charged if I add more cards to the account?", "agent": "card_setup", "intent": "getting_spare_card"}
+{"text": "Are extra charges added for sending out additional cards?", "agent": "card_setup", "intent": "getting_spare_card"}
+{"text": "If I lost my phone, how can I stop someone from accessing my account through the app?", "agent": "account", "intent": "lost_or_stolen_phone"}
+{"text": "I can't find my phone; what can I do to prevent someone from accessing my account on it?", "agent": "account", "intent": "lost_or_stolen_phone"}
+{"text": "I lost my phone. Can I use my card without the app?", "agent": "account", "intent": "lost_or_stolen_phone"}
+{"text": "Hi, I lost my phone yesterday, what can I do to stop someone using my account on it?", "agent": "account", "intent": "lost_or_stolen_phone"}
+{"text": "left my phone at hotel, cant use app", "agent": "account", "intent": "lost_or_stolen_phone"}
+{"text": "My phone was stolen, help!", "agent": "account", "intent": "lost_or_stolen_phone"}
+{"text": "hello I have lost my phone and I'm worried someone's going to steal money from me", "agent": "account", "intent": "lost_or_stolen_phone"}
+{"text": "I lost my phone, what should I do?", "agent": "account", "intent": "lost_or_stolen_phone"}
+{"text": "What do I do if my smart phone was stolen?", "agent": "account", "intent": "lost_or_stolen_phone"}
+{"text": "my phone has been stolen by someone", "agent": "account", "intent": "lost_or_stolen_phone"}
+{"text": "What is the process for getting an actual physical card?", "agent": "card_setup", "intent": "order_physical_card"}
+{"text": "How to receive the actual card", "agent": "card_setup", "intent": "order_physical_card"}
+{"text": "I need to order a new card.", "agent": "card_setup", "intent": "order_physical_card"}
+{"text": "Is it possible to order a card?", "agent": "card_setup", "intent": "order_physical_card"}
+{"text": "Do I get an actual card?", "agent": "card_setup", "intent": "order_physical_card"}
+{"text": "Is it possible to get a physical card?", "agent": "card_setup", "intent": "order_physical_card"}
+{"text": "I'm interested in getting a card. How does one go about doing that?", "agent": "card_setup", "intent": "order_physical_card"}
+{"text": "I would like a card please.", "agent": "card_setup", "intent": "order_physical_card"}
+{"text": "I need to get hold of a physical card?", "agent": "card_setup", "intent": "order_physical_card"}
+{"text": "Can you tell me exactly what fees I will expect to see in regards to your cards?", "agent": "card_setup", "intent": "order_physical_card"}
+{"text": "The payment on my card shows as pending.", "agent": "card_payments", "intent": "pending_card_payment"}
+{"text": "A payment is pending", "agent": "card_payments", "intent": "pending_card_payment"}
+{"text": "There is a single payment on my card which shows as pending.", "agent": "card_payments", "intent": "pending_card_payment"}
+{"text": "There is a payment showing as pending and hasn't posted for a few days.  When will it post?", "agent": "card_payments", "intent": "pending_card_payment"}
+{"text": "Is there a reason my payment is still pending?", "agent": "card_payments", "intent": "pending_card_payment"}
+{"text": "Why is my card payment still listed as pending?", "agent": "card_payments", "intent": "pending_card_payment"}
+{"text": "Why is my purchase showing as pending?", "agent": "card_payments", "intent": "pending_card_payment"}
+{"text": "why do I have a pending payment?", "agent": "card_payments", "intent": "pending_card_payment"}
+{"text": "I put in a payment a while ago and it has still not cleared and is showing up as \"pending\", how long does it take to clear?", "agent": "card_payments", "intent": "pending_card_payment"}
+{"text": "Is there something wrong with my card payment? It's been pending a really, really long time.", "agent": "card_payments", "intent": "pending_card_payment"}
+{"text": "I tried to get cash at some ATM in the city centre earlier but the machine declined my card. I've seen it still shows up as pending in my account. Please cancel it immediately as I definitely have not received that money!", "agent": "cash_withdrawals", "intent": "pending_cash_withdrawal"}
+{"text": "How long until I see a cash withdrawal?", "agent": "cash_withdrawals", "intent": "pending_cash_withdrawal"}
+{"text": "I went to an ATM to get cash, but the app says the withdrawal is still pending. How is that possible when I already have the cash with me?", "agent": "cash_withdrawals", "intent": "pending_cash_withdrawal"}
+{"text": "How are cash withdrawals pending?", "agent": "cash_withdrawals", "intent": "pending_cash_withdrawal"}
+{"text": "My ATM withdrawal is taking forever", "agent": "cash_withdrawals", "intent": "pending_cash_withdrawal"}
+{"text": "how long will my cash withdrawal be pending for?", "agent": "cash_withdrawals", "intent": "pending_cash_withdrawal"}
+{"text": "I noticed on my online statement that an ATM withdrawal I made early is still pending.  Is this accurate?", "agent": "cash_withdrawals", "intent": "pending_cash_withdrawal"}
+{"text": "Hello. I have a transaction in my account listed as pending. I tried to use an ATM at the city centre, but the machine declined my card, and I did not receive the money. Why is the transaction still pending if I did not receive the money.", "agent": "cash_withdrawals", "intent": "pending_cash_withdrawal"}
+{"text": "Why would a cash withdrawal be pending?", "agent": "cash_withdrawals", "intent": "pending_cash_withdrawal"}
+{"text": "When will my cash withdrawal show/", "agent": "cash_withdrawals", "intent": "pending_cash_withdrawal"}
+{"text": "Please sort your top up! My top up has been pending for an hour already. Can you please make it go through as soon as possible. I really need the money.", "agent": "top_ups", "intent": "pending_top_up"}
+{"text": "I tried to top up, but the funds show up as pending. I thought it was instant?", "agent": "top_ups", "intent": "pending_top_up"}
+{"text": "I'm not certain my top-up went through yet.", "agent": "top_ups", "intent": "pending_top_up"}
+{"text": "Where to check top ups pending?", "agent": "top_ups", "intent": "pending_top_up"}
+{"text": "How long does it take for a top up to be approved?", "agent": "top_ups", "intent": "pending_top_up"}
+{"text": "Should my top up still be pending?", "agent": "top_ups", "intent": "pending_top_up"}
+{"text": "I attempted to top up my account but it's been frozen in a pending state for well over an hour now! Is this normal? I'm a new customer and this is my first time doing this. I assumed it would be done quicker than this.", "agent": "top_ups", "intent": "pending_top_up"}
+{"text": "Why can't I see my funds after I topped up?", "agent": "top_ups", "intent": "pending_top_up"}
+{"text": "My top-up hasn't happened yet.", "agent": "top_ups", "intent": "pending_top_up"}
+{"text": "I'm still waiting for the top-up!", "agent": "top_ups", "intent": "pending_top_up"}
+{"text": "My money transfer hasn't appeared yet.", "agent": "transfers", "intent": "pending_transfer"}
+{"text": "Transfers can take up to one day to process before departing for the beneficiary accounts. Please confirm that you've entered your account details correctly. SEPA transfers can take up to two working days, while SWIFT transfers can take up to five working days.", "agent": "transfers", "intent": "pending_transfer"}
+{"text": "I made a transfer recently but it has not changed on my dashboard.", "agent": "transfers", "intent": "pending_transfer"}
+{"text": "I am still waiting for a transfer to show up", "agent": "transfers", "intent": "pending_transfer"}
+{"text": "Hello, I went ahead and checked my account details to be sure, and they are definitely correct.  I've had a transfer pending for a while, and I can't understand why it hasn't gone through yet.", "agent": "transfers", "intent": "pending_transfer"}
+{"text": "Will my transfer be done soon?", "agent": "transfers", "intent": "pending_transfer"}
+{"text": "My transfer still says pending", "agent": "transfers", "intent": "pending_transfer"}
+{"text": "Why is the transfer showing pending?", "agent": "transfers", "intent": "pending_transfer"}
+{"text": "A transfer to my account shows as still pending and I wanted to know how long it is suppose to take to clear.", "agent": "transfers", "intent": "pending_transfer"}
+{"text": "I wanted to know why there is a transfer of mine pending.", "agent": "transfers", "intent": "pending_transfer"}
+{"text": "Hello, I recently ordered an item and I need help with cancelling and processing a refund as soon as possible. It's very important that I get my refund quickly.", "agent": "refunds", "intent": "request_refund"}
+{"text": "I want a refund on the things i bought", "agent": "refunds", "intent": "request_refund"}
+{"text": "Can you help me process a refund?", "agent": "refunds", "intent": "request_refund"}
+{"text": "i bought the wrong size and would like a refund", "agent": "refunds", "intent": "request_refund"}
+{"text": "I would like it if I could get an item refunded", "agent": "refunds", "intent": "request_refund"}
+{"text": "I would like my money back for an item I purchased", "agent": "refunds", "intent": "request_refund"}
+{"text": "How can i get a refund for something i just bought?", "agent": "refunds", "intent": "request_refund"}
+{"text": "How do I get my refund back?", "agent": "refunds", "intent": "request_refund"}
+{"text": "I purchased this item and would like a refund", "agent": "refunds", "intent": "request_refund"}
+{"text": "I made a purchase and would like to get a refund for what I bought can you have the money put back in my account?", "agent": "refunds", "intent": "request_refund"}
+{"text": "I just checked and my payment was cancelled, why?", "agent": "card_payments", "intent": "reverted_card_payment?"}
+{"text": "My payment was put back, I think.", "agent": "card_payments", "intent": "reverted_card_payment?"}
+{"text": "How do I fix a payment that was reverted", "agent": "card_payments", "intent": "reverted_card_payment?"}
+{"text": "I bought something and received it, but the payment went back to my account. Is the seller okay?", "agent": "card_payments", "intent": "reverted_card_payment?"}
+{"text": "Hello,  I noticed the money for an item I purchased online and have already received has been returned to my checking account. Was there an issue with the merchant accepting my payment? Or, possibly, with the bank sending it?", "agent": "card_payments", "intent": "reverted_card_payment?"}
+{"text": "Seems like my card payment has been cancelled", "agent": "card_payments", "intent": "reverted_card_payment?"}
+{"text": "Why has my card payment been reversed?", "agent": "card_payments", "intent": "reverted_card_payment?"}
+{"text": "I had a payment reverted and would like to figure out why.", "agent": "card_payments", "intent": "reverted_card_payment?"}
+{"text": "I wanted to purchase something online but the payment was returned back to me. This has been going on for a couple of weeks. Please tell me what is going on here?", "agent": "card_payments", "intent": "reverted_card_payment?"}
+{"text": "I believe my card payment has reverted", "agent": "card_payments", "intent": "reverted_card_payment?"}
+{"text": "What cards and currencies can I use to top up my account?", "agent": "top_ups", "intent": "supported_cards_and_currencies"}
+{"text": "If I want to add funds to the account using American Express, how do I do that?", "agent": "top_ups", "intent": "supported_cards_and_currencies"}
+{"text": "If I top up by card, what options do I have re: currency and card type?", "agent": "top_ups", "intent": "supported_cards_and_currencies"}
+{"text": "What currencies do you accept for adding money?", "agent": "top_ups", "intent": "supported_cards_and_currencies"}
+{"text": "Can I top off with a debit card?", "agent": "top_ups", "intent": "supported_cards_and_currencies"}
+{"text": "How can I top up my card with another card?", "agent": "top_ups", "intent": "supported_cards_and_currencies"}
+{"text": "Can you tell me what cards and currencies you support?", "agent": "top_ups", "intent": "supported_cards_and_currencies"}
+{"text": "What cards do you support", "agent": "top_ups", "intent": "supported_cards_and_currencies"}
+{"text": "What currency can I use to pay for a top up?", "agent": "top_ups", "intent": "supported_cards_and_currencies"}
+{"text": "what cards can i use to add money to my account", "agent": "top_ups", "intent": "supported_cards_and_currencies"}
+{"text": "I urgently need to top-up my card but its getting declined. Please help me in this or advise with other options if any.", "agent": "top_ups", "intent": "top_up_failed"}
+{"text": "Why is my card being declined when I try to do a top-up? How can this be immediately resolved?", "agent": "top_ups", "intent": "top_up_failed"}
+{"text": "My money I added isn't on my card.", "agent": "top_ups", "intent": "top_up_failed"}
+{"text": "I got my card a few days ago but am unable to top up. I'm thinking about closing my account because of this. What is going on?", "agent": "top_ups", "intent": "top_up_failed"}
+{"text": "I tried to top up my account and it didn't work", "agent": "top_ups", "intent": "top_up_failed"}
+{"text": "I tried to top up with my card but it's not working. I had just done this a couple days previously and it worked. Can you tell me what's going on here please?", "agent": "top_ups", "intent": "top_up_failed"}
+{"text": "My top-up didn't work.", "agent": "top_ups", "intent": "top_up_failed"}
+{"text": "My top up is giving me problems. What is wrong with it?", "agent": "top_ups", "intent": "top_up_failed"}
+{"text": "My top-up was rejected", "agent": "top_ups", "intent": "top_up_failed"}
+{"text": "My top up doesn't work", "agent": "top_ups", "intent": "top_up_failed"}
+{"text": "I was checking my statement and my top-up has been reverted", "agent": "top_ups", "intent": "top_up_reverted"}
+{"text": "What reasons could cause my top up to be reverted", "agent": "top_ups", "intent": "top_up_reverted"}
+{"text": "Reverted top up", "agent": "top_ups", "intent": "top_up_reverted"}
+{"text": "What happened to the money that I deposited?", "agent": "top_ups", "intent": "top_up_reverted"}
+{"text": "I think my top up was reversed.", "agent": "top_ups", "intent": "top_up_reverted"}
+{"text": "I thought crypto top up with something you offer. This is not working. The money has been deducted from my account. Can you find out what's going on?", "agent": "top_ups", "intent": "top_up_reverted"}
+{"text": "I need some help, I thought you guys accepted crypto top ups?? It won't seem to let me do it. I put money in my account and now it's gone and I didn't spend it. Where did it go??", "agent": "top_ups", "intent": "top_up_reverted"}
+{"text": "The app reverted after I topped-up", "agent": "top_ups", "intent": "top_up_reverted"}
+{"text": "My money is nowhere to be found? I talked up earlier and seen it. Now it has vanished. What is going on?", "agent": "top_ups", "intent": "top_up_reverted"}
+{"text": "When I top-up, the app reverts it.", "agent": "top_ups", "intent": "top_up_reverted"}
+{"text": "How do a reverse a duplicated charge?", "agent": "card_payments", "intent": "transaction_charged_twice"}
+{"text": "Why am I getting double charged for multiple transactions?", "agent": "card_payments", "intent": "transaction_charged_twice"}
+{"text": "Looking at my statement I see that I was double charged for a payment I made.", "agent": "card_payments", "intent": "transaction_charged_twice"}
+{"text": "I made a payment and it is showing up twice", "agent": "card_payments", "intent": "transaction_charged_twice"}
+{"text": "Is there a reason to why I was charged twice for a transaction?", "agent": "card_payments", "intent": "transaction_charged_twice"}
+{"text": "I got charged twice", "agent": "card_payments", "intent": "transaction_charged_twice"}
+{"text": "I'm really concerned because I only made one transaction, but it's appearing multiple times.", "agent": "card_payments", "intent": "transaction_charged_twice"}
+{"text": "Duplicate transactions appear on my account", "agent": "card_payments", "intent": "transaction_charged_twice"}
+{"text": "I think I was charged twice, please help!", "agent": "card_payments", "intent": "transaction_charged_twice"}
+{"text": "I received duplicate charges.", "agent": "card_payments", "intent": "transaction_charged_twice"}
+{"text": "Can you please tell me why I was charged an extra fee on my transfer?", "agent": "transfers", "intent": "transfer_fee_charged"}
+{"text": "I tried to transfer money to a receiver and they didn't get the right amount. What is going on and who do I contact to help me?", "agent": "transfers", "intent": "transfer_fee_charged"}
+{"text": "What is this extra fee while I was doing a transfer?", "agent": "transfers", "intent": "transfer_fee_charged"}
+{"text": "Could you inform me as to why I have been charged a higher fee for doing banking abroad.", "agent": "transfers", "intent": "transfer_fee_charged"}
+{"text": "Why am I being charged for transferring money?", "agent": "transfers", "intent": "transfer_fee_charged"}
+{"text": "This transfer incurred a fee that I don't think is right.", "agent": "transfers", "intent": "transfer_fee_charged"}
+{"text": "I transferred money, why was charged for an extra fee?", "agent": "transfers", "intent": "transfer_fee_charged"}
+{"text": "why was i charged a fee to transfer", "agent": "transfers", "intent": "transfer_fee_charged"}
+{"text": "I was charged a transfer fee, why is that?", "agent": "transfers", "intent": "transfer_fee_charged"}
+{"text": "who charged my card", "agent": "transfers", "intent": "transfer_fee_charged"}
+{"text": "My transaction has not been received. When are you going to process it?", "agent": "transfers", "intent": "transfer_not_received_by_recipient"}
+{"text": "I sent a transfer to a friend that needs it urgently. It has already been 2 hours and still hasn't come through to her. How long does it normally take?", "agent": "transfers", "intent": "transfer_not_received_by_recipient"}
+{"text": "How long should a transfer normally take to process completely? I have a friend that needs it right away, but it's already been 2 hours and she hasn't received it.", "agent": "transfers", "intent": "transfer_not_received_by_recipient"}
+{"text": "How long will my transaction take?", "agent": "transfers", "intent": "transfer_not_received_by_recipient"}
+{"text": "What is the time frame that it usually takes for a transfer to come through? I have a friend needing it immediately but it has yet to come through.", "agent": "transfers", "intent": "transfer_not_received_by_recipient"}
+{"text": "How long does it typically take a transfer to go through?  I sent some money to a friend earlier today, and she really needs it.  It still is a pending transfer, even though I sent it a few hours ago.", "agent": "transfers", "intent": "transfer_not_received_by_recipient"}
+{"text": "I transferred some money to my mom 2 days ago and she has not received it. I double checked the information and it looks right. Can you help me?", "agent": "transfers", "intent": "transfer_not_received_by_recipient"}
+{"text": "wheres my money receipt", "agent": "transfers", "intent": "transfer_not_received_by_recipient"}
+{"text": "Why can't the person I sent the money transfer to see it?", "agent": "transfers", "intent": "transfer_not_received_by_recipient"}
+{"text": "Why is my friend not getting a transaction arrival yet?", "agent": "transfers", "intent": "transfer_not_received_by_recipient"}
+{"text": "I urgently need to transfer something from China. How long can I expect it to take?", "agent": "transfers", "intent": "transfer_timing"}
+{"text": "I need quickly transfer something from China. About how long will it take?", "agent": "transfers", "intent": "transfer_timing"}
+{"text": "There is an urgent transfer I need to make from China.  How long will it take to get it processed?", "agent": "transfers", "intent": "transfer_timing"}
+{"text": "Why hasn't the transfer shown up in my account yet?", "agent": "transfers", "intent": "transfer_timing"}
+{"text": "How long does it take for a transfer to reach my account?", "agent": "transfers", "intent": "transfer_timing"}
+{"text": "How long will it take for the money to reach my account?", "agent": "transfers", "intent": "transfer_timing"}
+{"text": "When does my transfer from the US arrive in my account?", "agent": "transfers", "intent": "transfer_timing"}
+{"text": "When will the money reach my  account?", "agent": "transfers", "intent": "transfer_timing"}
+{"text": "How long is the transfer?", "agent": "transfers", "intent": "transfer_timing"}
+{"text": "What is the timeframe for a transfer in Europe?", "agent": "transfers", "intent": "transfer_timing"}
+{"text": "Do I need to verify my top-up?", "agent": "top_ups", "intent": "verify_top_up"}
+{"text": "What is the verification process used for?", "agent": "top_ups", "intent": "verify_top_up"}
+{"text": "How do i find my top-up card's verification code?", "agent": "top_ups", "intent": "verify_top_up"}
+{"text": "Please verify my top-up card", "agent": "top_ups", "intent": "verify_top_up"}
+{"text": "How do I verify the top-up?", "agent": "top_ups", "intent": "verify_top_up"}
+{"text": "Why is it necessary to verify the top up?", "agent": "top_ups", "intent": "verify_top_up"}
+{"text": "Where can i find my top-up verification code?", "agent": "top_ups", "intent": "verify_top_up"}
+{"text": "What's the deal with verifying the top-up?", "agent": "top_ups", "intent": "verify_top_up"}
+{"text": "The top-up card is verified how?", "agent": "top_ups", "intent": "verify_top_up"}
+{"text": "Where is the top-up card verification code?", "agent": "top_ups", "intent": "verify_top_up"}
+{"text": "Can you issue both a Visa and a Mastercard to me?", "agent": "card_setup", "intent": "visa_or_mastercard"}
+{"text": "I would like to have a Mastercard.", "agent": "card_setup", "intent": "visa_or_mastercard"}
+{"text": "If I can, I would like to get both Mastercard and Visa from you.", "agent": "card_setup", "intent": "visa_or_mastercard"}
+{"text": "My first choice would be Mastercard.", "agent": "card_setup", "intent": "visa_or_mastercard"}
+{"text": "Given a choice, I'd rather have Mastercard.", "agent": "card_setup", "intent": "visa_or_mastercard"}
+{"text": "Can I choose between Mastercard and Visa?", "agent": "card_setup", "intent": "visa_or_mastercard"}
+{"text": "I need a Visa and a Mastercard from you.", "agent": "card_setup", "intent": "visa_or_mastercard"}
+{"text": "I need mastercard as well as visa", "agent": "card_setup", "intent": "visa_or_mastercard"}
+{"text": "I won't be pleased unless I get a Mastercard.", "agent": "card_setup", "intent": "visa_or_mastercard"}
+{"text": "I prefer to get a Mastercard.", "agent": "card_setup", "intent": "visa_or_mastercard"}
+{"text": "Why is my identification required?", "agent": "account", "intent": "why_verify_identity"}
+{"text": "I would like to know why so much identity information is required?", "agent": "account", "intent": "why_verify_identity"}
+{"text": "Why is verifaction required for my Identity?", "agent": "account", "intent": "why_verify_identity"}
+{"text": "My ID verification hasn't gone through yet, but can I use my account anyway?", "agent": "account", "intent": "why_verify_identity"}
+{"text": "Should I complete my security verification before I can use my account?", "agent": "account", "intent": "why_verify_identity"}
+{"text": "Can you explain more about why should I verify my identity?", "agent": "account", "intent": "why_verify_identity"}
+{"text": "It's requiring me to verify my identity?", "agent": "account", "intent": "why_verify_identity"}
+{"text": "Am I able to use my account if the identity verification is not complete?", "agent": "account", "intent": "why_verify_identity"}
+{"text": "I don't understand why you want so much of my personal info.", "agent": "account", "intent": "why_verify_identity"}
+{"text": "Why on earth do you need so much personal id info from me?", "agent": "account", "intent": "why_verify_identity"}
+{"text": "Why did I get less from the ATM?", "agent": "cash_withdrawals", "intent": "wrong_amount_of_cash_received"}
+{"text": "how come when i asked for 100 it only gave me 20.00 in the app", "agent": "cash_withdrawals", "intent": "wrong_amount_of_cash_received"}
+{"text": "I am so angry right now!  I went to the ATM and did not get the correct amount of money I chose to withdraw.  How could this happen?  I need my money and want to know how I can get it ASAP!", "agent": "cash_withdrawals", "intent": "wrong_amount_of_cash_received"}
+{"text": "I didn't get the correct amount of money from the ATM machine", "agent": "cash_withdrawals", "intent": "wrong_amount_of_cash_received"}
+{"text": "I was not able to receive the correct amount of cash.", "agent": "cash_withdrawals", "intent": "wrong_amount_of_cash_received"}
+{"text": "The machine gave me the wrong amount of cash.", "agent": "cash_withdrawals", "intent": "wrong_amount_of_cash_received"}
+{"text": "The ATM did not give me as much cash as I requested.", "agent": "cash_withdrawals", "intent": "wrong_amount_of_cash_received"}
+{"text": "Why is my cash request and the amount I received different?", "agent": "cash_withdrawals", "intent": "wrong_amount_of_cash_received"}
+{"text": "I made an ATM withdraw it didn't give me the amount I asked for but is showing a withdraw for that amount.", "agent": "cash_withdrawals", "intent": "wrong_amount_of_cash_received"}
+{"text": "Why didn't I receive all the cash I requested?", "agent": "cash_withdrawals", "intent": "wrong_amount_of_cash_received"}
+{"text": "I was given the wrong exchange rate when getting cash", "agent": "cash_withdrawals", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"text": "I tried withdrawing money in another country and the exchange rate was wrong.", "agent": "cash_withdrawals", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"text": "Why was my cash withdrawal given the wrong exchange rate?", "agent": "cash_withdrawals", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"text": "I believe I got a wrong exchange rate when I got cash.", "agent": "cash_withdrawals", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"text": "I have a question about ATM transactions. Can I take money out of an ATM when I'm traveling abroad? And, can I get the money in my home currancy?", "agent": "cash_withdrawals", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"text": "The wrong exchange rate was used for my cash withdrawal", "agent": "cash_withdrawals", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"text": "I think the bank made a mistake on the exchange rates", "agent": "cash_withdrawals", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"text": "I think that the exchange rate for the withdrawal of my cash is not right.", "agent": "cash_withdrawals", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"text": "the exchange rate for my withdrawal is wrong", "agent": "cash_withdrawals", "intent": "wrong_exchange_rate_for_cash_withdrawal"}
+{"text": "Please tell me how the exchange rate is determined. I was expecting more money for the transaction.", "agent": "cash_withdrawals", "intent": "wrong_exchange_rate_for_cash_withdrawal"}

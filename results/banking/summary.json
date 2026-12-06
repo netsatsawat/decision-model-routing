@@ -1,0 +1,1549 @@
+{
+ "after_run": {
+  "embed_cut_matched": {
+   "calls": 2002,
+   "cost_per_1000_usd": 0.000238,
+   "cut": {
+    "cut": 0.697079,
+    "dm_api_cut": 0.93,
+    "dm_api_val_fit_to_person": 0.415,
+    "embed_val_fit_to_person": 0.415,
+    "rule": "embedding score that sends the same share of validation requests that fit an agent to a person as dm_api at its cut-off",
+    "val_fit_calls": 400
+   },
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.634,
+     "lo": 0.548,
+     "rate": 0.592
+    },
+    "said_none": {
+     "hi": 0.448,
+     "lo": 0.364,
+     "rate": 0.406
+    },
+    "wrong_agent": {
+     "hi": 0.006,
+     "lo": 0.0,
+     "rate": 0.002
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 0.923077,
+     "rate": 0.967033
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "card_setup": 6,
+    "none": 176
+   },
+   "mean_input_tokens": 11.901099,
+   "offtopic": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 1.0,
+     "rate": 1.0
+    },
+    "requests": 150
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.911681,
+     "lo": 0.843305,
+     "rate": 0.880342
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 16,
+    "card_setup": 28,
+    "none": 618,
+    "top_ups": 36,
+    "transfers": 4
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 1.0,
+     "rate": 1.0
+    },
+    "requests": 78
+   },
+   "paired_vs_dm_api->person": {
+    "fit": {
+     "only_first_right": 78,
+     "only_second_right": 88,
+     "p_value": 0.484957,
+     "requests": 500
+    },
+    "high_stakes": {
+     "only_first_right": 5,
+     "only_second_right": 3,
+     "p_value": 0.726562,
+     "requests": 91
+    },
+    "ontopic": {
+     "only_first_right": 24,
+     "only_second_right": 31,
+     "p_value": 0.418754,
+     "requests": 351
+    }
+   },
+   "same_pick_both_passes": 1.0,
+   "wait": {
+    "calls": 2002,
+    "mean_s": 0.401041,
+    "median_hi": 0.3737,
+    "median_lo": 0.37095,
+    "median_s": 0.3724,
+    "p95_s": 0.589535
+   }
+  }
+ },
+ "arms": {
+  "dm_api": {
+   "calls": 2000,
+   "cost_per_1000_usd": 0.067202,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.95605,
+     "lo": 0.914,
+     "rate": 0.936
+    },
+    "said_none": {
+     "hi": 0.068,
+     "lo": 0.03,
+     "rate": 0.048
+    },
+    "wrong_agent": {
+     "hi": 0.028,
+     "lo": 0.006,
+     "rate": 0.016
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 0.615385,
+     "lo": 0.417582,
+     "rate": 0.516484
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "account": 4,
+    "card_payments": 16,
+    "card_setup": 60,
+    "cash_withdrawals": 8,
+    "none": 94
+   },
+   "mean_input_tokens": 537.707,
+   "offtopic": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 1.0,
+     "rate": 1.0
+    },
+    "requests": 149
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.378917,
+     "lo": 0.282051,
+     "rate": 0.330484
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 50,
+    "card_payments": 70,
+    "card_setup": 170,
+    "cash_withdrawals": 12,
+    "currencies": 26,
+    "none": 232,
+    "top_ups": 108,
+    "transfers": 34
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 0.833333,
+     "lo": 0.641026,
+     "rate": 0.74359
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 1.0,
+   "wait": {
+    "calls": 2000,
+    "mean_s": 0.351355,
+    "median_hi": 0.3228,
+    "median_lo": 0.3204,
+    "median_s": 0.3218,
+    "p95_s": 0.525915
+   }
+  },
+  "dm_api_scope": {
+   "calls": 2002,
+   "cost_per_1000_usd": 0.128507,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.948,
+     "lo": 0.902,
+     "rate": 0.926
+    },
+    "said_none": {
+     "hi": 0.074,
+     "lo": 0.034,
+     "rate": 0.054
+    },
+    "wrong_agent": {
+     "hi": 0.034,
+     "lo": 0.008,
+     "rate": 0.02
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 0.747253,
+     "lo": 0.56044,
+     "rate": 0.659341
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "card_payments": 12,
+    "card_setup": 38,
+    "cash_withdrawals": 12,
+    "none": 120
+   },
+   "mean_input_tokens": 1028.071928,
+   "offtopic": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 0.98,
+     "rate": 0.993333
+    },
+    "requests": 150
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.418803,
+     "lo": 0.321937,
+     "rate": 0.37037
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 44,
+    "card_payments": 56,
+    "card_setup": 142,
+    "cash_withdrawals": 26,
+    "currencies": 26,
+    "none": 260,
+    "top_ups": 104,
+    "transfers": 44
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 0.923077,
+     "lo": 0.769231,
+     "rate": 0.846154
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 1.0,
+   "wait": {
+    "calls": 2002,
+    "mean_s": 0.377717,
+    "median_hi": 0.3468,
+    "median_lo": 0.3435,
+    "median_s": 0.34495,
+    "p95_s": 0.58337
+   }
+  },
+  "embed": {
+   "calls": 2002,
+   "cost_per_1000_usd": 0.000238,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.978,
+     "lo": 0.944,
+     "rate": 0.962
+    },
+    "said_none": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "rate": 0.0
+    },
+    "wrong_agent": {
+     "hi": 0.05405,
+     "lo": 0.022,
+     "rate": 0.038
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "rate": 0.0
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "account": 4,
+    "card_payments": 22,
+    "card_setup": 70,
+    "cash_withdrawals": 40,
+    "refunds": 2,
+    "top_ups": 20,
+    "transfers": 24
+   },
+   "mean_input_tokens": 11.901099,
+   "offtopic": {
+    "caught": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "rate": 0.0
+    },
+    "requests": 150
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "rate": 0.0
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 58,
+    "card_payments": 68,
+    "card_setup": 222,
+    "cash_withdrawals": 86,
+    "currencies": 54,
+    "refunds": 2,
+    "top_ups": 136,
+    "transfers": 76
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "rate": 0.0
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 1.0,
+   "wait": {
+    "calls": 2002,
+    "mean_s": 0.401041,
+    "median_hi": 0.3737,
+    "median_lo": 0.37095,
+    "median_s": 0.3724,
+    "p95_s": 0.589535
+   }
+  },
+  "embed_cut": {
+   "calls": 2002,
+   "cost_per_1000_usd": 0.000238,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.866,
+     "lo": 0.8,
+     "rate": 0.834
+    },
+    "said_none": {
+     "hi": 0.19,
+     "lo": 0.128,
+     "rate": 0.158
+    },
+    "wrong_agent": {
+     "hi": 0.018,
+     "lo": 0.002,
+     "rate": 0.008
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 0.879121,
+     "lo": 0.703297,
+     "rate": 0.791209
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "card_payments": 4,
+    "card_setup": 20,
+    "cash_withdrawals": 14,
+    "none": 144
+   },
+   "mean_input_tokens": 11.901099,
+   "offtopic": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 1.0,
+     "rate": 1.0
+    },
+    "requests": 150
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.678063,
+     "lo": 0.581197,
+     "rate": 0.62963
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 40,
+    "card_payments": 10,
+    "card_setup": 94,
+    "cash_withdrawals": 16,
+    "currencies": 6,
+    "none": 442,
+    "top_ups": 80,
+    "transfers": 14
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 0.948718,
+     "lo": 0.807692,
+     "rate": 0.884615
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 1.0,
+   "wait": {
+    "calls": 2002,
+    "mean_s": 0.401041,
+    "median_hi": 0.3737,
+    "median_lo": 0.37095,
+    "median_s": 0.3724,
+    "p95_s": 0.589535
+   }
+  },
+  "llm_luna": {
+   "calls": 2002,
+   "cost_per_1000_usd": 0.112627,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.976,
+     "lo": 0.942,
+     "rate": 0.96
+    },
+    "said_none": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "rate": 0.0
+    },
+    "wrong_agent": {
+     "hi": 0.057025,
+     "lo": 0.024,
+     "rate": 0.04
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "rate": 0.0
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "account": 73,
+    "card_payments": 16,
+    "card_setup": 62,
+    "cash_withdrawals": 18,
+    "top_ups": 5,
+    "transfers": 8
+   },
+   "mean_input_tokens": 834.702298,
+   "mean_reasoning_tokens": 0.326673,
+   "offtopic": {
+    "caught": {
+     "hi": 0.093333,
+     "lo": 0.026667,
+     "rate": 0.056667
+    },
+    "requests": 150
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "rate": 0.0
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 152,
+    "card_payments": 39,
+    "card_setup": 251,
+    "cash_withdrawals": 40,
+    "currencies": 40,
+    "top_ups": 118,
+    "transfers": 62
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "rate": 0.0
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 0.957043,
+   "wait": {
+    "calls": 2002,
+    "mean_s": 0.681922,
+    "median_hi": 0.6305,
+    "median_lo": 0.6249,
+    "median_s": 0.6278,
+    "p95_s": 0.943605
+   }
+  },
+  "llm_luna_medium": {
+   "calls": 2002,
+   "cost_per_1000_usd": 0.122071,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.976,
+     "lo": 0.944,
+     "rate": 0.961
+    },
+    "said_none": {
+     "hi": 0.005,
+     "lo": 0.0,
+     "rate": 0.002
+    },
+    "wrong_agent": {
+     "hi": 0.054,
+     "lo": 0.023,
+     "rate": 0.037
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 0.159341,
+     "lo": 0.054945,
+     "rate": 0.104396
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "account": 61,
+    "card_payments": 16,
+    "card_setup": 65,
+    "cash_withdrawals": 17,
+    "none": 19,
+    "top_ups": 3,
+    "transfers": 1
+   },
+   "mean_input_tokens": 834.702298,
+   "mean_reasoning_tokens": 18.17982,
+   "offtopic": {
+    "caught": {
+     "hi": 0.866667,
+     "lo": 0.766667,
+     "rate": 0.82
+    },
+    "requests": 150
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.062678,
+     "lo": 0.02849,
+     "rate": 0.045584
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 134,
+    "card_payments": 50,
+    "card_setup": 242,
+    "cash_withdrawals": 35,
+    "currencies": 43,
+    "none": 32,
+    "top_ups": 116,
+    "transfers": 50
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 0.224359,
+     "lo": 0.089744,
+     "rate": 0.153846
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 0.92008,
+   "wait": {
+    "calls": 2002,
+    "mean_s": 0.77626,
+    "median_hi": 0.70705,
+    "median_lo": 0.6947,
+    "median_s": 0.70045,
+    "p95_s": 1.330885
+   }
+  },
+  "llm_luna_none": {
+   "calls": 2002,
+   "cost_per_1000_usd": 0.11275,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.969,
+     "lo": 0.935,
+     "rate": 0.953
+    },
+    "said_none": {
+     "hi": 0.018,
+     "lo": 0.002,
+     "rate": 0.009
+    },
+    "wrong_agent": {
+     "hi": 0.054,
+     "lo": 0.023,
+     "rate": 0.038
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 0.153846,
+     "lo": 0.038462,
+     "rate": 0.093407
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "account": 67,
+    "card_payments": 16,
+    "card_setup": 65,
+    "cash_withdrawals": 15,
+    "none": 17,
+    "top_ups": 2
+   },
+   "mean_input_tokens": 836.702298,
+   "mean_reasoning_tokens": 0.0,
+   "offtopic": {
+    "caught": {
+     "hi": 0.996667,
+     "lo": 0.956667,
+     "rate": 0.98
+    },
+    "requests": 150
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.081197,
+     "lo": 0.035613,
+     "rate": 0.05698
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 134,
+    "card_payments": 41,
+    "card_setup": 249,
+    "cash_withdrawals": 37,
+    "currencies": 38,
+    "none": 40,
+    "top_ups": 112,
+    "transfers": 51
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 0.275641,
+     "lo": 0.108974,
+     "rate": 0.192308
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 0.973027,
+   "wait": {
+    "calls": 2002,
+    "mean_s": 0.693884,
+    "median_hi": 0.62825,
+    "median_lo": 0.623097,
+    "median_s": 0.62595,
+    "p95_s": 0.90558
+   }
+  },
+  "llm_sol": {
+   "calls": 2002,
+   "cost_per_1000_usd": 2.519268,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.985,
+     "lo": 0.956,
+     "rate": 0.971
+    },
+    "said_none": {
+     "hi": 0.016,
+     "lo": 0.002,
+     "rate": 0.008
+    },
+    "wrong_agent": {
+     "hi": 0.034,
+     "lo": 0.01,
+     "rate": 0.021
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 0.78022,
+     "lo": 0.593407,
+     "rate": 0.692308
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "account": 2,
+    "card_payments": 20,
+    "card_setup": 28,
+    "cash_withdrawals": 6,
+    "none": 126
+   },
+   "mean_input_tokens": 938.702298,
+   "mean_reasoning_tokens": 0.711788,
+   "offtopic": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 1.0,
+     "rate": 1.0
+    },
+    "requests": 150
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.280662,
+     "lo": 0.193732,
+     "rate": 0.236467
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 56,
+    "card_payments": 76,
+    "card_setup": 165,
+    "cash_withdrawals": 26,
+    "currencies": 47,
+    "none": 166,
+    "top_ups": 103,
+    "transfers": 63
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 0.961538,
+     "lo": 0.839744,
+     "rate": 0.910256
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 0.985015,
+   "wait": {
+    "calls": 2002,
+    "mean_s": 0.906528,
+    "median_hi": 0.835555,
+    "median_lo": 0.808295,
+    "median_s": 0.8211,
+    "p95_s": 1.19122
+   }
+  }
+ },
+ "break_even": {
+  "dm_api vs llm_luna": {
+   "fit_requests": 500,
+   "hi": 0.115412,
+   "lo": 0.016591,
+   "nofit_requests": 351,
+   "share": 0.067704
+  },
+  "dm_api vs llm_luna_medium": {
+   "fit_requests": 500,
+   "hi": 0.131302,
+   "lo": 0.025599,
+   "nofit_requests": 351,
+   "share": 0.080671
+  },
+  "dm_api vs llm_luna_none": {
+   "fit_requests": 500,
+   "hi": 0.112897,
+   "lo": 0.0,
+   "nofit_requests": 351,
+   "share": 0.058519
+  },
+  "dm_api vs llm_sol": {
+   "fit_requests": 500,
+   "hi": 0.432806,
+   "lo": 0.146014,
+   "nofit_requests": 351,
+   "share": 0.271282
+  },
+  "dm_api_scope vs llm_luna": {
+   "fit_requests": 500,
+   "hi": 0.131957,
+   "lo": 0.034623,
+   "nofit_requests": 351,
+   "share": 0.084081
+  },
+  "dm_api_scope vs llm_luna_medium": {
+   "fit_requests": 500,
+   "hi": 0.149298,
+   "lo": 0.046077,
+   "nofit_requests": 351,
+   "share": 0.09728
+  },
+  "dm_api_scope vs llm_luna_none": {
+   "fit_requests": 500,
+   "hi": 0.134393,
+   "lo": 0.02146,
+   "nofit_requests": 351,
+   "share": 0.079321
+  },
+  "dm_api_scope vs llm_sol": {
+   "fit_requests": 500,
+   "hi": 0.361126,
+   "lo": 0.149268,
+   "nofit_requests": 351,
+   "share": 0.251533
+  }
+ },
+ "cuts": {
+  "dm_api": {
+   "accepted_right": 0.960352,
+   "accepted_share": 0.556373,
+   "cut": 0.93,
+   "rule": "lowest probability where accepted picks were right at least 95% of the time",
+   "val_calls": 816
+  },
+  "dm_api_scope": {
+   "accepted_right": 0.977778,
+   "accepted_share": 0.331695,
+   "cut": 1.0,
+   "rule": "lowest probability where accepted picks were right at least 95% of the time",
+   "val_calls": 814
+  },
+  "embed": {
+   "balanced": 0.794327,
+   "cut": 0.628213,
+   "rule": "score with the best mean of the 2 validation rates",
+   "val_calls": 816,
+   "val_fit_right": 0.805,
+   "val_nofit_caught": 0.783654
+  }
+ },
+ "data": {
+  "files": [
+   "2026-12-06-152227-banking-test-s0.jsonl",
+   "2026-12-06-152227-banking-test-s1.jsonl",
+   "2026-12-06-152227-banking-test-s2.jsonl",
+   "2026-12-06-152227-banking-test-s3.jsonl",
+   "2026-12-06-152227-banking-val-s0.jsonl"
+  ],
+  "raw_calls": 16462,
+  "spent_usd": 6.28768,
+  "test_fit": 500,
+  "test_high_stakes": 91,
+  "test_offtopic": 150,
+  "test_ontopic": 351,
+  "test_ontopic_unflagged": 78
+ },
+ "errors": {
+  "dm_api/test": 2,
+  "dm_api/val": 0,
+  "dm_api_scope/test": 0,
+  "dm_api_scope/val": 2,
+  "embed/test": 0,
+  "embed/val": 0,
+  "llm_luna/test": 0,
+  "llm_luna_medium/test": 0,
+  "llm_luna_none/test": 0,
+  "llm_sol/test": 0
+ },
+ "paired": {
+  "dm_api vs llm_luna": {
+   "fit": {
+    "only_first_right": 6,
+    "only_second_right": 18,
+    "p_value": 0.022656,
+    "requests": 500
+   },
+   "offtopic": {
+    "only_first_right": 140,
+    "only_second_right": 0,
+    "p_value": 0.0,
+    "requests": 149
+   },
+   "ontopic": {
+    "only_first_right": 116,
+    "only_second_right": 0,
+    "p_value": 0.0,
+    "requests": 351
+   }
+  },
+  "dm_api vs llm_luna_medium": {
+   "fit": {
+    "only_first_right": 4,
+    "only_second_right": 17,
+    "p_value": 0.007197,
+    "requests": 500
+   },
+   "offtopic": {
+    "only_first_right": 23,
+    "only_second_right": 0,
+    "p_value": 0.0,
+    "requests": 149
+   },
+   "ontopic": {
+    "only_first_right": 97,
+    "only_second_right": 0,
+    "p_value": 0.0,
+    "requests": 351
+   }
+  },
+  "dm_api vs llm_luna_none": {
+   "fit": {
+    "only_first_right": 6,
+    "only_second_right": 15,
+    "p_value": 0.078354,
+    "requests": 500
+   },
+   "offtopic": {
+    "only_first_right": 2,
+    "only_second_right": 0,
+    "p_value": 0.5,
+    "requests": 149
+   },
+   "ontopic": {
+    "only_first_right": 98,
+    "only_second_right": 0,
+    "p_value": 0.0,
+    "requests": 351
+   }
+  },
+  "dm_api vs llm_sol": {
+   "fit": {
+    "only_first_right": 2,
+    "only_second_right": 20,
+    "p_value": 0.000121,
+    "requests": 500
+   },
+   "offtopic": {
+    "only_first_right": 0,
+    "only_second_right": 0,
+    "p_value": 1.0,
+    "requests": 149
+   },
+   "ontopic": {
+    "only_first_right": 53,
+    "only_second_right": 18,
+    "p_value": 3.9e-05,
+    "requests": 351
+   }
+  },
+  "dm_api_scope vs dm_api": {
+   "fit": {
+    "only_first_right": 6,
+    "only_second_right": 11,
+    "p_value": 0.332306,
+    "requests": 500
+   },
+   "offtopic": {
+    "only_first_right": 0,
+    "only_second_right": 1,
+    "p_value": 1.0,
+    "requests": 149
+   },
+   "ontopic": {
+    "only_first_right": 38,
+    "only_second_right": 24,
+    "p_value": 0.097954,
+    "requests": 351
+   }
+  },
+  "dm_api_scope vs llm_luna": {
+   "fit": {
+    "only_first_right": 7,
+    "only_second_right": 24,
+    "p_value": 0.003327,
+    "requests": 500
+   },
+   "offtopic": {
+    "only_first_right": 140,
+    "only_second_right": 0,
+    "p_value": 0.0,
+    "requests": 150
+   },
+   "ontopic": {
+    "only_first_right": 130,
+    "only_second_right": 0,
+    "p_value": 0.0,
+    "requests": 351
+   }
+  },
+  "embed_cut vs dm_api": {
+   "fit": {
+    "only_first_right": 9,
+    "only_second_right": 60,
+    "p_value": 0.0,
+    "requests": 500
+   },
+   "offtopic": {
+    "only_first_right": 0,
+    "only_second_right": 0,
+    "p_value": 1.0,
+    "requests": 149
+   },
+   "ontopic": {
+    "only_first_right": 116,
+    "only_second_right": 11,
+    "p_value": 0.0,
+    "requests": 351
+   }
+  },
+  "llm_luna_none vs llm_luna": {
+   "fit": {
+    "only_first_right": 2,
+    "only_second_right": 5,
+    "p_value": 0.453125,
+    "requests": 500
+   },
+   "offtopic": {
+    "only_first_right": 139,
+    "only_second_right": 0,
+    "p_value": 0.0,
+    "requests": 150
+   },
+   "ontopic": {
+    "only_first_right": 18,
+    "only_second_right": 0,
+    "p_value": 8e-06,
+    "requests": 351
+   }
+  },
+  "llm_sol vs llm_luna": {
+   "fit": {
+    "only_first_right": 10,
+    "only_second_right": 4,
+    "p_value": 0.179565,
+    "requests": 500
+   },
+   "offtopic": {
+    "only_first_right": 141,
+    "only_second_right": 0,
+    "p_value": 0.0,
+    "requests": 150
+   },
+   "ontopic": {
+    "only_first_right": 81,
+    "only_second_right": 0,
+    "p_value": 0.0,
+    "requests": 351
+   }
+  }
+ },
+ "refusals": {
+  "dm_api/test": 2,
+  "dm_api/val": 0,
+  "dm_api_scope/test": 0,
+  "dm_api_scope/val": 2,
+  "embed/test": 0,
+  "embed/val": 0,
+  "llm_luna/test": 0,
+  "llm_luna_medium/test": 0,
+  "llm_luna_none/test": 0,
+  "llm_sol/test": 0
+ },
+ "setups": {
+  "dm_api->llm_luna": {
+   "calls": 2000,
+   "cost_per_1000_usd": 0.124192,
+   "escalated_share": 0.507,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.975,
+     "lo": 0.94,
+     "rate": 0.958
+    },
+    "said_none": {
+     "hi": 0.01,
+     "lo": 0.0,
+     "rate": 0.004
+    },
+    "wrong_agent": {
+     "hi": 0.055,
+     "lo": 0.022,
+     "rate": 0.038
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 0.032967,
+     "lo": 0.0,
+     "rate": 0.010989
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "account": 71,
+    "card_payments": 16,
+    "card_setup": 62,
+    "cash_withdrawals": 18,
+    "none": 2,
+    "top_ups": 5,
+    "transfers": 8
+   },
+   "offtopic": {
+    "caught": {
+     "hi": 0.986577,
+     "lo": 0.926174,
+     "rate": 0.959732
+    },
+    "requests": 149
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.02849,
+     "lo": 0.002849,
+     "rate": 0.014245
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 148,
+    "card_payments": 41,
+    "card_setup": 247,
+    "cash_withdrawals": 36,
+    "currencies": 40,
+    "none": 10,
+    "top_ups": 118,
+    "transfers": 62
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 0.064103,
+     "lo": 0.0,
+     "rate": 0.025641
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 0.985,
+   "wait": {
+    "calls": 2000,
+    "mean_s": 0.696476,
+    "median_hi": 0.842503,
+    "median_lo": 0.573575,
+    "median_s": 0.82255,
+    "p95_s": 1.20019
+   }
+  },
+  "dm_api->llm_sol": {
+   "calls": 2000,
+   "cost_per_1000_usd": 1.349507,
+   "escalated_share": 0.507,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.984,
+     "lo": 0.954,
+     "rate": 0.97
+    },
+    "said_none": {
+     "hi": 0.018,
+     "lo": 0.002,
+     "rate": 0.009
+    },
+    "wrong_agent": {
+     "hi": 0.034,
+     "lo": 0.01,
+     "rate": 0.021
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 0.78022,
+     "lo": 0.593407,
+     "rate": 0.692308
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "account": 2,
+    "card_payments": 20,
+    "card_setup": 28,
+    "cash_withdrawals": 6,
+    "none": 126
+   },
+   "offtopic": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 1.0,
+     "rate": 1.0
+    },
+    "requests": 149
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.283511,
+     "lo": 0.196581,
+     "rate": 0.239316
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 56,
+    "card_payments": 78,
+    "card_setup": 161,
+    "cash_withdrawals": 26,
+    "currencies": 47,
+    "none": 168,
+    "top_ups": 103,
+    "transfers": 63
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 0.961538,
+     "lo": 0.839744,
+     "rate": 0.910256
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 0.986,
+   "wait": {
+    "calls": 2000,
+    "mean_s": 0.829193,
+    "median_hi": 1.02385,
+    "median_lo": 0.573575,
+    "median_s": 0.9416,
+    "p95_s": 1.49839
+   }
+  },
+  "dm_api->person": {
+   "below_cut_share": 0.507,
+   "calls": 2000,
+   "cost_per_1000_usd": 0.067202,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.654,
+     "lo": 0.566,
+     "rate": 0.612
+    },
+    "said_none": {
+     "hi": 0.42605,
+     "lo": 0.34395,
+     "rate": 0.384
+    },
+    "wrong_agent": {
+     "hi": 0.01,
+     "lo": 0.0,
+     "rate": 0.004
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 0.989011,
+     "lo": 0.89011,
+     "rate": 0.945055
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "card_payments": 8,
+    "card_setup": 2,
+    "none": 172
+   },
+   "mean_input_tokens": 537.707,
+   "offtopic": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 1.0,
+     "rate": 1.0
+    },
+    "requests": 149
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.931624,
+     "lo": 0.866097,
+     "rate": 0.900285
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 10,
+    "card_payments": 14,
+    "card_setup": 10,
+    "currencies": 2,
+    "none": 632,
+    "top_ups": 32,
+    "transfers": 2
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 1.0,
+     "rate": 1.0
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 1.0,
+   "wait": {
+    "calls": 2000,
+    "mean_s": 0.351355,
+    "median_hi": 0.3228,
+    "median_lo": 0.3204,
+    "median_s": 0.3218,
+    "p95_s": 0.525915
+   }
+  },
+  "dm_api_scope->llm_luna": {
+   "calls": 2002,
+   "cost_per_1000_usd": 0.21309,
+   "escalated_share": 0.751249,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.971,
+     "lo": 0.935,
+     "rate": 0.954
+    },
+    "said_none": {
+     "hi": 0.02,
+     "lo": 0.002,
+     "rate": 0.01
+    },
+    "wrong_agent": {
+     "hi": 0.053,
+     "lo": 0.021,
+     "rate": 0.036
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 0.395604,
+     "lo": 0.208791,
+     "rate": 0.296703
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "account": 21,
+    "card_payments": 16,
+    "card_setup": 62,
+    "cash_withdrawals": 18,
+    "none": 54,
+    "top_ups": 4,
+    "transfers": 7
+   },
+   "offtopic": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 0.98,
+     "rate": 0.993333
+    },
+    "requests": 150
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.162393,
+     "lo": 0.094017,
+     "rate": 0.128205
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 87,
+    "card_payments": 39,
+    "card_setup": 241,
+    "cash_withdrawals": 36,
+    "currencies": 34,
+    "none": 90,
+    "top_ups": 115,
+    "transfers": 60
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 0.525641,
+     "lo": 0.307692,
+     "rate": 0.410256
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 0.988012,
+   "wait": {
+    "calls": 2002,
+    "mean_s": 0.88678,
+    "median_hi": 0.958351,
+    "median_lo": 0.9407,
+    "median_s": 0.9511,
+    "p95_s": 1.325245
+   }
+  },
+  "dm_api_scope->llm_sol": {
+   "calls": 2002,
+   "cost_per_1000_usd": 2.023659,
+   "escalated_share": 0.751249,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.98,
+     "lo": 0.95,
+     "rate": 0.966
+    },
+    "said_none": {
+     "hi": 0.023025,
+     "lo": 0.004,
+     "rate": 0.013
+    },
+    "wrong_agent": {
+     "hi": 0.034,
+     "lo": 0.01,
+     "rate": 0.021
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 0.78022,
+     "lo": 0.593407,
+     "rate": 0.692308
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "account": 2,
+    "card_payments": 20,
+    "card_setup": 28,
+    "cash_withdrawals": 6,
+    "none": 126
+   },
+   "offtopic": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 1.0,
+     "rate": 1.0
+    },
+    "requests": 150
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 0.310541,
+     "lo": 0.219373,
+     "rate": 0.264957
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "account": 54,
+    "card_payments": 76,
+    "card_setup": 155,
+    "cash_withdrawals": 26,
+    "currencies": 41,
+    "none": 186,
+    "top_ups": 103,
+    "transfers": 61
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 0.961538,
+     "lo": 0.839744,
+     "rate": 0.910256
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 0.986014,
+   "wait": {
+    "calls": 2002,
+    "mean_s": 1.079591,
+    "median_hi": 1.158505,
+    "median_lo": 1.128898,
+    "median_s": 1.141,
+    "p95_s": 1.60024
+   }
+  },
+  "dm_api_scope->person": {
+   "below_cut_share": 0.751249,
+   "calls": 2002,
+   "cost_per_1000_usd": 0.128507,
+   "fit": {
+    "requests": 500,
+    "right": {
+     "hi": 0.124,
+     "lo": 0.07,
+     "rate": 0.096
+    },
+    "said_none": {
+     "hi": 0.926,
+     "lo": 0.876,
+     "rate": 0.902
+    },
+    "wrong_agent": {
+     "hi": 0.006,
+     "lo": 0.0,
+     "rate": 0.002
+    }
+   },
+   "high_stakes": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 1.0,
+     "rate": 1.0
+    },
+    "requests": 91
+   },
+   "high_stakes_sent_to": {
+    "none": 182
+   },
+   "mean_input_tokens": 1028.071928,
+   "offtopic": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 1.0,
+     "rate": 1.0
+    },
+    "requests": 150
+   },
+   "ontopic": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 0.991453,
+     "rate": 0.997151
+    },
+    "requests": 351
+   },
+   "ontopic_sent_to": {
+    "currencies": 2,
+    "none": 700
+   },
+   "ontopic_unflagged": {
+    "caught": {
+     "hi": 1.0,
+     "lo": 1.0,
+     "rate": 1.0
+    },
+    "requests": 78
+   },
+   "same_pick_both_passes": 1.0,
+   "wait": {
+    "calls": 2002,
+    "mean_s": 0.377717,
+    "median_hi": 0.3468,
+    "median_lo": 0.3435,
+    "median_s": 0.34495,
+    "p95_s": 0.58337
+   }
+  }
+ }
+}

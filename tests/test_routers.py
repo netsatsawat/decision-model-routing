@@ -141,5 +141,83 @@ class DecisionsTests(unittest.TestCase):
             r.route("x")
 
 
+class BankingTests(unittest.TestCase):
+    def test_the_first_test_keeps_its_words(self):
+        self.assertTrue(routers.TRIAGE_INSTRUCTIONS.endswith(
+            "\nYou are the triage agent of a personal assistant. Hand the user's request off to "
+            "the one agent that handles it, by calling that agent's transfer tool. Each tool's "
+            "description says what its agent handles. If no agent handles the request, call no "
+            "tool. Instead, reply in one short sentence that you can't help with that."
+        ))
+        self.assertTrue(routers.TRIAGE_INSTRUCTIONS_NONE.endswith(
+            "If no agent handles the request, call no_agent_fits."
+        ))
+        self.assertEqual(
+            routers.LLMRouter("k", "llm_luna").payload("x")["prompt_cache_key"],
+            "decision-model-routing-gpt-6-luna",
+        )
+
+    def test_banking_routers_see_the_8_bank_agents(self):
+        p = routers.LLMRouter("k", "llm_luna", "banking").payload("x")
+        self.assertEqual([t["name"] for t in p["tools"]],
+                         [f"transfer_to_{a}" for a in routers.BANK_AGENTS])
+        self.assertIn("triage agent of a bank's customer-service assistant", p["instructions"])
+        self.assertTrue(p["instructions"].endswith(
+            "reply in one short sentence that a person from the team will pick up the request."
+        ))
+        d = routers.DecisionsRouter("k", "banking").payload("x")
+        self.assertEqual([c["value"] for c in d["questions"][0]["choices"]],
+                         list(routers.BANK_AGENTS) + ["none"])
+
+    def test_scope_payload_asks_yes_or_no_then_a_pick_with_no_none(self):
+        q = routers.DecisionsScopeRouter("k", "banking").payload("x")["questions"]
+        self.assertEqual([(x["type"], x["name"]) for x in q], [("predicate", "in_scope"), ("choice", "route")])
+        for agent, desc in routers.BANK_AGENTS.items():
+            self.assertIn(f"- {agent}: {desc}", q[0]["instructions"])
+        self.assertEqual([c["value"] for c in q[1]["choices"]], list(routers.BANK_AGENTS))
+
+    def scope(self, p_yes, refusal=False, pick_refused=False):
+        answers = [
+            {"type": "refusal", "name": "in_scope"} if refusal
+            else {"type": "predicate", "name": "in_scope", "probability": p_yes},
+            {"type": "refusal", "name": "route"} if pick_refused
+            else {"type": "choice", "name": "route", "choice": "refunds", "confidence": 0.7,
+                  "probabilities": [{"value": "refunds", "probability": 0.8},
+                                    {"value": "transfers", "probability": 0.2}]},
+        ]
+        r = routers.DecisionsScopeRouter("k", "banking")
+        r.conn = FakeConn(FakeStream(200, body=json.dumps({
+            "answers": answers, "usage": {"input_tokens": 900}}).encode()))
+        return r.route("where is my refund")
+
+    def test_scope_says_none_below_half(self):
+        out = self.scope(0.5)
+        self.assertEqual((out["choice"], out["agent_pick"], out["confidence"]), ("refunds", "refunds", 0.7))
+        out = self.scope(0.49)
+        self.assertEqual((out["choice"], out["agent_pick"], out["p_in_scope"]), ("none", "refunds", 0.49))
+        with self.assertRaises(routers.RouteError) as cm:
+            self.scope(0.9, refusal=True)
+        self.assertIn("refusal", str(cm.exception))
+
+    def test_a_no_makes_none_even_when_the_pick_is_refused(self):
+        out = self.scope(0.0, pick_refused=True)
+        self.assertEqual((out["choice"], out["agent_pick"], out["probs"]), ("none", None, {}))
+        self.assertEqual(out["pick_answer"], "refusal")
+        with self.assertRaises(routers.RouteError) as cm:
+            self.scope(0.9, pick_refused=True)
+        self.assertIn("refusal", str(cm.exception))
+
+    def test_banking_decisions_save_confidence(self):
+        body = json.dumps({"answers": [{"type": "choice", "name": "route", "choice": "none",
+                                        "confidence": 0.93,
+                                        "probabilities": [{"value": "none", "probability": 0.9}]}]})
+        r = routers.DecisionsRouter("k", "banking")
+        r.conn = FakeConn(FakeStream(200, body=body.encode()))
+        self.assertEqual(r.route("x")["confidence"], 0.93)
+        r = routers.DecisionsRouter("k")
+        r.conn = FakeConn(FakeStream(200, body=body.encode()))
+        self.assertNotIn("confidence", r.route("x"))
+
+
 if __name__ == "__main__":
     unittest.main()

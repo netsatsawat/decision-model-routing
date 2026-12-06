@@ -14,6 +14,10 @@ leaves out, so the first counted call does not pay for opening the connection. E
 is one line in out/runs/<date>-<time>-<split>-s<shard>.jsonl (UTC). Our runs are in
 data/raw/.
 
+--suite banking runs the second test, a bank's customer service (docs/banking-design.md),
+on data/banking/. Its files are named out/runs/<date>-<time>-banking-<split>-s<shard>.jsonl,
+and our runs are in data/banking/raw/.
+
 The routers need only the standard library, except embed, which needs numpy.
 """
 from __future__ import annotations
@@ -31,7 +35,10 @@ from pathlib import Path
 import routers
 
 ROOT = Path(__file__).resolve().parent
-ARMS = ("llm_luna", "llm_sol", "llm_luna_medium", "dm_api", "embed", "llm_luna_none")
+ARMS = (
+    "llm_luna", "llm_sol", "llm_luna_medium", "dm_api", "embed", "llm_luna_none", "dm_api_scope"
+)
+DATA = {"clinc": ROOT / "data", "banking": ROOT / "data" / "banking"}
 # According to OpenAI's error-codes guide, a retry does not fix these 429 errors.
 BILLING_429 = (
     "insufficient_quota", "credit_balance_exhausted",
@@ -46,21 +53,24 @@ class Stop(RuntimeError):
     """An error that every later call would repeat, such as a bad key or no credit."""
 
 
-def load_items(split: str) -> list:
-    rows = [json.loads(line) for line in (ROOT / "data" / "items.jsonl").open()]
+def load_items(split: str, suite: str = "clinc") -> list:
+    rows = [json.loads(line) for line in (DATA[suite] / "items.jsonl").open()]
     return [r for r in rows if r["split"] == split]
 
 
-def build(arm: str, api_key: str):
+def build(arm: str, api_key: str, suite: str = "clinc"):
     if arm in routers.LLM_MODELS:
-        return routers.LLMRouter(api_key, arm)
+        return routers.LLMRouter(api_key, arm, suite)
     if arm == "dm_api":
-        return routers.DecisionsRouter(api_key)
+        return routers.DecisionsRouter(api_key, suite)
+    if arm == "dm_api_scope":
+        if suite == "clinc":
+            raise ValueError("dm_api_scope runs only with --suite banking")
+        return routers.DecisionsScopeRouter(api_key, suite)
     if arm == "embed":
-        examples = [json.loads(line) for line in (ROOT / "data" / "examples.jsonl").open()]
-        return routers.EmbeddingRouter(
-            api_key, examples, ROOT / "out" / "cache" / "example-embeddings.json"
-        )
+        examples = [json.loads(line) for line in (DATA[suite] / "examples.jsonl").open()]
+        name = "example-embeddings.json" if suite == "clinc" else f"{suite}-example-embeddings.json"
+        return routers.EmbeddingRouter(api_key, examples, ROOT / "out" / "cache" / name, suite)
     raise ValueError(arm)
 
 
@@ -90,8 +100,12 @@ def call(router, text: str) -> dict:
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument(
-        "--arms", nargs="+", choices=ARMS, default=list(ARMS),
-        help="the routers to call (default: all 6)"
+        "--arms", nargs="+", choices=ARMS,
+        help="the routers to call (default: all that run on the suite)"
+    )
+    ap.add_argument(
+        "--suite", choices=tuple(DATA), default="clinc",
+        help="clinc, the first test, or banking, the second (default: clinc)"
     )
     ap.add_argument(
         "--split", choices=("test", "val"), default="test",
@@ -121,14 +135,22 @@ def main(argv=None) -> int:
     args = ap.parse_args(argv)
     if not 0 <= args.shard < args.shards:
         ap.error("--shard must be at least 0 and below --shards")
+    if args.arms is None:
+        args.arms = [a for a in ARMS if args.suite != "clinc" or a != "dm_api_scope"]
+    if args.suite == "clinc" and "dm_api_scope" in args.arms:
+        ap.error("dm_api_scope runs only with --suite banking")
     api_key = os.environ.get("OPENAI_API_KEY", "")
     if not api_key:
         print("Set OPENAI_API_KEY first.", file=sys.stderr)
         return 2
 
-    items = [it for n, it in enumerate(load_items(args.split)) if n % args.shards == args.shard]
+    items = [
+        it for n, it in enumerate(load_items(args.split, args.suite))
+        if n % args.shards == args.shard
+    ]
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d-%H%M%S")
-    out = args.out or ROOT / "out" / "runs" / f"{stamp}-{args.split}-s{args.shard}.jsonl"
+    tag = "" if args.suite == "clinc" else f"{args.suite}-"
+    out = args.out or ROOT / "out" / "runs" / f"{stamp}-{tag}{args.split}-s{args.shard}.jsonl"
     out.parent.mkdir(parents=True, exist_ok=True)
     meta = {
         "python": platform.python_version(), "os": platform.system(),
@@ -138,12 +160,14 @@ def main(argv=None) -> int:
     built = {}
     try:
         for arm in args.arms:
-            built[arm] = build(arm, api_key)
+            built[arm] = build(arm, api_key, args.suite)
             spent += getattr(built[arm], "setup_cost", 0.0)
             warm = call(built[arm], WARMUP_TEXT)
             spent += warm.get("cost_usd", 0.0)
             with out.open("a") as fh:
-                fh.write(json.dumps({"item": "warmup", "arm": arm, "split": args.split, **warm}) + "\n")
+                fh.write(json.dumps({
+                    "item": "warmup", "arm": arm, "split": args.split, "suite": args.suite, **warm
+                }) + "\n")
         for p in args.passes:
             order = list(items)
             random.Random(f"pass{p}-{args.split}-shard{args.shard}").shuffle(order)
@@ -161,7 +185,8 @@ def main(argv=None) -> int:
                     res = call(built[arm], it["text"])
                     spent += res.get("cost_usd", 0.0) or 0.0
                     rec = {
-                        "item": it["id"], "split": args.split, "arm": arm, "pass": p,
+                        "item": it["id"], "split": args.split, "suite": args.suite,
+                        "arm": arm, "pass": p,
                         "shard": args.shard, "seq": seq, "started_utc": started, **res, **meta,
                     }
                     if arm in routers.EFFORT:
