@@ -54,7 +54,8 @@ class Stop(RuntimeError):
 
 
 def load_items(split: str, suite: str = "clinc") -> list:
-    rows = [json.loads(line) for line in (DATA[suite] / "items.jsonl").open()]
+    with (DATA[suite] / "items.jsonl").open() as fh:
+        rows = [json.loads(line) for line in fh]
     return [r for r in rows if r["split"] == split]
 
 

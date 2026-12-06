@@ -319,7 +319,8 @@ def break_even(
 
 
 def analyze(paths: list) -> dict:
-    items = {json.loads(line)["id"]: json.loads(line) for line in (ROOT / "data" / "items.jsonl").open()}
+    with (ROOT / "data" / "items.jsonl").open() as fh:
+        items = {json.loads(line)["id"]: json.loads(line) for line in fh}
     flagged = set(json.loads((ROOT / "data" / "handcheck.json").read_text())["flags"])
     rows = load(paths)
     test_ids = [i for i, it in items.items() if it["split"] == "test"]

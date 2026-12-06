@@ -1,7 +1,8 @@
 name: check
 
-# The tests run with stand-ins for every API, and analyze.py works out every number in
-# results/ again from the raw calls in data/raw/. If any number changed, the job fails.
+# The tests run with stand-ins for every API, and analyze.py and analyze_banking.py work out
+# every number in results/ again from data/raw/ and data/banking/raw/. If any number changed,
+# the job fails.
 # The job never calls an API, needs no key and loads no model.
 on:
   push:

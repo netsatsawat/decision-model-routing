@@ -119,9 +119,10 @@ def summarize(by_item: dict, items: dict, ids: dict, answer) -> dict:
 
 def analyze(paths: list, data: Path = DATA) -> dict:
     items = {}
-    for line in (data / "items.jsonl").open():
-        it = json.loads(line)
-        items[it["id"]] = it
+    with (data / "items.jsonl").open() as fh:
+        for line in fh:
+            it = json.loads(line)
+            items[it["id"]] = it
     ids = id_sets(items)
     rows = load(paths)
     res = {
@@ -355,9 +356,9 @@ def main(argv=None) -> int:
             if not (args.out / name).exists() or (args.out / name).read_text() != new
         ]
         if stale:
-            print(f"{' and '.join(stale)} in {args.out}/ did not match the raw runs.", file=sys.stderr)
+            print(f"{' and '.join(stale)} in {args.out.name}/ did not match the raw runs.", file=sys.stderr)
             return 1
-        print(f"summary.json and summary.md in {args.out}/ match the raw runs.")
+        print(f"summary.json and summary.md in {args.out.name}/ match the raw runs.")
         return 0
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / "summary.json").write_text(text)

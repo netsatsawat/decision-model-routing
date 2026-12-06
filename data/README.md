@@ -72,7 +72,8 @@ Which 50 intents our 8 agents cover, and which 27 are held out, follows BANKING7
 ([Zhang et al., 2022](https://arxiv.org/abs/2106.04564)). That release has no license, so
 we copied none of its files. The intent names are written out in
 [prepare_banking.py](../prepare_banking.py). Off-topic requests are CLINC150 out-of-scope
-test requests that the first test did not use, from [clinc/](clinc/).
+test requests that the first test did not use, from [clinc/](clinc/). These 250 texts stay
+under CC BY 3.0.
 
 prepare_banking.py draws the sets with a fixed seed (20261206):
 
@@ -86,7 +87,8 @@ prepare_banking.py draws the sets with a fixed seed (20261206):
 ## The raw calls
 
 `banking/raw/` holds every call of the banking run, in the same format as the first test's
-(see the table above), with 5 more fields:
+(see the table above), with 5 more fields. `dm_api_scope` rows also carry `probs`: the 8
+agents' probabilities from the second question, which has no none option.
 
 | field | what it holds |
 |---|---|
@@ -96,6 +98,6 @@ prepare_banking.py draws the sets with a fixed seed (20261206):
 | `agent_pick` | `dm_api_scope` only: the agent picked by the second question, or `null` when the API refused it |
 | `pick_answer` | `dm_api_scope` only: `choice`, or `refusal` when the API refused the second question. A refusal there counts only when the first answer was yes |
 
-With numpy 2.0 on macOS, the embedding router's matrix product prints "divide by zero",
+With numpy 2.0.2 on macOS, the embedding router's matrix product prints "divide by zero",
 "overflow" and "invalid value" warnings. They are false alarms from Apple's math library:
 the scores match a float64 recompute to within 0.0000001.

@@ -25,7 +25,7 @@ run-api:
 	$(PY) run.py --arms dm_api embed --split val --passes 1 2 --max-cost 0.3 & wait
 	for s in 0 1 2 3; do $(PY) run.py --arms llm_luna_none --split test --passes 1 2 --shard $$s --shards 4 --max-cost 0.2 & done; wait
 
-# The banking test (docs/banking-design.md). About $6.20 in API calls for our run.
+# The banking test (docs/banking-design.md). About $6.30 in API calls for our run.
 run-banking:
 	for s in 0 1 2 3; do $(PY) run.py --suite banking --split test --passes 1 2 --shard $$s --shards 4 --max-cost 1.75 & done; \
 	$(PY) run.py --suite banking --arms dm_api dm_api_scope embed --split val --passes 1 2 --max-cost 0.3 & wait

@@ -158,3 +158,5 @@ need a cut-off: dm_api, dm_api_scope and embed.
   of validation requests that fit an agent to a person as dm_api at its cut-off. Reason: a
   fact check of the article draft asked whether the decision model beats the embedding
   lookup at one workload. Nothing above changed.
+- 2026-12-07: this file reached git in the same commit as the results, so git can't show it
+  was written first.

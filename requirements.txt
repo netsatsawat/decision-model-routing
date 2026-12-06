@@ -1,3 +1,4 @@
-# Only the embed router needs a package outside the standard library. This is the version our
-# runs used (2026-12-05). make check and analyze.py need nothing from this file.
+# Only the embed router needs a package outside the standard library. The first test
+# (2026-12-05) ran with this version on Python 3.12.13. The bank test (2026-12-06) ran on
+# Python 3.9.6 with numpy 2.0.2. make check and the 2 analyze scripts need nothing from this file.
 numpy==2.5.5
