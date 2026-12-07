@@ -1,14 +1,14 @@
-"""Build the banking test's requests, with a fixed seed (docs/banking-design.md).
+"""Build the bank test's requests, with a fixed seed (docs/banking-design.md).
 
 BANKING77 (Casanueva et al., 2020) holds online-banking customer-service queries, each
-labeled with 1 of 77 intents. We follow the split of BANKING77-OOS (Zhang et al., 2022):
-our 8 agents cover 50 intents, and 27 are held out, so no agent covers them. Off-topic
+labeled with 1 of 77 intents. I follow the split of BANKING77-OOS (Zhang et al., 2022):
+my 8 agents cover 50 intents, and 27 are held out, so no agent covers them. Off-topic
 requests come from CLINC150's out-of-scope test requests that the first test did not use.
 
     python3 -I prepare_banking.py data/banking77/train.csv data/banking77/test.csv \
         data/clinc/data_full.json data/items.jsonl data/banking/
 
-It writes data/banking/items.jsonl (the requests we route) and data/banking/examples.jsonl
+It writes data/banking/items.jsonl (the requests I route) and data/banking/examples.jsonl
 (the labeled requests the embedding router compares against). data/items.jsonl is the
 first test's set, read only to leave out the off-topic requests it used. Run it with -I,
 because it reads downloaded files. It needs only the standard library.

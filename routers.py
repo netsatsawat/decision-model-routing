@@ -16,7 +16,7 @@ assistant. banking, the second test, has the 8 agents of a bank's customer servi
                      plus "none". It returns a probability for every option.
   dm_api_scope       banking only. One Decisions API call with 2 questions: a yes or no
                      question, "does one of these agents handle the request?", and a pick
-                     among the agents with no none option. Our code says none when the
+                     among the agents with no none option. My code says none when the
                      probability of yes is below 0.5, and takes the pick otherwise.
   embed              Embed the request and compare it with labeled example requests. The
                      agent whose 3 nearest examples are most similar wins. analyze.py
@@ -175,7 +175,7 @@ RECOMMENDED_PROMPT_PREFIX = (
 
 
 def triage_instructions(suite: str = "clinc", none_tool: bool = False) -> str:
-    """The triage agent's instructions: the SDK's prefix, then our own words."""
+    """The triage agent's instructions: the SDK's prefix, then my own words."""
     s = SUITES[suite]
     head = (
         f"\nYou are the triage agent of {s['role']}. Hand the user's request off to the "
@@ -204,8 +204,11 @@ QUESTION = (
     "handles. Pick none if no agent handles the request."
 )
 # dm_api_scope, banking only: a yes or no question first, then a pick with no none option,
-# as Google's and TypeSafe's decision-model docs suggest. The yes or no question can't see
-# the other question's options, so it lists the agents itself.
+# as Google's and TypeSafe's decision-model docs suggest: "pair the choice question with
+# a yes/no scope check" (https://aistudio.google.com/docs/decisions-api#best-practices)
+# and the Companion Noul pattern (https://docs.typesafe.ai/patterns/companion-noul). The
+# yes or no question can't see the other question's options, so it lists the agents
+# itself.
 SCOPE_QUESTION = (
     "Does one of these agents handle the user's request? Each line names an agent and "
     "says what it handles."
@@ -462,7 +465,7 @@ class DecisionsRouter(_Client):
 
 class DecisionsScopeRouter(DecisionsRouter):
     """dm_api_scope: a yes or no question and a pick among the agents, in one call. The
-    model answers both. Our code turns a yes below SCOPE_YES into none."""
+    model answers both. My code turns a yes below SCOPE_YES into none."""
 
     name = "dm_api_scope"
 
