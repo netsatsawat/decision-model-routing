@@ -1,7 +1,8 @@
 # decision-model-routing
 
 The code, raw calls and results behind my article
-[*A Decision Model Picks the Agent and Says How Sure It Is*](https://medium.com/p/ebeba1ecdddb).
+[*A Decision Model Picks the Agent and Says How Sure It Is*](https://pub.towardsai.net/a-decision-model-picks-the-agent-and-says-how-sure-it-is-ebeba1ecdddb),
+published in Towards AI.
 
 In a multi-agent system, one step picks the agent for each request, and some requests fit no
 agent at all. I tested whether a decision model, a model that picks 1 option from a list you
