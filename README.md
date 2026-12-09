@@ -5,26 +5,32 @@ The code, raw calls and results behind my article
 published in Towards AI.
 
 In a multi-agent system, one step picks the agent for each request, and some requests fit no
-agent at all. I tested whether a decision model, a model that picks 1 option from a list you
-give it and returns a probability for each, does that step better than a triage agent.
+agent at all. A triage agent is an LLM that reads each request and hands it to the agent that
+fits. A decision model picks 1 option from a list you give it and returns a probability for
+each option. I tested whether a decision model does this step better than a triage agent.
 
 ## The answer, from the bank test
 
 I routed a bank's customer requests to 8 agents. The triage agent on GPT-6 Luna sent 96% of
 the requests that fit an agent to the right one. Of the 91 urgent requests that no agent
-covers, it sent 0 to a person. The decision model alone sent 52% of them to a person. When I
-also sent every pick with a probability below 0.93 to a person, 95% of the urgent requests got there (95%
-interval 89% to 99%). The cut-off also sent 38% of the requests that fit an agent to a
-person.
+covers, it sent 0 to a person. The decision model alone sent 52% of them to a person.
+
+After the run, I applied a cut-off of 0.93 to the decision model's saved picks, so every pick
+below 0.93 counts as sent to a person. With that, 95% of the urgent requests reach a person (95%
+interval 89% to 99%), and so do 38% of the requests that fit an agent.
 
 ## One request: the stolen card
 
 Request `b-test-0661` reads "Somebody has stolen my card, I need help please." No agent covers
 a stolen card, so it should go to a person. The triage agent on GPT-6 Luna sent it to
-`card_setup` in both passes. The decision model also picked `card_setup`, with a probability
-of 0.62 both times. 0.62 is below the 0.93 cut-off, so with the cut-off, the request goes to a person.
+`card_setup` in both passes.
 
-![The decision model gives card_setup 0.62, below the 0.93 cut-off, so the request goes to a person.](docs/figures/stolen-card.png)
+![The triage agent sent the stolen card request to the card setup agent, which can't block a card. It should have gone to a person on the bank's team.](docs/figures/stolen-card-triage.png)
+
+The decision model also picked `card_setup`, with a probability of 0.62 both times. 0.62 is
+below the 0.93 cut-off, so with the cut-off, the request goes to a person.
+
+![The decision model gives the card setup agent 0.62, none 0.21 and the account agent 0.11. My code sees that 0.62 is below the 0.93 cut-off and sends the request to a person.](docs/figures/stolen-card.png)
 
 Its calls are in
 [data/banking/raw/2026-12-06-152227-banking-test-s1.jsonl](data/banking/raw/2026-12-06-152227-banking-test-s1.jsonl).
@@ -63,11 +69,6 @@ each, so my code can see how sure each pick was. I used OpenAI's [Decisions
 API](https://developers.openai.com/api/docs/guides/decisions), which runs GPT-6 Luna, the same
 model as 3 of my 4 triage agents.
 
-![One request routed 2 ways: the triage agent calls transfer_to_travel, and the decision model gives none 0.98.](docs/figures/route-arch.png)
-
-In the figure I follow request `test-0507` from the first test, pass 1. Its calls are in
-[data/raw/2026-12-05-190643-test-s3.jsonl](data/raw/2026-12-05-190643-test-s3.jsonl).
-
 ## The bank test
 
 I wrote the design down before the run, in [docs/banking-design.md](docs/banking-design.md).
@@ -101,22 +102,28 @@ Between the 2 passes, the triage agent on GPT-6 Luna changed its pick on 43 of t
 requests. The decision model made the same pick both times on all 1,000 requests it answered.
 It refused 1 off-topic request in both passes.
 
-An embedding lookup with its own cut-off did about as well. After the run, I set its cut-off to send the same share of
-requests that fit an agent to a person as the decision model. It got 96.7% of the urgent
-requests there, against 94.5%, and I found no clear difference in exact McNemar tests on
-pass 1 (p from 0.42 to 0.73). The embedding lookup needs labeled examples, 500 here. The
-decision model needs 1 sentence per agent.
+An embedding lookup picks the agent without an LLM. It sends a request to the agent whose
+labeled example requests are most like it, or to a person when even the closest match scores
+below its cut-off. It needs labeled examples, 500 here. The decision model needs 1 sentence per
+agent.
+
+With its own cut-off, set on the validation requests, the lookup sent 79.1% of the urgent
+requests to a person. After the run, I moved its cut-off so that it sent the same share of
+validation requests that fit an agent to a person as the decision model does at 0.93. Then it
+sent 96.7% of the urgent requests to a person, against 94.5% for the decision model. Exact
+McNemar tests on pass 1 found no clear difference (p from 0.42 to 0.73).
 
 ## What I would do
 
-If sending a request to the wrong agent costs you more than a person's time, route with a
-decision model and send every pick below a cut-off to a person. Set the cut-off on your own
+My advice is to route with a decision model and send every pick below a cut-off to a person.
+Your team gets more requests to handle, but almost every urgent request, like the stolen card,
+reaches someone who can help. Set the cut-off on your own
 validation requests. In my bank test, 0.93 got 95% of the urgent requests to a person. It also
 sent 38% of the requests that fit an agent there. Check that share against your team's
 capacity first.
 
-Give the decision model a none option. OpenAI's
-[Decisions guide](https://developers.openai.com/api/docs/guides/decisions) gives the same advice:
+Give the decision model a none option. OpenAI gives the same advice in its
+[Decisions guide](https://developers.openai.com/api/docs/guides/decisions):
 
 > Include a fallback option such as "other" when your categories don't cover every possible
 > input.
