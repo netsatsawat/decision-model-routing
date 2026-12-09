@@ -8,7 +8,7 @@ to no agent.
 
     python3 -I prepare.py data/clinc/data_full.json data/clinc/domains.json data/
 
-It writes data/items.jsonl (the requests we route) and data/examples.jsonl (the labeled
+It writes data/items.jsonl (the requests I route) and data/examples.jsonl (the labeled
 requests the embedding router compares against). Get the 2 input files from
 https://github.com/clinc/oos-eval at commit 828f809 (see data/README.md). Run it with -I,
 because it reads downloaded files. It needs only the standard library.

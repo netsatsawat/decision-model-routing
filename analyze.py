@@ -24,7 +24,7 @@ later, with that arm):
   - A cut-off for the embedding router, also set on validation: the score that gives the
     best mean of the 2 rates (right agent on requests that fit, none on requests that
     don't). Below it, the router says none.
-  - The no-fit results again without the 56 requests we flagged before the full run as
+  - The no-fit results again without the 56 requests I flagged before the full run as
     arguably covered by one agent (data/handcheck.json).
 
 Added after the run: the break-even share. Count a wrong agent and a missed none as one
@@ -322,7 +322,9 @@ def analyze(paths: list) -> dict:
     with (ROOT / "data" / "items.jsonl").open() as fh:
         items = {json.loads(line)["id"]: json.loads(line) for line in fh}
     flagged = set(json.loads((ROOT / "data" / "handcheck.json").read_text())["flags"])
-    rows = load(paths)
+    # Only the first test's calls. Its raw lines have no "suite" field, and the bank
+    # test's say "banking", so one folder of runs can hold both.
+    rows = [r for r in load(paths) if r.get("suite", "clinc") == "clinc"]
     test_ids = [i for i, it in items.items() if it["split"] == "test"]
     ids_fit = [i for i in test_ids if items[i]["gold"] != NONE]
     ids_none = [i for i in test_ids if items[i]["gold"] == NONE]
@@ -484,15 +486,34 @@ def markdown(res: dict) -> str:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("paths", nargs="*")
-    ap.add_argument("--out", type=Path, default=ROOT / "results")
-    ap.add_argument("--check", action="store_true")
+    ap.add_argument(
+        "paths", nargs="*",
+        help="raw run files to read. Bank test lines in them are skipped "
+             "(default: data/raw/*.jsonl)"
+    )
+    ap.add_argument(
+        "--out", type=Path, default=ROOT / "results",
+        help="the folder to write summary.json and summary.md to, or to compare with "
+             "--check (default: results/)"
+    )
+    ap.add_argument(
+        "--check", action="store_true",
+        help="write nothing. Work out the numbers again and fail if summary.json or "
+             "summary.md in --out differ"
+    )
     args = ap.parse_args(argv)
     paths = args.paths or sorted(glob.glob(str(ROOT / "data" / "raw" / "*.jsonl")))
     if not paths:
         print("No raw runs found.", file=sys.stderr)
         return 2
     res = analyze(paths)
+    if not res["data"]["raw_calls"]:
+        print(
+            "These files hold no first-test calls. For bank test runs, use "
+            "analyze_banking.py.",
+            file=sys.stderr
+        )
+        return 2
     text = json.dumps(res, indent=1, sort_keys=True) + "\n"
     if args.check:
         stale = [

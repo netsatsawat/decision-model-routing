@@ -11,12 +11,12 @@ Each pass shuffles the requests again with its own seed.
 
 Before the counted calls, each router answers one warm-up request, which analyze.py
 leaves out, so the first counted call does not pay for opening the connection. Every call
-is one line in out/runs/<date>-<time>-<split>-s<shard>.jsonl (UTC). Our runs are in
+is one line in out/runs/<date>-<time>-<split>-s<shard>.jsonl (UTC). My runs are in
 data/raw/.
 
 --suite banking runs the second test, a bank's customer service (docs/banking-design.md),
 on data/banking/. Its files are named out/runs/<date>-<time>-banking-<split>-s<shard>.jsonl,
-and our runs are in data/banking/raw/.
+and my runs are in data/banking/raw/.
 
 The routers need only the standard library, except embed, which needs numpy.
 """
@@ -124,7 +124,11 @@ def main(argv=None) -> int:
         "--shards", type=int, default=1,
         help="how many processes share the requests (default: 1)"
     )
-    ap.add_argument("--limit", type=int, help="route only the first N requests of this shard")
+    ap.add_argument(
+        "--limit", type=int,
+        help="route only the first N requests of this shard in each pass, after that "
+             "pass's shuffle, so each pass may route different requests"
+    )
     ap.add_argument(
         "--max-cost", type=float, default=2.5,
         help="stop once this process's estimated spend reaches this many US dollars (default: 2.5)"

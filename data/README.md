@@ -5,25 +5,25 @@
 The requests come from CLINC150 ([Larson et al., 2019](https://aclanthology.org/D19-1131/)),
 from the `data_full.json` file in [clinc/oos-eval](https://github.com/clinc/oos-eval) at
 commit [828f809](https://github.com/clinc/oos-eval/tree/828f8093932c8fe6ca7936c3d2e52903b1c523de).
-CLINC150 groups 150 intents into 10 domains, such as banking or travel. Each of our 10 agents
+CLINC150 groups 150 intents into 10 domains, such as banking or travel. Each of my 10 agents
 is one domain, and `domains.json` from the same commit says which intents belong to it. The
 dataset also has requests that fit none of the 150 intents, which CLINC calls out-of-scope.
-Those are our requests that fit no agent. CLINC150 uses the
-[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) license. We copied both files
+Those are my requests that fit no agent. CLINC150 uses the
+[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) license. I copied both files
 unchanged into [clinc/](clinc/).
 
-[prepare.py](../prepare.py) draws our sets from them with a fixed seed (20261206):
+[prepare.py](../prepare.py) draws my sets from them with a fixed seed (20261206):
 
 | file | what it holds |
 |---|---|
 | `items.jsonl` | 1,400 requests. `test`: 500 that fit an agent (50 per agent, from CLINC's test split) and 500 that fit none (from its out-of-scope test split). `val`: 200 that fit (20 per agent, from CLINC's validation split) and 200 that fit none. Fields: `id`, `split`, `text`, `gold` (the agent, or `none`) and `clinc_intent` (CLINC's intent, or `oos` for a request that fits none) |
 | `examples.jsonl` | 1,500 labeled examples for the embedding router: 10 per intent, from CLINC's training split. Fields: `text`, `agent` and `clinc_intent`. No test or validation request is among them |
-| `handcheck.json` | 56 no-fit test requests that we flagged by hand before the full run, because one of the 10 agents could arguably handle them. 10 are marked `fits` and 46 `near`. analyze.py reports the no-fit results with and without them |
+| `handcheck.json` | 56 no-fit test requests that I flagged by hand before the full run, because one of the 10 agents could arguably handle them. 10 are marked `fits` and 46 `near`. analyze.py reports the no-fit results with and without them |
 
 ## The raw calls
 
 `raw/` holds every call of the full run, one JSON object per line, as run.py wrote them.
-analyze.py reads them and writes `results/`. We did not edit anything in `raw/` by hand. The
+analyze.py reads them and writes `results/`. I did not edit anything in `raw/` by hand. The
 routers ran on OpenAI's servers, and run.py called them from a Mac.
 
 The `-test-` files hold the 4 test processes and the `-val-` file the validation process.
@@ -54,7 +54,7 @@ counted call didn't pay for opening the connection. analyze.py leaves those line
 | `max_output_tokens` | the output limit. Every line records it, but run.py sent it only to the LLMs |
 | `python`, `os` | the Python version and system that ran run.py |
 
-# The banking test's data
+# The bank test's data
 
 The second test routes a bank's customer-service requests (design and reasons:
 [docs/banking-design.md](../docs/banking-design.md)).
@@ -65,12 +65,12 @@ The texts come from BANKING77 ([Casanueva et al., 2020](https://aclanthology.org
 the `banking_data/train.csv` and `test.csv` files in
 [PolyAI-LDN/task-specific-datasets](https://github.com/PolyAI-LDN/task-specific-datasets),
 last changed in commit [9d08145](https://github.com/PolyAI-LDN/task-specific-datasets/commit/9d081458ff52e53cf7e848f414e6e9344e4e6696).
-BANKING77 uses the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. We
+BANKING77 uses the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. I
 copied both files unchanged into [banking77/](banking77/).
 
-Which 50 intents our 8 agents cover, and which 27 are held out, follows BANKING77-OOS
+Which 50 intents my 8 agents cover, and which 27 are held out, follows BANKING77-OOS
 ([Zhang et al., 2022](https://arxiv.org/abs/2106.04564)). That release has no license, so
-we copied none of its files. The intent names are written out in
+I copied none of its files. The intent names are written out in
 [prepare_banking.py](../prepare_banking.py). Off-topic requests are CLINC150 out-of-scope
 test requests that the first test did not use, from [clinc/](clinc/). These 250 texts stay
 under CC BY 3.0.
@@ -86,7 +86,7 @@ prepare_banking.py draws the sets with a fixed seed (20261206):
 
 ## The raw calls
 
-`banking/raw/` holds every call of the banking run, in the same format as the first test's
+`banking/raw/` holds every call of the bank test's run, in the same format as the first test's
 (see the table above), with 5 more fields. `dm_api_scope` rows also carry `probs`: the 8
 agents' probabilities from the second question, which has no none option.
 

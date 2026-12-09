@@ -1,4 +1,4 @@
-"""Turn the banking test's raw calls into the numbers in results/banking/.
+"""Turn the bank test's raw calls into the numbers in results/banking/.
 
     python3 analyze_banking.py               # read data/banking/raw/*.jsonl, write results/banking/
     python3 analyze_banking.py --check       # recompute and compare with results/banking/
@@ -124,7 +124,8 @@ def analyze(paths: list, data: Path = DATA) -> dict:
             it = json.loads(line)
             items[it["id"]] = it
     ids = id_sets(items)
-    rows = load(paths)
+    # Only the bank test's calls, so one folder of runs can hold both tests.
+    rows = [r for r in load(paths) if r.get("suite") == "banking"]
     res = {
         "arms": {}, "cuts": {}, "setups": {}, "paired": {}, "break_even": {}, "errors": {},
         "refusals": {}, "after_run": {},
@@ -340,15 +341,33 @@ def markdown(res: dict) -> str:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("paths", nargs="*")
-    ap.add_argument("--out", type=Path, default=ROOT / "results" / "banking")
-    ap.add_argument("--check", action="store_true")
+    ap.add_argument(
+        "paths", nargs="*",
+        help="raw run files to read. First-test lines in them are skipped "
+             "(default: data/banking/raw/*.jsonl)"
+    )
+    ap.add_argument(
+        "--out", type=Path, default=ROOT / "results" / "banking",
+        help="the folder to write summary.json and summary.md to, or to compare with "
+             "--check (default: results/banking/)"
+    )
+    ap.add_argument(
+        "--check", action="store_true",
+        help="write nothing. Work out the numbers again and fail if summary.json or "
+             "summary.md in --out differ"
+    )
     args = ap.parse_args(argv)
     paths = args.paths or sorted(glob.glob(str(DATA / "raw" / "*.jsonl")))
     if not paths:
-        print("No raw banking runs found.", file=sys.stderr)
+        print("No raw bank test runs found.", file=sys.stderr)
         return 2
     res = analyze(paths)
+    if not res["data"]["raw_calls"]:
+        print(
+            "These files hold no bank test calls. For first-test runs, use analyze.py.",
+            file=sys.stderr
+        )
+        return 2
     text = json.dumps(res, indent=1, sort_keys=True) + "\n"
     if args.check:
         stale = [
